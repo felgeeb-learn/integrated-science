@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>بنك أسئلة العلوم المتكاملة (أولى ثانوي)</title>
+<meta name="description" content="بنك أسئلة تفاعلي وامتحانات تجريبية بنموذج إجابة وتقرير تحليل أداء.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@500;700;800&display=swap" rel="stylesheet">
+<style>:root{color-scheme:light dark;
+--bg:light-dark(#f7fbfc,#0d1420);--ink:light-dark(#0f1b2d,#eef5ff);--mut:light-dark(#536479,#a9b8cc);
+--card:light-dark(#ffffff,#162133);--line:light-dark(#dfe8ef,#283a52);--soft:light-dark(#eef5f8,#1b2a3f);
+--sea:#0077b6;--teal:#00b3a4;--sky:#7b5cff;--sun:#ffd23f;--hot:#ff4f81;--ok:#12a36b;--bad:#e5484d;--warn:#f59e0b;
+--u1:linear-gradient(135deg,#023e8a,#0096c7 55%,#00b3a4);--u2:linear-gradient(135deg,#3a0ca3,#7b5cff 55%,#4cc9f0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.85 "IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+[dir=ltr] body{font-family:"IBM Plex Sans Arabic","Segoe UI",system-ui,sans-serif;line-height:1.7}
+h1,h2,h3,.brand{font-family:"Readex Pro","IBM Plex Sans Arabic",sans-serif;line-height:1.3}
+h1{font-size:clamp(28px,5vw,46px);margin:0 0 10px}
+h2{font-size:clamp(21px,3vw,28px);margin:34px 0 12px}
+h3{font-size:19px;margin:18px 0 8px}
+a{color:inherit}
+button,select,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;border-radius:14px;padding:9px 16px;min-height:44px;background:var(--soft);color:var(--ink);font-weight:600;transition:transform .12s,background .2s}
+button:hover{transform:translateY(-1px)}
+button:disabled{opacity:.5;cursor:not-allowed;transform:none}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.btn{background:var(--ink);color:var(--bg)}
+.btn.sun{background:var(--sun);color:#0f1b2d}
+.btn.hot{background:var(--hot);color:#fff}
+.btn.teal{background:var(--teal);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+.top{position:sticky;top:0;z-index:30;background:light-dark(rgba(255,255,255,.88),rgba(13,20,32,.88));backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:10px;min-height:62px}
+.top .brand{font-weight:800;font-size:17px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top button{padding:7px 12px;min-height:40px}
+.back{background:var(--sun);color:#0f1b2d;font-weight:800}
+.bar{height:4px;background:var(--line)}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal),var(--sky));transition:width .3s}
+.hero{background:var(--u1);color:#fff;padding:34px 0 44px;position:relative;overflow:hidden}
+.hero.u2{background:var(--u2)}
+.hero:after{content:"";position:absolute;inset:auto -10% -60px -10%;height:110px;background:var(--bg);border-radius:50% 50% 0 0}
+.hero .wrap{position:relative;z-index:1}
+.hero p{max-width:680px;font-size:17.5px;margin:0 0 16px;opacity:.95}
+.kicker{display:inline-block;background:rgba(255,255,255,.18);border-radius:99px;padding:3px 12px;font-size:14px;font-weight:700;margin-bottom:10px}
+.heroGrid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
+.ring{--p:0;width:104px;height:104px;border-radius:50%;background:conic-gradient(var(--sun) calc(var(--p)*1%),rgba(255,255,255,.2) 0);display:grid;place-items:center}
+.ring b{width:80px;height:80px;border-radius:50%;background:#023e8a;display:grid;place-items:center;font:800 20px "Readex Pro";color:#fff;text-align:center;line-height:1.1}
+.ring b small{display:block;font-size:11px;font-weight:600;opacity:.85}
+.search{width:100%;max-width:420px;border:0;border-radius:14px;padding:11px 14px;background:#fff;color:#0f1b2d;font-size:16px}
+.unitHead{display:flex;align-items:center;gap:12px;margin:30px 0 14px}
+.unitHead .ico{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:26px;color:#fff;background:var(--u1);flex:none}
+.unitHead.u2 .ico{background:var(--u2)}
+.unitHead h2{margin:0}.unitHead small{color:var(--mut);display:block}
+.lessons{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:14px}
+.ls{display:flex;gap:14px;align-items:flex-start;text-align:start;background:var(--card);border:2px solid var(--line);border-radius:20px;padding:16px;width:100%;font-weight:400;position:relative}
+.ls:hover{border-color:var(--teal);box-shadow:0 8px 24px rgba(0,119,182,.12)}
+.ls .n{flex:none;width:48px;height:48px;border-radius:14px;background:var(--soft);display:grid;place-items:center;font:800 16px "Readex Pro";color:var(--sea)}
+.ls.u2 .n{color:var(--sky)}
+.ls.done .n{background:var(--ok);color:#fff}
+.ls b{display:block;font-size:16.5px;line-height:1.45}
+.ls small{color:var(--mut);display:block;line-height:1.5;margin-top:4px}
+.ls .badge{font-size:12.5px;font-weight:700;color:var(--ok)}
+.lessonHero{color:#fff;padding:26px 0 34px;background:var(--u1)}
+.lessonHero.u2{background:var(--u2)}
+.lessonHero h1{font-size:clamp(25px,4.4vw,40px)}
+.lessonHero p{margin:0;max-width:720px;opacity:.95}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.meta span{background:rgba(255,255,255,.18);border-radius:99px;padding:3px 12px;font-size:14px;font-weight:600}
+.toc{display:flex;gap:8px;overflow-x:auto;padding:10px 0;position:sticky;top:66px;background:var(--bg);z-index:10;border-bottom:1px solid var(--line);scrollbar-width:thin}
+.toc a{flex:none;text-decoration:none;border:2px solid var(--line);border-radius:99px;padding:5px 13px;font-weight:600;font-size:14px;background:var(--card)}
+.toc a:hover{border-color:var(--teal)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 20px;margin:14px 0}
+.hook{border:2px dashed var(--teal);background:light-dark(#e9fbf9,#0f2a2e)}
+.hook b{color:var(--teal)}
+.step{border-inline-start:6px solid var(--teal);position:relative}
+.u2 .step,.step.u2{border-inline-start-color:var(--sky)}
+.step .sn{font:800 13px "Readex Pro";color:var(--teal);letter-spacing:.3px}
+.step.locked{display:none}
+.step h3{margin-top:4px}
+.stepNav{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.def{background:light-dark(#fff8e1,#2b2512);border-radius:14px;padding:10px 14px;margin:10px 0;border:1px solid light-dark(#f5e3a3,#4a3f1c)}
+.def b:first-child{color:light-dark(#9a6b00,#ffd23f)}
+.eq{direction:ltr;text-align:center;font:600 18px/1.6 "Segoe UI",system-ui,sans-serif;background:var(--soft);border-radius:14px;padding:10px 14px;margin:10px 0;overflow-x:auto;white-space:nowrap}
+.eq small{display:block;font-size:13px;color:var(--mut);white-space:normal;direction:inherit}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin:10px 0}
+.mini{background:var(--soft);border-radius:16px;padding:12px 14px}
+.mini b{display:block;margin-bottom:2px}
+table.t{width:100%;border-collapse:collapse;margin:10px 0;font-size:15px;background:var(--card);border-radius:14px;overflow:hidden}
+table.t th,table.t td{border:1px solid var(--line);padding:8px 10px;text-align:start;vertical-align:top}
+table.t th{background:var(--soft)}
+.tblwrap{overflow-x:auto}
+.ar{color:var(--teal);font-weight:600;font-size:.92em}
+details.flip{background:var(--soft);border-radius:14px;padding:10px 14px;margin:8px 0}
+details.flip summary{cursor:pointer;font-weight:700}
+.keys li{margin:6px 0}
+.keys{padding-inline-start:20px}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}
+.tip{background:light-dark(#fff0f5,#2a1420);border:1px solid light-dark(#ffd0e0,#4d2236);border-radius:18px;padding:14px 16px}
+.tip:before{content:"💡";font-size:20px;display:block}
+.ex{border-inline-start:6px solid var(--sun)}
+.sol{display:none;background:var(--soft);border-radius:14px;padding:10px 14px;margin-top:10px}
+.sol.show{display:block}
+.q{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin:12px 0}
+.q .qh{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:6px;font-size:13px}
+.tag{border-radius:99px;padding:2px 10px;font-weight:700;background:var(--soft);color:var(--mut)}
+.tag.v1{background:light-dark(#e6f6ff,#10283a);color:var(--sea)}
+.tag.v2{background:light-dark(#e9fbf4,#0f2b22);color:var(--ok)}
+.tag.v3{background:light-dark(#fff0f5,#2a1420);color:var(--hot)}
+.q .qt{font-weight:600;font-size:17px;margin:4px 0 10px}
+.opts{display:grid;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:start;width:100%;background:var(--soft);border:2px solid transparent;font-weight:500;border-radius:14px;padding:10px 14px}
+.opt .L{flex:none;width:28px;height:28px;border-radius:9px;background:var(--card);display:grid;place-items:center;font-weight:800;font-size:14px}
+.opt.sel{border-color:var(--sea);background:light-dark(#e6f6ff,#10283a)}
+.opt.right{border-color:var(--ok);background:light-dark(#e3f8ee,#0f2b22)}
+.opt.wrong{border-color:var(--bad);background:light-dark(#fdeaea,#341717)}
+.numrow{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.numrow input{width:180px;border:2px solid var(--line);border-radius:12px;padding:9px 12px;background:var(--card);direction:ltr}
+textarea{width:100%;min-height:96px;border:2px solid var(--line);border-radius:14px;padding:10px 12px;background:var(--card);resize:vertical}
+.fb{margin-top:10px;border-radius:14px;padding:10px 14px;display:none}
+.fb.show{display:block}
+.fb.ok{background:light-dark(#e3f8ee,#0f2b22);border:1px solid var(--ok)}
+.fb.no{background:light-dark(#fdeaea,#341717);border:1px solid var(--bad)}
+.fb.part{background:light-dark(#fff6e0,#2f2712);border:1px solid var(--warn)}
+.kp{list-style:none;padding:0;margin:6px 0}
+.kp li{display:flex;gap:8px;align-items:flex-start;margin:4px 0}
+.kp label{display:flex;gap:8px;align-items:flex-start;cursor:pointer}
+.kp input{width:20px;height:20px;margin-top:5px;accent-color:var(--ok)}
+.sort .it{display:flex;gap:10px;align-items:center;justify-content:space-between;background:var(--soft);border-radius:12px;padding:8px 12px;margin:6px 0;flex-wrap:wrap}
+.sort select{border:2px solid var(--line);border-radius:10px;padding:6px 10px;background:var(--card)}
+.sort .it.right{outline:2px solid var(--ok)}.sort .it.wrong{outline:2px solid var(--bad)}
+.widget{background:light-dark(#eef7ff,#112136);border:2px solid light-dark(#cfe6fb,#22406a);border-radius:20px;padding:16px;margin:14px 0}
+.widget h4{margin:0 0 8px;font-family:"Readex Pro";font-size:17px}
+.widget h4:before{content:"🧪 "}
+.widget input[type=range]{width:100%;accent-color:var(--teal)}
+.widget .out{font-weight:700;font-size:17px;margin-top:8px}
+.widget .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.widget input[type=number],.widget select{border:2px solid var(--line);border-radius:10px;padding:6px 10px;background:var(--card);width:130px}
+.phbar{height:22px;border-radius:99px;background:linear-gradient(90deg,#e5484d,#f59e0b,#ffd23f,#12a36b,#0096c7,#3a0ca3,#7b2cbf);margin:6px 0}
+.layerBox{border-radius:14px;padding:10px 14px;color:#fff;margin-top:8px}
+.quizBox{border:2px solid var(--sky);border-radius:22px;padding:6px 16px 16px;background:light-dark(#f6f3ff,#17132b)}
+.score{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.big{font:800 42px "Readex Pro";line-height:1}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin:12px 0}
+.stat{background:var(--soft);border-radius:16px;padding:12px}
+.stat b{display:block;font:800 24px "Readex Pro"}
+.stat small{color:var(--mut)}
+.hb{display:grid;grid-template-columns:minmax(90px,200px) 1fr auto;gap:10px;align-items:center;margin:7px 0;font-size:14.5px}
+.hb .tr{height:12px;border-radius:99px;background:var(--line);overflow:hidden}
+.hb .tr i{display:block;height:100%;border-radius:99px}
+.nextPrev{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:30px 0 40px}
+.muted{color:var(--mut)}
+.center{text-align:center}
+.pill{display:inline-block;border-radius:99px;padding:2px 10px;background:var(--soft);font-size:13px;font-weight:700}
+.toast{position:fixed;bottom:18px;inset-inline:0;margin:auto;width:max-content;max-width:90vw;background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:14px;z-index:99;font-weight:600;opacity:0;transition:opacity .3s;pointer-events:none}
+.toast.show{opacity:1}
+footer{color:var(--mut);font-size:14px;padding:24px 0 40px;text-align:center}
+.hide{display:none!important}
+@media (max-width:640px){.heroGrid{grid-template-columns:1fr}.ring{display:none}.hb{grid-template-columns:1fr auto;gap:2px 10px}.hb>span:first-child{grid-column:1/-1;font-weight:600}body{font-size:16px}}
+@media print{.top,.toc,.nextPrev,button{display:none!important}.hero,.lessonHero{color:#000;background:none}.card,.q{break-inside:avoid}}
+
+.science-nav{border-top:1px solid var(--line);background:var(--card)}
+.science-nav .wrap{min-height:0;padding-block:5px;justify-content:flex-end}
+.science-nav a{display:inline-flex;align-items:center;min-height:36px;padding-inline:12px;border:1px solid var(--line);border-radius:10px;font-size:.88rem;font-weight:700;color:var(--text);text-decoration:none}
+.science-nav a:hover,.science-nav a:focus-visible{border-color:var(--teal);text-decoration:underline}
+</style></head>
+<body><div id="app"></div>
+<noscript>This page needs JavaScript.</noscript>
+<script>
+const TC={lang:'ar',letters:['أ','ب','ج','د','هـ'],
+levels:{1:'فهم وتذكر',2:'تطبيق',3:'مستويات عليا'},kinds:{m:'اختيار من متعدد',n:'مسألة حسابية',e:'سؤال مقالي قصير'},
+q:'سؤال',of:'من',right:'✅ إجابة صحيحة، عاش!',wrong:'❌ مش هي',correctIs:'الإجابة الصحيحة',essayFull:'✅ إجابة كاملة',essayPart:'◐ إجابة ناقصة، فيه نقاط ضاعت منك',essayNone:'❌ الإجابة محتاجة تتكتب تاني',keyPoints:'نقاط التصحيح',model:'الإجابة النموذجية',numPh:'اكتب الناتج بالأرقام',essayPh:'اكتب إجابتك هنا باختصار وبالمصطلحات العلمية…',check:'صحّح',enterAns:'اكتب إجابة الأول',yourAns:'إجابتك',blank:'متروك',markScheme:'نموذج التصحيح',selfHint:'لو إجابتك فيها النقطة بصياغة مختلفة علّم عليها بنفسك والدرجة هتتعدل',
+grades:[[85,'ممتاز','🏆'],[75,'جيد جدًّا','🔥'],[65,'جيد','👍'],[50,'مقبول','🙂'],[0,'محتاج مراجعة','💪']],
+timeUsed:'الوقت',fullMarks:'درجة كاملة',wrongOrPart:'خطأ أو ناقص',blankN:'متروك',avgTime:'متوسط وقت السؤال',byLesson:'مستواك في كل درس',byLevel:'مستواك حسب مستوى التفكير',byType:'مستواك حسب نوع السؤال',advice:'روشتة المذاكرة',strongIn:'متمكن في',weakIn:'ارجع راجع',noWeak:'مفيش درس تحت 65%، استمر على كده',adviceHigh:'أسئلة المستويات العليا محتاجة تدريب: اقرأ السؤال مرتين وحدد المطلوب، واربط السبب بالنتيجة.',adviceNum:'المسائل الحسابية: اكتب القانون الأول، وحوّل الوحدات (g → kg) قبل التعويض.',adviceEssay:'الأسئلة المقالية: استخدم المصطلح العلمي نفسه اللي في الكتاب، واكتب السبب والنتيجة.',adviceBlank:'متسيبش سؤال فاضي أبدًا، حتى لو مش متأكد، فكّر واستبعد الاختيارات الغلط.',
+cheer1:'ولا يهمك، الغلط أول خطوة للفهم 💪',cheer2:'حلو جدًّا! كمّل كده 🔥',cheer3:'إيه الجمال ده! 🏆',
+theme:'تبديل الوضع الليلي',lessonWord:'درس',retryWrong:'امتحان على أخطائي',retryTitle:'امتحان على الأخطاء',footer:'العلوم المتكاملة • الصف الأول الثانوي • الفصل الدراسي الأول • المنهج العربي',
+};
+
+const TX={appName:'بنك أسئلة العلوم المتكاملة',kicker:'أولى ثانوي • الترم الأول • عربي',heroTitle:'امتحن نفسك قبل ما الامتحان يمتحنك 🎯',
+heroText:'أسئلة على نمط التقييمات الأسبوعية وكتب المراجعة الخارجية: اختيار من متعدد، ومسائل، ومقالي قصير. اختار دروسك أو ادخل امتحان تجريبي عشوائي، واستلم نموذج الإجابة وتقرير تحليل أدائك فورًا.',
+lastExam:'آخر امتحان',mockH:'🎲 امتحانات تجريبية بأسئلة عشوائية',scope:'المحتوى',scopes:['المنهج كله (الوحدتان)','الوحدة الأولى فقط','الوحدة الثانية فقط'],startBtn:'ابدأ',
+mocks:[{ico:'📅',t:'نموذج الاختبار الشهري',d:'15 سؤالًا: 12 اختيار من متعدد + 3 أسئلة قصيرة (مقالي أو حسابي). توزيع المستويات 40% فهم، و40% تطبيق، و20% مستويات عليا. الوقت المقترح 30 دقيقة.',nM:12,nW:3,dist:[.4,.4,.2],min:30,mode:'x'},
+{ico:'🏛️',t:'امتحان تجريبي لآخر الترم',d:'30 سؤالًا: 24 اختيار من متعدد + 6 أسئلة قصيرة، بنفس توزيع المستويات. الوقت المقترح 60 دقيقة. التصحيح بعد التسليم.',nM:24,nW:6,dist:[.4,.4,.2],min:60,mode:'x'},
+{ico:'⚡',t:'تحدي سريع',d:'10 أسئلة عشوائية بتصحيح فوري بعد كل سؤال. مناسب لمراجعة 10 دقايق قبل النوم.',nM:8,nW:2,dist:null,min:0,mode:'p'}],
+customH:'🧪 امتحان على الدروس اللي تختارها',selectAll:'اختر الكل',qWord:'سؤال',countLbl:'عدد الأسئلة',available:'المتاح',typesLbl:'نوع الأسئلة',levelsLbl:'المستوى',modeLbl:'طريقة التصحيح',modeP:'تدريب: تصحيح فوري بعد كل سؤال',modeX:'امتحان: تايمر والتصحيح بعد التسليم',startCustom:'🚀 ابدأ الامتحان',
+pickLesson:'اختار درس واحد على الأقل',pickType:'اختار نوع ومستوى واحد على الأقل',noQs:'مفيش أسئلة بالاختيارات دي',
+mineH:'🗂️ مساحتك',mistH:'امتحان على أخطائي المتراكمة',mistD:'كل سؤال غلطت فيه قبل كده بيتحفظ هنا لحد ما تجاوبه صح. عندك دلوقتي {n} سؤال.',clear:'امسح القائمة',histH:'سجل امتحاناتك',noHist:'لسه مفيش امتحانات. ابدأ أول واحد!',
+bankFoot:'📚 في البنك {n} سؤالًا موزعة على 14 درسًا، ومع كل سؤال نموذج إجابة وشرح للسبب. الامتحانات التجريبية محاكاة لنمط الوزارة وليست نموذجًا رسميًا.',
+back:'→ الرئيسية',prevQ:'→ السابق',nextQ:'التالي ←',finish:'إنهاء',flag:'🚩 علّم للمراجعة',unflag:'شيل العلامة',submit:'سلّم الامتحان',sureSubmit:'متأكد إنك عايز تسلّم؟',answered:'جاوبت',someBlank:'لسه فيه أسئلة متجاوبتش عليها',yesSubmit:'أيوه، سلّم',cancel:'لأ، أكمّل',timeUp:'⏰ الوقت خلص، اتسلّم الامتحان تلقائي',leaveAgain:'اضغط رجوع تاني خلال 3 ثواني لو عايز تخرج (الإجابات هتضيع)',
+resultT:'النتيجة',reportT:'تقرير تحليل الأداء',vsPrev:'مقارنة بالامتحان اللي قبله',showScheme:'نموذج الإجابة',newExam:'امتحان جديد',print:'اطبع',schemeT:'نموذج الإجابة ومفتاح التصحيح',schemeHint:'الأخضر هو الإجابة الصحيحة، والأحمر اختيارك لو كان غلط. في المقالي: النقاط المعلّمة هي اللي اتلقطت في إجابتك، وتقدر تعدّلها بنفسك.',secWord:'ث',
+};
+
+const T=Object.assign({},TC,TX);
+const UNITS=[{id:1,ico:'🌊',name:'الوحدة الأولى: النظام البيئي المائي',sub:'عشرة دروس: من جزيء الماء لحد استدامة الحياة في النيل'},{id:2,ico:'☁️',name:'الوحدة الثانية: الغلاف الجوي',sub:'أربعة دروس: طبقات الهواء وتفاعلاته وعوامله الفيزيائية ودور العلم في حمايته'}];
+const LMETA=[
+['1-1',1,'الغلاف المائي على كوكب الأرض','ليه الأرض اسمها «الكوكب الأزرق»؟ وإزاي الماء بيلف لف دائم من غير ما يخلص؟',10],
+['1-2',1,'الخواص الكيميائية للماء','جزيء صغير بزاوية 104.5° عامل كل الحكاية: قطبية، وروابط هيدروجينية، وأملاح حمضية وقاعدية.',18],
+['1-3',1,'الخواص الفيزيائية للماء','ليه الثلج بيطفو؟ وليه رملة البحر بتلسع والمية لأ؟ الكثافة والحرارة النوعية بيجاوبوا.',22],
+['1-4',1,'المحاليل المائية وخواصها','لما تذوب ملح في مية: الغليان يتأخر، والتجمد يتأخر، والماء يتحرك بالأسموزية.',12],
+['1-5',1,'الأهمية البيولوجية للماء','الخلية بتعوم في مية: تركيب الخلية، والأيض، والإنزيمات بنظام القفل والمفتاح.',16],
+['1-6',1,'التكيفات البيولوجية للكائنات الحية في البيئة المائية','تركيبي ولا سلوكي ولا وظيفي؟ إزاي السمكة بتكسب معركة الضغط الأسموزي.',16],
+['1-7',1,'تأثير غازات الهواء الجوي على البيئات المائية','الأكسجين وثاني أكسيد الكربون في الماء: مين بيذوب أكتر؟ وإيه اللي بيحصل للشعاب لما CO₂ يزيد؟',15],
+['1-8',1,'تأثير الضوء والإشعاع الشمسي على البيئات المائية','كل ما تنزل تحت، الألوان بتختفي بالترتيب. الضوء بيوزّع الكائنات على الأعماق.',12],
+['1-9',1,'تأثير الضغط المائي على الكائنات الحية','كل 10 أمتار = ضغط جوي زيادة. إزاي أسماك الأعماق مبتتهرسش؟',14],
+['1-10',1,'التوازن البيئي ودور الإنسان في استدامة الحياة المائية','سلسلة غذائية لو اتشد منها خيط، كله بيتهز. وإنت ليك دور في حماية النيل.',12],
+['2-1',2,'مكونات وطبقات الغلاف الجوي','خمس طبقات فوق راسك، كل واحدة ليها شخصية: الطقس، والأوزون، والشهب، والشفق، والأقمار الصناعية.',20],
+['2-2',2,'التفاعلات الكيميائية في الغلاف الجوي','الأوزون بيتولد بالأشعة فوق البنفسجية وبيتدمر بالكلور. وتحت عندنا بيبقى ملوِّث!',14],
+['2-3',2,'العوامل الفيزيائية وتأثيرها في الغلاف الجوي','حرارة، وضغط، ورياح، ورطوبة: وإزاي الضفدع والسمكة والسحلية والنبات بيتعاملوا معاهم.',26],
+['2-4',2,'الغلاف الجوي ودور العلم في استدامته','الاحتباس الحراري، وأول أكسيد الكربون، والمطر الحمضي، والعلم بيرصد ويتنبأ ويحمي.',18]];
+const LESSONS=LMETA.map(a=>({id:a[0],u:a[1],t:a[2],s:a[3],min:a[4]}));
+
+const BANK=[];const B=(l,arr)=>arr.forEach(q=>{q.l=l;BANK.push(q);});
+B('1-1',[
+{k:'m',v:1,q:'التغير المستمر بين حالات المادة على سطح الأرض عبر نظام مغلق تقريبًا يُعرف بدورة:',o:['النيتروجين','الكربون','الأكسجين','الماء'],a:3},
+{k:'m',v:1,q:'نسبة مساحة سطح الأرض المغطاة بالمياه:',o:['1%','3%','70%','30%'],a:2},
+{k:'m',v:2,q:'أي العمليات التالية لو توقفت يضطرب توازن دورة الماء على سطح الأرض وفي الغلاف الجوي بشكل مباشر؟',o:['الجريان السطحي','التبخر','التسرب في التربة','النتح'],a:1,e:'التبخر من المسطحات المائية المصدر الرئيسي لبخار الماء في الجو.'},
+{k:'m',v:2,q:'زيادة معدل النتح في النبات تؤثر بشكل غير مباشر على دورة الماء من خلال:',o:['تقليل هطول الأمطار','زيادة بخار الماء في الغلاف الجوي','خفض معدل التبخر من المسطحات المائية','تثبيت CO₂ في الأوراق'],a:1},
+{k:'m',v:1,q:'نسبة الماء المتجمد في القمم الجليدية والأنهار الجليدية من مياه الأرض حوالي:',o:['1%','2%','70%','97%'],a:1},
+{k:'m',v:1,q:'الفتحات الميكروسكوبية التي يتم من خلالها معظم النتح:',o:['الشعيرات الجذرية','الثغور','الخشب','العديسات فقط'],a:1},
+{k:'m',v:2,q:'الماء المالح لا يصلح بصورة مباشرة للري بسبب:',o:['انخفاض درجة غليانه','ارتفاع محتواه من الأملاح','قلة الأكسجين الذائب فيه','كثافته الأقل من الماء العذب'],a:1},
+{k:'m',v:1,q:'كلمة «Environ» التي اشتق منها مفهوم البيئة أصلها:',o:['إنجليزي ومعناها الحياة','فرنسي ومعناها المحيط','لاتيني ومعناها الماء','يوناني ومعناها الأرض'],a:1},
+{k:'m',v:1,q:'كل مما يأتي عوامل غير حيوية في البيئة ماعدا:',o:['الضوء','التربة','الكائنات الدقيقة','الهواء'],a:2},
+{k:'m',v:2,q:'من فوائد النتح للنبات:',o:['رفع درجة حرارة النبات','خلق قوة شد تسحب الماء والأملاح خلال الخشب','إنتاج الجلوكوز','تخزين الماء في الجذور'],a:1},
+{k:'m',v:1,q:'من الفضلات النيتروجينية التي يتخلص منها الكائن الحي بالإخراج:',o:['الجلوكوز','اليوريا','الأكسجين','النشا'],a:1},
+{k:'m',v:3,q:'لو قُطعت مساحات كبيرة من الغابات في منطقة ما، فالأثر المتوقع على دورة الماء فيها:',o:['زيادة بخار الماء الناتج عن النتح','نقص بخار الماء الناتج عن النتح وقلة فرص الأمطار','زيادة تسرب المياه الجوفية فقط','لا يحدث أي تأثير'],a:1},
+{k:'m',v:1,q:'تكوين المياه الجوفية يحدث نتيجة عملية:',o:['التكثف','التسرب خلال مسام التربة والصخور الرسوبية','التبخر','النتح'],a:1},
+{k:'m',v:2,q:'دورة الماء نظام قادر على تغيير سطح الأرض:',o:['فيزيائيًّا فقط','كيميائيًّا فقط','بيولوجيًّا فقط','فيزيائيًّا وكيميائيًّا وبيولوجيًّا'],a:3,fx:1},
+{k:'m',v:3,q:'إذا كانت كمية مياه الأرض الكلية 1000 وحدة، فكمية الماء العذب المتاح للاستهلاك تقريبًا:',o:['700 وحدة','970 وحدة','20 وحدة','10 وحدات'],a:3,e:'1% من 1000 = 10.'},
+{k:'e',v:1,q:'ما العمليات البيولوجية التي تساهم في دورة الماء في الطبيعة؟',kw:['التنفس|تنفس','الاخراج|إخراج','النتح|نتح'],m:'التنفس والإخراج في النبات والحيوان، والنتح في النبات.'},
+{k:'e',v:2,q:'لماذا تعتبر دورة الماء في الطبيعة نظامًا مغلقًا تقريبًا؟',kw:['كمية|كميته|ثابته|ثابتة','تتحرك|يتحرك|ينتقل|حركة','حالات|حالاته|الثلاث|يتحول'],m:'لأن الماء يتحرك باستمرار ويتحول بين حالاته الثلاث وينتقل بين الجو واليابس والمحيطات والكائنات، لكن كميته الكلية على الأرض تظل ثابتة تقريبًا.'},
+{k:'e',v:2,q:'اذكر فائدتين للنتح بالنسبة للنبات.',kw:['خفض|يخفض|تبريد|يبرد|حرارة','شد|سحب|يسحب|صعود','الخشب|املاح|الأملاح'],m:'يخفض درجة حرارة جسم النبات، ويخلق قوة شد تسحب الماء والأملاح من الجذر لأعلى خلال نسيج الخشب.'},
+{k:'e',v:1,q:'عدّد الأغلفة الأربعة المكونة للبيئة الطبيعية.',kw:['المائي','الجوي','الصخري','الحيوي'],m:'الغلاف المائي، والغلاف الجوي، والغلاف الصخري، والغلاف الحيوي.'}]);
+B('1-2',[
+{k:'m',v:1,q:'الزاوية بين الرابطتين التساهميتين في جزيء الماء حوالي:',o:['90°','104.5°','120°','180°'],a:1},
+{k:'m',v:2,q:'سبب قطبية جزيء الماء:',o:['ذرة الأكسجين تصبح أيونًا موجبًا والهيدروجين أيونًا سالبًا','السالبية الكهربية للهيدروجين أكبر من الأكسجين','الأكسجين يحمل شحنة جزئية موجبة والهيدروجين جزئية سالبة','الأكسجين يحمل شحنة جزئية سالبة والهيدروجين جزئية موجبة'],a:3},
+{k:'m',v:2,q:'محلول كلوريد الأمونيوم حمضي لأن:',o:['تركيز OH⁻ أقل من H⁺','تركيز OH⁻ أكبر من H⁺','تركيز OH⁻ يساوي H⁺','تركيز OH⁻ أقل من أو يساوي H⁺'],a:0,fx:1},
+{k:'m',v:2,q:'محلول بيكربونات الصوديوم قلوي (قاعدي) لأن:',o:['تركيز OH⁻ أقل من H⁺','تركيز OH⁻ أكبر من H⁺','تركيز OH⁻ يساوي H⁺','لا يحدث تحلل مائي'],a:1,fx:1},
+{k:'m',v:1,q:'العنصران المكونان لجزيء الماء:',o:['الكربون والهيدروجين','النيتروجين والأكسجين','الأكسجين والهيدروجين','الكلور والصوديوم'],a:2},
+{k:'m',v:2,q:'نسبة كتلة الهيدروجين إلى الأكسجين في جزيء الماء على الترتيب:',o:['1 : 8','8 : 1','1 : 9','2 : 1'],a:0},
+{k:'m',v:2,q:'العبارة الصحيحة عن تركيب جزيء الماء:',o:['نسبة كتلة الهيدروجين 66.67%','نسبة كتلة الأكسجين 33.33%','نسبة كتلة الهيدروجين 11.11%','نسبة كتلة الأكسجين 50%'],a:2},
+{k:'m',v:1,q:'أقصى عدد من الروابط الهيدروجينية يحيط بجزيء ماء سائل:',o:['2','3','4','6'],a:2},
+{k:'m',v:3,q:'درجة غليان الماء 100 °C بينما H₂S تغلي عند −61 °C رغم أن الكتلة الجزيئية لـ H₂S أكبر. السبب:',o:['الروابط التساهمية في الماء أضعف','وجود روابط هيدروجينية بين جزيئات الماء','الماء مركب أيوني','جزيء H₂S قطبي أكثر'],a:1},
+{k:'m',v:1,q:'الرابطة الهيدروجينية بين جزيئات الماء عبارة عن:',o:['مشاركة إلكترونات بين ذرتي هيدروجين','تجاذب كهروستاتيكي بين O (δ⁻) في جزيء و H (δ⁺) في جزيء مجاور','رابطة أيونية بين الأكسجين والهيدروجين','تنافر بين ذرات الأكسجين'],a:1},
+{k:'m',v:2,q:'عند ذوبان NaCl في الماء، أيون الصوديوم Na⁺ يحيط به:',o:['ذرات الهيدروجين من جزيئات الماء','ذرات الأكسجين من جزيئات الماء','أيونات الكلوريد','أيونات OH⁻'],a:1},
+{k:'m',v:2,q:'ذوبان ملح الطعام في الماء لا يعد تحللًا مائيًّا لأن:',o:['الملح لا يذوب في الماء','الأيونات الناتجة لا تتفاعل مع الماء لتكوين حمض أو قاعدة','الملح يكون حمضًا قويًّا','الماء غير قطبي'],a:1},
+{k:'m',v:1,q:'الماء النقي متعادل لأن:',o:['لا يتأين إطلاقًا','تركيز H⁺ = تركيز OH⁻','تركيز H⁺ أكبر','تركيز OH⁻ أكبر'],a:1},
+{k:'m',v:2,q:'الملح الذي يكوّن محلولًا متعادلًا عند تميؤه حسب الكتاب:',o:['NH₄Cl','NaHCO₃','NH₄HCO₃','(NH₄)₂SO₄'],a:2},
+{k:'m',v:3,q:'محلول قيمة pH له 3. العبارة الصحيحة:',o:['[OH⁻] > [H⁺]','[H⁺] > [OH⁻]','[H⁺] = [OH⁻]','المحلول قاعدي'],a:1},
+{k:'m',v:3,q:'أُذيب ملح كبريتات الأمونيوم (NH₄)₂SO₄ في الماء. نتوقع أن يكون المحلول:',o:['حمضيًّا لأن أصله حمض قوي وقاعدة ضعيفة','قاعديًّا لأن أصله قاعدة قوية','متعادلًا لأن الاثنين قويان','لا يذوب'],a:0},
+{k:'m',v:1,q:'السالبية الكهربية هي:',o:['قدرة الذرة على فقد الإلكترونات','مقياس لقدرة الذرة على جذب إلكترونات الرابطة نحوها','شحنة نواة الذرة','عدد الروابط حول الذرة'],a:1},
+{k:'m',v:2,q:'في نشاط قياس pH، يُعاير جهاز pH باستخدام:',o:['ماء البحر','ماء البئر','الماء المقطر','محلول ملحي'],a:2},
+{k:'m',v:3,q:'أي الأملاح التالية يتميأ فيزيد تركيز أيونات الهيدروكسيد في محلوله؟',o:['NH₄Cl','NaHCO₃','NaCl','NH₄HCO₃'],a:1},
+{k:'n',v:2,q:'احسب نسبة كتلة الأكسجين في جزيء الماء (H = 1 ، O = 16) كنسبة مئوية.',n:88.89,u:'%',tol:0.1,e:'16 ÷ 18 × 100 = 88.89%'},
+{k:'e',v:2,q:'فسّر: يعتبر الماء مذيبًا قطبيًّا (مذيبًا عامًا).',kw:['قطبي|قطبية|قطبيه','الاكسجين|سالبه|سالبة|δ','ايونيه|أيونية|الايونيه|المركبات الأيونية|ايوني','تساهميه|التساهمية القطبية|جزيئات قطبية'],m:'لأن جزيء الماء قطبي (شحنة جزئية سالبة على الأكسجين وموجبة على الهيدروجين) فيذيب المركبات الأيونية والتساهمية القطبية، إذ تحيط جزيئاته بالأيونات وتمنع اتحادها.'},
+{k:'e',v:2,q:'ماذا يحدث لتركيز كل من H⁺ و OH⁻ عند تميؤ كلوريد الأمونيوم؟',kw:['يزيد|تزيد|زيادة','يقل|تقل|نقص','حمضي|حمضيا|الحمضية'],m:'يزيد تركيز أيونات H⁺ ويقل تركيز أيونات OH⁻ فيصبح المحلول حمضيًّا (pH < 7).'},
+{k:'e',v:3,q:'لديك ثلاثة أملاح: NH₄Cl و NaHCO₃ و NH₄HCO₃. كيف تميز بين محاليلها باستخدام شرائط pH؟',kw:['اقل من 7|أقل من 7|حمضي','اكبر من 7|أكبر من 7|قاعدي','يساوي 7|= 7|متعادل'],m:'نغمس الشريط في كل محلول ونقارن لونه بالجدول: NH₄Cl حمضي pH أقل من 7، و NaHCO₃ قاعدي pH أكبر من 7، و NH₄HCO₃ متعادل pH = 7 تقريبًا.'}]);
+B('1-3',[
+{k:'m',v:1,q:'كثافة الماء عند 4 °C تساوي 1 g/cm³ وهذا يعني:',o:['كتلة 1 cm³ من الماء = 4 kg','كتلة 1 cm³ من الماء = 1 g','كتلة 1 m³ من الماء = 1 g','كتلة 1 cm³ من الماء = 1 L'],a:1},
+{k:'m',v:1,q:'درجة الحرارة التي تكون عندها كثافة الماء أكبر ما يمكن:',o:['0 °C','4 °C','2 °C','6 °C'],a:1},
+{k:'m',v:1,q:'الجهاز المستخدم لقياس كثافة السوائل:',o:['الهيدروميتر','البارومتر','المانومتر','الترمومتر'],a:0},
+{k:'m',v:1,q:'الوحدة الدولية لقياس درجة الحرارة:',o:['السيلزيوس','الكلفن','الفهرنهايت','الجول'],a:1},
+{k:'m',v:2,q:'درجة تجمد الماء النقي تساوي:',o:['−273 °C','0 K','273 °C','273 K'],a:3},
+{k:'m',v:2,q:'أربع عينات من الماء كتلة كل منها 1 kg، أيها لها أكبر حجم؟',o:['ماء مالح عند 4 °C','ماء مالح عند 8 °C','ماء عذب عند 4 °C','ماء عذب عند 8 °C'],a:3,e:'أكبر حجم = أقل كثافة: العذب أقل كثافة من المالح، وعند 8 °C أقل كثافة من 4 °C.'},
+{k:'m',v:2,q:'عند إذابة كمية كبيرة من الملح في ماء نقي، حجم الجزء المغمور من هيدروميتر موضوع فيه:',o:['يزداد','يقل','لا يتغير','لا يمكن تحديده'],a:1},
+{k:'m',v:3,q:'ثلاثة أكواب ماء بملوحات مختلفة كثافتها X و Y و Z، وُضعت بيضة متماثلة في كل كوب: غاصت في X، وتعلقت في منتصف Y، وطفت على سطح Z. ترتيب الكثافات:',o:['X = Y = Z','X > Y > Z','Z > Y > X','Z > Y = X'],a:2,fx:1,e:'الطفو يعني كثافة السائل أكبر من البيضة، فـ Z الأكبر ثم Y ثم X.'},
+{k:'m',v:1,q:'في الهيدروميتر، الجزء السفلي من التدريج يدل على:',o:['أقل قيم للكثافة','أعلى قيم للكثافة','درجة الحرارة','الضغط'],a:1},
+{k:'m',v:2,q:'تتجمد البحيرات في المناطق القطبية من السطح لأن:',o:['الماء عند 0 °C أكثف من الماء عند 4 °C','الماء تحت 4 °C يتمدد وتقل كثافته فيبقى أعلى','الثلج أكثف من الماء','الضغط في القاع منخفض'],a:1},
+{k:'m',v:1,q:'كمية الحرارة اللازمة لرفع درجة حرارة 1 kg من المادة بمقدار 1 K تسمى:',o:['السعة الحرارية','الحرارة النوعية','الحرارة الكامنة','الطاقة الداخلية'],a:1},
+{k:'m',v:2,q:'الحرارة النوعية للمادة لا تعتمد على:',o:['نوع المادة','حالتها الفيزيائية','وجود شوائب ذائبة','كتلة العينة'],a:3},
+{k:'m',v:1,q:'درجة الحرارة تعبر عن:',o:['مجموع طاقة الوضع والحركة','متوسط طاقة حركة الجزيئات','الطاقة المنتقلة بسبب فرق الحرارة','كتلة الجزيئات'],a:1},
+{k:'m',v:2,q:'سبب ارتفاع الحرارة النوعية للماء:',o:['الروابط الأيونية','الروابط الهيدروجينية بين جزيئاته','صغر كتلة جزيئه فقط','قلة كثافته'],a:1},
+{k:'m',v:3,q:'في يوم صيفي حار على الشاطئ، اتجاه حركة الهواء قرب السطح نهارًا:',o:['من اليابس إلى البحر','من البحر إلى اليابس','لأعلى فوق البحر','لا يتحرك'],a:1,e:'اليابس يسخن أسرع فيرتفع هواؤه، والهواء الأبرد فوق البحر يحل محله: نسيم البحر.'},
+{k:'m',v:2,q:'الكائنات ذات الدم البارد كثيرة في أعماق البحار والمحيطات لأن:',o:['الضوء هناك قوي','الحرارة هناك مستقرة','الضغط منخفض','الأكسجين أكثر'],a:1},
+{k:'m',v:1,q:'من الكائنات ذات الدم الحار:',o:['الأسماك','الزواحف','الطيور والثدييات','المفصليات'],a:2},
+{k:'m',v:2,q:'الحرارة الكامنة لتصعيد الماء عالية بسبب:',o:['ضرورة كسر الروابط الهيدروجينية','ارتفاع كثافة الماء','صغر الحرارة النوعية','الضغط الجوي'],a:0},
+{k:'n',v:2,q:'كثافة الماء 1000 kg/m³. احسب كتلة 4 m³ من الماء النقي عند 4 °C.',n:4000,u:'kg'},
+{k:'n',v:2,q:'احسب كمية الحرارة اللازمة لرفع درجة حرارة 0.9 kg من النحاس بمقدار 70 °C (c = 390 J/kg.K).',n:24570,u:'J'},
+{k:'n',v:2,q:'احسب كمية الحرارة اللازمة لتسخين 0.5 kg من الماء من 20 °C إلى 60 °C (c = 4200 J/kg.K).',n:84000,u:'J',e:'0.5 × 4200 × 40 = 84000 J'},
+{k:'n',v:3,q:'قطعة ألومنيوم 200 g عند 80 °C وُضعت في ماء فأصبحت الحرارة النهائية 40 °C. احسب الحرارة التي اكتسبها الماء (c = 900 J/kg.K).',n:7200,u:'J',e:'0.2 × 900 × 40 = 7200 J (فقدها الألومنيوم واكتسبها الماء)'},
+{k:'n',v:3,q:'اكتسبت 2 kg من مادة 36000 J فارتفعت حرارتها 20 K. احسب حرارتها النوعية.',n:900,u:'J/kg.K',e:'c = Q ÷ (m Δt) = 36000 ÷ (2 × 20) = 900'},
+{k:'n',v:2,q:'حوّل 25 °C إلى كلفن.',n:298,u:'K'},
+{k:'e',v:3,q:'أُعطيت نفس كمية الحرارة لأربع عينات متساوية الكتلة W و X و Y و Z فارتفعت حرارتها 20 °C و40 °C و60 K و80 K. أيها حرارتها النوعية أكبر؟ ولماذا؟',kw:['W|دبليو','عكسي|عكسيا|عكسيًّا|أقل ارتفاع|اقل ارتفاع|اقل|أقل'],m:'المادة W؛ لأن Q و m ثابتان فالحرارة النوعية تتناسب عكسيًّا مع التغير في درجة الحرارة، و W ارتفعت حرارتها أقل مقدار.'},
+{k:'e',v:2,q:'ماء نقي كتلته 1 kg عند 0 °C. ماذا يحدث لكثافته عند: (أ) إضافة 1 kg ماء نقي عند 0 °C؟ (ب) إذابة 34 g ملح طعام فيه؟',kw:['لا تتغير|ثابته|ثابتة|لا يتغير','تزيد|تزداد|زيادة'],m:'(أ) لا تتغير الكثافة؛ لأنها خاصية للمادة لا تعتمد على الكمية (نفس النوع والحرارة). (ب) تزيد الكثافة لزيادة الأملاح الذائبة.'},
+{k:'e',v:2,q:'فسّر: تعتدل مناخات المناطق القريبة من المسطحات المائية الكبيرة.',kw:['الحراره النوعيه|الحرارة النوعية|حرارته النوعية','عاليه|عالية|مرتفعة|كبيره','ببطء|يبطء|ببطئ|نسيم'],m:'لأن الحرارة النوعية للماء عالية فيسخن ويبرد ببطء، فيمتص حرارة كبيرة نهارًا ويطلقها ليلًا، ويتكون نسيم البحر، فتعتدل الحرارة.'},
+{k:'e',v:2,q:'ما الفرق بين الحرارة ودرجة الحرارة؟',kw:['طاقه|طاقة','فرق|اختلاف','متوسط','جول|J','كلفن|K'],m:'الحرارة طاقة تنتقل من أو إلى الجسم بسبب فرق درجات الحرارة وتقاس بالجول، أما درجة الحرارة فوصف كمي للسخونة يعبر عن متوسط طاقة حركة الجزيئات ووحدتها الكلفن.'}]);
+B('1-4',[
+{k:'m',v:1,q:'الخواص الجمعية للمحاليل تعتمد على:',o:['نوع المذاب','عدد جزيئات أو أيونات المذاب غير المتطاير','لون المحلول','حجم المذيب فقط'],a:1},
+{k:'m',v:1,q:'كل مما يلي من الخواص الجمعية ماعدا:',o:['انخفاض الضغط البخاري','ارتفاع درجة الغليان','انخفاض درجة التجمد','ارتفاع الكثافة'],a:3,fx:1},
+{k:'m',v:2,q:'عند إذابة مادة غير متطايرة في الماء فإن ضغطه البخاري:',o:['يزيد','يقل','لا يتغير','يصبح صفرًا'],a:1},
+{k:'m',v:1,q:'درجة غليان السائل هي الدرجة التي يتساوى عندها:',o:['ضغطه البخاري مع الضغط الجوي','كثافته مع كثافة بخاره','معدل التجمد مع معدل الانصهار','حرارته مع حرارة الوسط'],a:0},
+{k:'m',v:2,q:'يطهى الطعام أسرع في حلة الضغط لأن:',o:['الضغط يخفض درجة الغليان','الضغط يرفع درجة غليان الماء','الماء يتجمد أسرع','الضغط البخاري يقل'],a:1},
+{k:'m',v:2,q:'درجة غليان الماء فوق قمة جبل مرتفع:',o:['أعلى من 100 °C','أقل من 100 °C','تساوي 100 °C دائمًا','لا يغلي الماء'],a:1},
+{k:'m',v:2,q:'رش الملح على الطرق في البلاد الباردة تطبيق على:',o:['ارتفاع درجة الغليان','انخفاض درجة التجمد','الخاصية الأسموزية','الاتزان الديناميكي'],a:1},
+{k:'m',v:1,q:'الحالة التي يتساوى فيها معدل التبخر مع معدل التكثف في نظام مغلق:',o:['الاتزان الديناميكي','الغليان','التشبع الأسموزي','التجمد'],a:0},
+{k:'m',v:1,q:'انتقال الماء من المحلول المخفف إلى المركز عبر غشاء شبه منفذ:',o:['الانتشار','الخاصية الأسموزية','التبخر','الترشيح'],a:1},
+{k:'m',v:3,q:'محاليل متساوية التركيز من: السكر، و NaCl، و CaCl₂. أعلاها درجة غليان:',o:['السكر','NaCl','CaCl₂','كلها متساوية'],a:2,e:'CaCl₂ يعطي 3 أيونات، و NaCl أيونين، والسكر جسيمًا واحدًا.'},
+{k:'m',v:2,q:'درجة غليان السائل النقي تستخدم دليلًا على نقاوته لأنها:',o:['متغيرة','ثابتة تحت الضغط المعتاد','تعتمد على الكمية','تساوي درجة تجمده'],a:1},
+{k:'m',v:3,q:'خيار وُضع في محلول ملحي مركز لعدة ساعات فذبل. التفسير:',o:['دخل الماء للخيار بالأسموزية','خرج الماء من الخيار للمحلول الأعلى تركيزًا','دخل الملح وخرج السكر','تجمد الماء داخل الخيار'],a:1},
+{k:'m',v:2,q:'سبب انخفاض درجة تجمد المحلول المائي:',o:['زيادة الضغط البخاري','قوى التجاذب بين الماء والمذاب تعيق تكوين بلورات الثلج','تطاير المذاب','نقص كثافة الماء'],a:1},
+{k:'m',v:3,q:'ماء البحر مقارنة بماء النهر عند نفس الضغط:',o:['يغلي عند درجة أقل ويتجمد عند درجة أعلى','يغلي عند درجة أعلى ويتجمد عند درجة أقل','يغلي ويتجمد عند نفس الدرجات','ضغطه البخاري أكبر'],a:1},
+{k:'m',v:1,q:'المحلول عبارة عن:',o:['خليط غير متجانس','خليط متجانس من مذيب ومذاب','مركب كيميائي نقي','عنصر'],a:1},
+{k:'e',v:2,q:'فسّر: يقل الضغط البخاري للماء عند إذابة مادة غير متطايرة فيه.',kw:['السطح|سطح','عدد|اقل|أقل','تجاذب|التجاذب|قوى','طاقه|طاقة'],m:'لأن جزيئات المذاب تشغل جزءًا من سطح السائل فيقل عدد جزيئات الماء المعرضة للتبخر، وقوى التجاذب بين الماء والمذاب تحتاج طاقة أكبر، فيقل التبخر.'},
+{k:'e',v:1,q:'عرّف الضغط الأسموزي.',kw:['ضغط','اختلاف|فرق','تركيز','الاقل|الأقل|المخفف','الاعلى|الأعلى|المركز'],m:'الضغط الناشئ في المحلول بسبب اختلاف تركيز المذاب بين أجزائه، ويجعل الماء يتحرك من المحلول الأقل تركيزًا إلى الأعلى تركيزًا.'},
+{k:'e',v:2,q:'ما سبب رش الملح على الطرق في البلاد الباردة؟',kw:['تجمد|التجمد','تنخفض|انخفاض|خفض|يقلل','انزلاق|الحوادث|حوادث'],m:'لأن إذابة الملح في مياه الأمطار تخفض درجة تجمدها فلا تتجمد على الطرق، فيقل انزلاق السيارات والحوادث.'}]);
+B('1-5',[
+{k:'m',v:2,q:'كائن مادته الوراثية حرة في السيتوبلازم ولا يحتوي على ميتوكوندريا:',o:['بدائي النواة','حقيقي النواة','نبات','حيوان'],a:0},
+{k:'m',v:2,q:'العبارة التي تربط بشكل صحيح بين الماء وتفاعلات الأيض:',o:['الماء يخزن الطاقة مباشرة','الماء وسط للتفاعلات الحيوية','الماء يوقف نشاط الإنزيمات','الماء يكوّن الغشاء البلازمي'],a:1},
+{k:'m',v:2,q:'العامل الذي يبطئ نشاط الإنزيم مباشرة:',o:['زيادة عدد الميتوكوندريا','رفع درجة الحرارة فوق الحد الأمثل','توفر مادة التفاعل بكثرة','زيادة حجم الفجوة العصارية'],a:1},
+{k:'m',v:3,q:'إذا أزيل الغشاء النووي من خلية حقيقية النواة، فإنها تشبه خلية:',o:['البكتيريا','الطلائعيات','الفطريات','الطحالب عديدة الخلايا'],a:0},
+{k:'m',v:2,q:'خلل الميتوكوندريا في الخلية يؤدي مباشرة إلى:',o:['توقف تكوين البروتين','نقص إنتاج الطاقة','فشل انقسام الخلية','توقف النتح'],a:1},
+{k:'m',v:1,q:'نسبة الماء في أجسام الثدييات حوالي:',o:['23%','47%','70%','97%'],a:2},
+{k:'m',v:1,q:'نسبة الماء الموجودة داخل خلايا الثدييات من كتلة الجسم حوالي:',o:['23%','47%','70%','11%'],a:1},
+{k:'m',v:1,q:'المادة التي يتكون منها جدار الخلية البكتيرية:',o:['السليلوز','الكيتين','الببتيدوجليكان','اللجنين'],a:2},
+{k:'m',v:1,q:'جدر خلايا الفطريات تتكون من:',o:['السليلوز','الكيتين','البكتين','الببتيدوجليكان'],a:1},
+{k:'m',v:2,q:'من الطلائعيات ذاتية التغذية:',o:['الأوليات','الطحالب الذهبية','الخميرة','البكتيريا'],a:1},
+{k:'m',v:1,q:'كل مما يلي من اللافقاريات ماعدا:',o:['قنديل البحر','نجم البحر','المحار','البرمائيات'],a:3,fx:1},
+{k:'m',v:1,q:'التركيب الذي يحيط بالخلية في جميع الكائنات الحية وينظم مرور المواد:',o:['الجدار الخلوي','الغشاء البلازمي','الفجوة العصارية','البلاستيدات'],a:1},
+{k:'m',v:2,q:'الفجوات العصارية في الخلية النباتية:',o:['كثيرة وصغيرة','قليلة وكبيرة ووسط الخلية','غير موجودة','تنتج الطاقة'],a:1},
+{k:'m',v:1,q:'العضية المسؤولة عن نقل المواد داخل الخلية:',o:['الميتوكوندريا','الشبكة الإندوبلازمية','النواة','البلاستيدات الخضراء'],a:1},
+{k:'m',v:2,q:'من أمثلة عمليات البناء:',o:['تكسير الجلوكوز في التنفس','تكوين البروتينات من الأحماض الأمينية','أكسدة الجلوكوز','إطلاق CO₂'],a:1},
+{k:'m',v:1,q:'الحد الأدنى من الطاقة اللازمة لبدء التفاعل الكيميائي:',o:['طاقة الوضع','طاقة التنشيط','الطاقة الداخلية','الحرارة الكامنة'],a:1},
+{k:'m',v:2,q:'الإنزيمات تزيد سرعة التفاعل عن طريق:',o:['زيادة طاقة التنشيط','خفض طاقة التنشيط','الاستهلاك في التفاعل','رفع درجة الحرارة'],a:1},
+{k:'m',v:3,q:'بعد انتهاء التفاعل الذي يحفزه الإنزيم:',o:['يتحول الإنزيم لنواتج','يبقى الإنزيم دون تغيير ويعيد العمل في تفاعل مماثل','يتلف الإنزيم دائمًا','يتحول لمادة تفاعل'],a:1},
+{k:'m',v:3,q:'تجربة: إنزيم الببسين في المعدة يعمل بكفاءة في وسط حمضي جدًّا، ولو نُقل لوسط قاعدي يتوقف نشاطه. هذا يدل على أن:',o:['لكل إنزيم pH مثالي يعمل عنده','الإنزيمات لا تتأثر بالـ pH','الإنزيم يعمل بآلية مختلفة في كل وسط','الوسط القاعدي يرفع طاقة التنشيط فقط'],a:0},
+{k:'e',v:2,q:'فسّر: يساعد الماء الكائنات الحية على الحفاظ على درجة حرارة داخلية مستقرة.',kw:['الحراره النوعيه|الحرارة النوعية|حرارته النوعية','عاليه|عالية|مرتفعة|مرتفعه','كميه كبيره|كمية كبيرة|دون ان|دون أن|ببطء'],m:'لأن الحرارة النوعية للماء عالية، فيمتص كمية كبيرة من الحرارة دون ارتفاع كبير في درجة حرارته، فتظل حرارة الجسم مستقرة.'},
+{k:'e',v:1,q:'قارن بين عمليات الهدم وعمليات البناء مع ذكر مثال لكل منهما.',kw:['تكسير|كسر','تطلق|إطلاق|اطلاق','تستهلك|استهلاك','التنفس|الجلوكوز','البناء الضوئي|البروتين|البروتينات'],m:'الهدم: كسر روابط جزيئات معقدة لإطلاق الطاقة مثل تكسير الجلوكوز في التنفس الخلوي. البناء: تكوين جزيئات معقدة من بسيطة مع استهلاك طاقة مثل البناء الضوئي وتكوين البروتينات.'},
+{k:'e',v:2,q:'اشرح آلية عمل الإنزيم بنظام القفل والمفتاح.',kw:['الموقع النشط|موقع نشط','مادة التفاعل|المادة المتفاعلة|يرتبط','نواتج|النواتج','دون تغيير|لا يتغير|بدون تغيير'],m:'يرتبط الموقع النشط للإنزيم ارتباطًا محددًا بمادة التفاعل (كالمفتاح في قفله) فتتحول المتفاعلات إلى نواتج بكفاءة، ويخرج الإنزيم دون تغيير ليحفز تفاعلًا آخر.'}]);
+B('1-6',[
+{k:'m',v:2,q:'من التكيفات التي تمكن أسماك الأعماق من مواجهة نقص الأكسجين:',o:['إبطاء معدل الأيض','الجسم المضغوط','زيادة تركيز الأملاح في الخلايا','الأوعية الدموية القوية'],a:0},
+{k:'m',v:2,q:'نوع التكيف الأسموزي الموجود في سمك السلمون عند انتقاله بين الماء العذب والمالح:',o:['تكيف سلوكي','تكيف فسيولوجي','تكيف تركيبي','تركيبي وفسيولوجي'],a:1},
+{k:'m',v:3,q:'هجرة سمك السلمون بين الماء العذب والمالح تعتبر:',o:['تكيفًا سلوكيًّا فقط','تكيفًا وظيفيًّا فقط','تكيفًا سلوكيًّا ووظيفيًّا معًا','ليست تكيفًا'],a:2,fx:1},
+{k:'m',v:1,q:'تعيش سمكة الجليد في المحيطات الجنوبية الباردة حتى عمق حوالي:',o:['2 km','20 km','200 km','2000 km'],a:0,fx:1},
+{k:'m',v:1,q:'الجسم الانسيابي والمخاط والقشور في الأسماك تقلل مقاومة الماء لحركتها، وهذا تكيف:',o:['سلوكي','وظيفي','تركيبي','أسموزي'],a:2},
+{k:'m',v:1,q:'أهمية المثانة الهوائية للأسماك العظمية:',o:['تساعد على الطفو','تحسن استخلاص الأكسجين','تقلل مقاومة الماء','تتحمل الضغط في الأعماق'],a:0},
+{k:'m',v:1,q:'التكيف هو:',o:['صفات تساعد الكائن على البقاء بشكل أفضل في نظامه البيئي','تغير في عدد أفراد النوع','انتقال الكائن لمكان آخر فقط','موت الكائنات الضعيفة'],a:0},
+{k:'m',v:2,q:'إصدار الحيتان أصواتًا للتواصل وصيد الفرائس تكيف:',o:['تركيبي','سلوكي','فسيولوجي','أسموزي'],a:1},
+{k:'m',v:2,q:'فتحات التنفس أعلى رأس الدلفين تكيف:',o:['سلوكي','تركيبي','فسيولوجي','غير موجود'],a:1},
+{k:'m',v:1,q:'تمتلك أسماك الأعماق عيونًا كبيرة جدًّا من أجل:',o:['تحمل الضغط','الرؤية في الظلام','الطفو','التنفس'],a:1},
+{k:'m',v:2,q:'سمكة الأفعى تتكيف مع نقص الأكسجين في الأعماق عن طريق:',o:['هيكل مرن','تركيز عالٍ من الهيموجلوبين في الدم','عيون صغيرة','زعانف كبيرة'],a:1},
+{k:'m',v:1,q:'التركيب الذي تتخلص به الأميبا من الماء الزائد:',o:['الفجوة العصارية','الفجوة المنقبضة','الكلية','الخياشيم'],a:1},
+{k:'m',v:2,q:'تتخلص أسماك الماء العذب من الماء الزائد عن طريق:',o:['الخياشيم في صورة أملاح','الكلى في صورة بول مخفف','الجلد','الكلى في صورة بول مركز'],a:1},
+{k:'m',v:2,q:'معظم أسماك الماء المالح تعوض الماء المفقود عن طريق:',o:['امتصاص الماء من الجلد','ابتلاع كميات كبيرة من ماء البحر','إنتاج بول مخفف','الفجوة المنقبضة'],a:1},
+{k:'m',v:2,q:'تتخلص أسماك الماء المالح من الأملاح الزائدة عن طريق:',o:['الكلى وخلايا متخصصة في الخياشيم','الفجوة المنقبضة','الزعانف','المثانة الهوائية'],a:0},
+{k:'m',v:3,q:'يحتفظ القرش بتركيز عالٍ من اليوريا في دمه، والنتيجة:',o:['ينخفض ضغطه الأسموزي فيدخل الماء بكثرة','يقترب ضغطه الأسموزي من ضغط ماء البحر فيقل فقد الماء','يتخلص من الأملاح','يزيد طفوه'],a:1},
+{k:'m',v:3,q:'لو نُقلت أميبا من الماء العذب إلى ماء مالح جدًّا، فإن الفجوة المنقبضة:',o:['يزداد نشاطها','يقل نشاطها لأن الماء الداخل يقل','لا تتأثر','تتحول لفجوة عصارية'],a:1,e:'في الوسط المالح يقل دخول الماء بالأسموزية، فلا تحتاج الخلية لطرد ماء زائد بنفس المعدل.'},
+{k:'m',v:3,q:'أي مما يلي يمثل تكيفًا فسيولوجيًّا يحتاج لتكيف تركيبي يدعمه؟',o:['تنظيم ضغط الدم العالي مع وجود شرايين وأوردة قوية','هجرة السلمون مع الزعانف','إصدار الأصوات مع العيون الكبيرة','المخاط مع القشور'],a:0},
+{k:'e',v:2,q:'كيف تتكيف أسماك الأعماق مع: (أ) نقص الأكسجين (ب) زيادة الضغط (ج) نقص الضوء؟ مع ذكر نوع كل تكيف.',kw:['الايض|الأيض|الهيموجلوبين','فسيولوجي|وظيفي','مضغوطه|مضغوطة|شرايين|مرن','تركيبي|تشريحي','عيون|عيونا|كبيره|كبيرة'],m:'(أ) إبطاء معدل الأيض أو زيادة الهيموجلوبين: فسيولوجي. (ب) أجسام مضغوطة وشرايين وأوردة قوية وهيكل مرن: تركيبي، وتنظيم ضغط الدم: فسيولوجي. (ج) عيون كبيرة جدًّا: تركيبي.'},
+{k:'e',v:2,q:'ما تأثير الماء العذب على الضغط الأسموزي لخلايا كائناته؟ وكيف تتعامل هذه الكائنات معه؟',kw:['يدخل|دخول','الفجوه المنقبضه|الفجوة المنقبضة|المنقبضة','الكلى|الكليه|الكلية','بول مخفف|مخفف'],m:'الضغط الأسموزي للوسط منخفض فيدخل الماء بكميات كبيرة؛ فتتخلص وحيدات الخلية منه بالفجوة المنقبضة، والأسماك بالكلى في صورة بول مخفف حتى لا تنفجر.'},
+{k:'e',v:3,q:'التكيفات الفسيولوجية تحتاج أحيانًا لتكيفات تركيبية. اذكر مثالًا.',kw:['ضغط الدم','شرايين|اوعيه|أوعية|اوردة|أوردة','قويه|قوية|متينه|متينة'],m:'تنظيم ضغط الدم ليتناسب مع الضغط العالي في الأعماق (فسيولوجي) يحتاج شرايين وأوردة قوية متينة تتحمل الضغط (تركيبي).'}]);
+B('1-7',[
+{k:'m',v:1,q:'كل مما يلي مصادر لثاني أكسيد الكربون الذائب في الماء ماعدا:',o:['الغلاف الجوي','الكائنات البحرية','تحلل المواد العضوية','البناء الضوئي'],a:3,fx:1},
+{k:'m',v:2,q:'من الرسم البياني لذوبانية الغازين في الماء، برفع درجة الحرارة:',o:['ذوبانية O₂ تقل بمعدل أكبر من CO₂','ذوبانية CO₂ تقل بمعدل أكبر من O₂','ذوبانية الغازين تقل بنفس المعدل','ذوبانية الغازين تزيد بنفس المعدل'],a:1},
+{k:'m',v:2,q:'زيادة نسبة CO₂ في الماء تؤدي إلى:',o:['زيادة التحمض وزيادة تكلس المرجان','زيادة التحمض ونقص تكلس المرجان','نقص التحمض وزيادة التكلس','نقص التحمض ونقص التكلس'],a:1,fx:1},
+{k:'m',v:2,q:'أي مما يلي يسبب انخفاض قيمة pH للماء؟',o:['زيادة O₂ الذائب','زيادة CO₂ الذائب','نقص O₂ الذائب','نقص CO₂ الذائب'],a:1},
+{k:'m',v:1,q:'عند اتحاد CO₂ مع الماء يتكون حمض:',o:['H₂CO₂','H₂CO₃','H₂CO₄','H₂CO₅'],a:1,fx:1},
+{k:'m',v:2,q:'زيادة CO₂ الذائب في الماء تؤدي إلى تحويل:',o:['كربونات الكالسيوم شحيحة الذوبان إلى بيكربونات كالسيوم ذائبة','كربونات الكالسيوم الذائبة إلى بيكربونات غير ذائبة','بيكربونات الكالسيوم غير الذائبة إلى كربونات ذائبة','بيكربونات الكالسيوم الذائبة إلى كربونات غير ذائبة'],a:0,fx:1},
+{k:'m',v:1,q:'المصدر الرئيسي للأكسجين الذائب في الماء:',o:['الهواء الجوي','الصخور','تحلل المواد العضوية','الكائنات المستهلكة'],a:0},
+{k:'m',v:2,q:'تزيد الأمواج والتيارات من ذوبان الأكسجين في الماء لأنها:',o:['ترفع حرارة الماء','تزيد معدل تبادل الغازات بين الجو والماء','تزيد ملوحة الماء','تقلل الضغط'],a:1},
+{k:'m',v:1,q:'تحصل النباتات المائية ومعظم الطحالب على CO₂ بخاصية:',o:['الأسموزية','الانتشار','النقل النشط','الترسيب'],a:1},
+{k:'m',v:2,q:'تركيز O₂ في الهواء أكبر من CO₂ بحوالي 500 مرة، بينما ذوبانيته في الماء:',o:['أكبر من CO₂ بـ 50 مرة','أقل من CO₂ بحوالي 50 مرة','تساوي ذوبانية CO₂','أكبر بـ 500 مرة'],a:1},
+{k:'m',v:1,q:'ذوبانية O₂ و CO₂ في ماء المحيط المالح مقارنة بالماء العذب:',o:['أكبر بنسبة 20 – 30%','أقل بنسبة 20 – 30%','متساوية','أقل بنسبة 50 مرة'],a:1},
+{k:'m',v:2,q:'الهيكل الخارجي للجمبري يتكون من:',o:['كربونات الكالسيوم','الكيتين','فوسفات الكالسيوم','السليلوز'],a:1},
+{k:'m',v:2,q:'الهيكل العظمي الداخلي للأسماك العظمية مثل البلطي يتكون أساسًا من:',o:['كربونات الكالسيوم والكيتين','فوسفات الكالسيوم وبروتين الكولاجين','السليلوز واللجنين','الببتيدوجليكان'],a:1},
+{k:'m',v:3,q:'انخفاض CO₂ في بحيرة بشكل كبير يؤدي إلى:',o:['زيادة التحمض','نقص البناء الضوئي ونقص الطاقة المتاحة في السلسلة الغذائية','زيادة التكلس فقط','زيادة الأكسجين الذائب بشكل كبير'],a:1},
+{k:'m',v:3,q:'بالنسبة لمرحلة البيض واليرقات في الكائنات البحرية، أخطر أثر لزيادة CO₂ في الماء هو:',o:['زيادة البناء الضوئي','التحمض وانخفاض pH','زيادة الطفو','انخفاض الحرارة'],a:1},
+{k:'m',v:3,q:'في حوض أسماك مغلق مزروع بنباتات مائية وُضع في الظلام لعدة أيام. المتوقع:',o:['زيادة O₂ ونقص CO₂','نقص O₂ وزيادة CO₂','لا يتغير شيء','زيادة الغازين معًا'],a:1,e:'في الظلام يتوقف البناء الضوئي ويستمر التنفس.'},
+{k:'m',v:2,q:'من آثار زيادة الأكسجين الذائب في الماء:',o:['إعاقة التنفس','زيادة نشاط الكائنات في السباحة والصيد والتكاثر','التحمض','ضعف التكلس'],a:1},
+{k:'m',v:1,q:'تعرف الذوبانية رياضيًّا بأنها:',o:['حجم المحلول ÷ كتلة الغاز الذائب','كتلة الغاز الذائب ÷ حجم المحلول','كتلة المذيب × حجمه','كثافة المحلول'],a:1},
+{k:'e',v:2,q:'قارن بين التحمض والتكلس من حيث تأثير زيادة نسبة CO₂ الذائب في الماء.',kw:['يزيد التحمض|زيادة التحمض|يزداد التحمض','الكربونيك|H2CO3|ph|pH','يقل التكلس|نقص التكلس|تقل','بيكربونات|Ca(HCO3)2|كربونات'],m:'زيادة CO₂ تزيد تكوين حمض الكربونيك فيزيد التحمض وينخفض pH، وتحول كربونات الكالسيوم إلى بيكربونات كالسيوم ذائبة فيقل التكلس.'},
+{k:'e',v:2,q:'اكتب معادلة البناء الضوئي، ووضح أهمية CO₂ فيها.',kw:['6CO2|6 CO2|6CO₂|ثاني اكسيد','C6H12O6|جلوكوز|الجلوكوز','ضوء|الشمس|كلوروفيل','عضويه|عضوية|كربوهيدرات'],m:'⁦6CO₂ + 12H₂O → C₆H₁₂O₆ + 6H₂O + 6O₂⁩ (في وجود ضوء الشمس والكلوروفيل). وCO₂ عنصر أساسي في تكوين المواد العضوية كالكربوهيدرات (الجلوكوز).'},
+{k:'e',v:3,q:'علل: قد تموت أسماك في بركة ضحلة في أيام الصيف الشديدة الحرارة.',kw:['حراره|حرارة|الحرارة','ذوبانيه|ذوبانية|يقل ذوبان|تقل','الاكسجين|الأكسجين|O2'],m:'لأن ارتفاع درجة الحرارة يقلل ذوبانية الأكسجين في الماء، فيقل الأكسجين الذائب المتاح لتنفس الأسماك.'}]);
+B('1-8',[
+{k:'m',v:1,q:'بزيادة عمق الماء، شدة الضوء تحت السطح:',o:['تزداد تدريجيًّا','تقل تدريجيًّا','تقل ثم تزداد','تزداد ثم تقل'],a:1,fx:1},
+{k:'m',v:1,q:'الترتيب الصحيح للمناطق الضوئية من أعلى لأسفل:',o:['الشفقية – المظلمة – المضاءة','المظلمة – المضاءة – الشفقية','المضاءة – الشفقية – المظلمة','الشفقية – المضاءة – المظلمة'],a:2,fx:1},
+{k:'m',v:2,q:'كمية الضوء النافذة من سطح الماء أكبر ما يمكن عندما تكون الزاوية بين الأشعة والسطح:',o:['0°','45°','90°','120°'],a:2,fx:1},
+{k:'m',v:1,q:'أي الألوان يمتص أولًا بعد اختراق الضوء لسطح الماء؟',o:['الأحمر والأزرق','البرتقالي والأزرق','البرتقالي والأحمر','الأحمر والأصفر'],a:2},
+{k:'m',v:2,q:'العبارة الصحيحة:',o:['عمق الماء يؤثر على الامتصاص فقط','عمق الماء يؤثر على الشدة فقط','عمق الماء يؤثر على امتصاص الضوء وشدته','عمق الماء لا يؤثر على الامتصاص ولا الشدة'],a:2,fx:1},
+{k:'m',v:1,q:'تحدث عملية البناء الضوئي بشكل رئيسي في الطبقات ........ من المسطحات المائية.',o:['السطحية','متوسطة العمق','العميقة','القاع السحيق'],a:0,fx:1},
+{k:'m',v:1,q:'الماء يمتص تقريبًا كل الأشعة تحت الحمراء من ضوء الشمس عند عمق:',o:['10 cm','10 m','100 m','1000 m'],a:0,fx:1},
+{k:'m',v:2,q:'عند عمق 10 m يمتص الماء من طاقة الضوء المرئي أكثر من:',o:['1%','10%','50%','99%'],a:2,fx:1},
+{k:'m',v:2,q:'حوالي 1% من الضوء المرئي يصل إلى عمق 100 m في المياه الاستوائية الصافية، ومعظمه:',o:['أحمر','برتقالي','أصفر','أزرق'],a:3},
+{k:'m',v:1,q:'ترتيب ألوان الطيف المرئي:',o:['أحمر، برتقالي، أصفر، أخضر، أزرق، نيلي، بنفسجي','بنفسجي، أحمر، أزرق، أخضر، أصفر، برتقالي، نيلي','أزرق، أحمر، أخضر، أصفر، برتقالي، نيلي، بنفسجي','أصفر، أحمر، أخضر، أزرق، بنفسجي، برتقالي، نيلي'],a:0,fx:1},
+{k:'m',v:2,q:'الألوان الدافئة التي يمتصها الماء أولًا تتميز بـ:',o:['طول موجي قصير','طول موجي طويل','تردد عالٍ جدًّا','عدم وجود طاقة'],a:1},
+{k:'m',v:2,q:'في المياه العكرة توجد الطحالب والنباتات المائية:',o:['على أعماق أكبر من المياه الصافية','أقرب للسطح','في القاع فقط','لا توجد'],a:1},
+{k:'m',v:1,q:'تزدهر الشعاب المرجانية في:',o:['المياه الباردة العميقة','المياه الدافئة الضحلة قرب خط الاستواء','المياه القطبية','الأنهار العذبة'],a:1},
+{k:'m',v:2,q:'من الأسماك التي تفضل المياه الأبرد بعيدًا عن خط الاستواء:',o:['التونة','الباراكودا','سمك القد','أسماك الشعاب'],a:2},
+{k:'m',v:2,q:'يعتدل مناخ غرب أوروبا بسبب:',o:['التيارات القطبية','تيار الخليج الذي ينقل الماء الدافئ من الاستواء','الرياح التجارية','ذوبان الجليد'],a:1},
+{k:'m',v:3,q:'غواص صوّر سمكة حمراء على عمق 30 m دون إضاءة صناعية فظهرت داكنة. التفسير:',o:['السمكة غيرت لونها','اللون الأحمر امتصه الماء قبل الوصول لهذا العمق','الضغط غير لون السمكة','الضوء الأزرق امتص أولًا'],a:1},
+{k:'m',v:3,q:'في المناطق القطبية شتاءً يتأثر الغذاء المتاح للكائنات البحرية لأن:',o:['الحرارة ترتفع','الإشعاع الشمسي قليل أو منعدم فيقل البناء الضوئي','تزيد ملوحة الماء','تزيد العوالق النباتية'],a:1},
+{k:'e',v:2,q:'علل: تكثر الطحالب والعوالق النباتية في الطبقات السطحية للمسطحات المائية.',kw:['ذاتيه|ذاتية|البناء الضوئي|بناء ضوئي','الضوء|ضوء|الاشعاع|الإشعاع','كافي|كاف|متوفر|سطحيه|السطحية'],m:'لأنها ذاتية التغذية تعتمد على البناء الضوئي، والإشعاع الشمسي الكافي متوفر في الطبقات السطحية.'},
+{k:'e',v:2,q:'علل: يعتبر الإشعاع الشمسي عاملًا حيويًّا في الحفاظ على التوازن البيئي في البيئات المائية.',kw:['البناء الضوئي|بناء ضوئي','حراره|حرارة|درجه الحرارة|درجة الحرارة','توزيع','تيارات|التيارات'],m:'لأنه أساس البناء الضوئي الذي تقوم عليه الحياة البحرية، ويؤثر على درجة حرارة الماء وتوزيع الكائنات البحرية، ويساهم في تكوين التيارات المحيطية.'},
+{k:'e',v:2,q:'علل: تزدهر الشعاب المرجانية في المياه الدافئة الضحلة قرب خط الاستواء.',kw:['الاشعاع|الإشعاع|ضوء','طوال العام|طول العام|متوفر','الطحالب التكافليه|الطحالب التكافلية|تكافليه|تكافلية','الغذاء|غذاء'],m:'لأن الإشعاع الشمسي متوفر هناك طوال العام فينشط نمو الطحالب التكافلية داخل أنسجة المرجان التي تمده بالغذاء.'}]);
+B('1-9',[
+{k:'m',v:1,q:'للسائل ضغط عند أي نقطة فيه يساوي ........ عمود السائل الذي يعلوها والمؤثر على وحدة المساحات حولها.',o:['كثافة','حجم','وزن','كتلة'],a:2},
+{k:'m',v:1,q:'يزداد الضغط المائي بمقدار حوالي ........ لكل 10 m تحت السطح.',o:['1 باسكال','10 باسكال','1 ضغط جوي','10 ضغط جوي'],a:2,fx:1},
+{k:'m',v:1,q:'الوظيفة الأساسية للمثانة الهوائية في الأسماك التي تعيش في الأعماق المتوسطة:',o:['إنتاج الحرارة','المساعدة في الهضم','التحكم في الطفو','تخزين الأكسجين'],a:2},
+{k:'m',v:2,q:'كيف تتكيف الأسماك التي تعيش في الأعماق الكبيرة مع الضغط العالي؟',o:['بزيادة حجم المثانة الهوائية','أجسام مدمجة ومكونات بروتينية وسوائل داخلية تتحمل الضغط','بزيادة معدل ضربات القلب','بزيادة حجم الخياشيم'],a:1},
+{k:'m',v:2,q:'أهمية زيادة الأحماض الدهنية غير المشبعة في أغشية خلايا كائنات الأعماق:',o:['تزيد صلابة الأغشية','تحافظ على سيولة الأغشية وثباتها تحت الضغط','تزيد نفاذية الأغشية للأملاح','تقلل مساحة الأغشية'],a:1},
+{k:'m',v:1,q:'الضغط الجوي المعتاد عند 0 °C يساوي:',o:['1.013 × 10³ N/m²','1.013 × 10⁵ N/m²','10⁵ atm','76 mmHg'],a:1},
+{k:'m',v:2,q:'الضغط الكلي عند عمق 100 m في البحر تقريبًا:',o:['10 atm','11 atm','100 atm','1 atm'],a:1},
+{k:'m',v:2,q:'عند نفس العمق، الضغط في ماء البحر ........ منه في بحيرة عذبة.',o:['أكبر','أقل','يساوي','نصف'],a:0},
+{k:'m',v:1,q:'القوة الناتجة عن ضغط السائل على جسم مغمور تكون:',o:['موازية لسطحه','عمودية على سطحه','في اتجاه واحد لأعلى فقط','صفرًا'],a:1},
+{k:'m',v:1,q:'السوائل تختلف عن الغازات في أنها:',o:['تنضغط بسهولة','تقاوم الانضغاط فحجمها ثابت تقريبًا','تشغل أي حيز','لا تسري'],a:1},
+{k:'m',v:2,q:'من الأسماك الغضروفية:',o:['البلطي','البوري','القرش','السلمون'],a:2},
+{k:'m',v:2,q:'يتميز الهيكل الغضروفي عن العظمي بأنه:',o:['أثقل وأصلب','أكثر مرونة وأخف','لا يدعم الجسم','من فوسفات الكالسيوم فقط'],a:1},
+{k:'m',v:2,q:'سمكة الراي تعتمد في التحكم في العمق على:',o:['مثانة مملوءة بالغاز','كبد كبير غني بالزيت','زعانف ضخمة','الخياشيم'],a:1},
+{k:'m',v:3,q:'سمكة لها مثانة هوائية غازية سُحبت بسرعة من عمق 800 m إلى السطح. المتوقع:',o:['تنكمش المثانة','تتمدد المثانة بشدة لانخفاض الضغط','لا يتغير حجم المثانة','تمتلئ المثانة بالماء'],a:1,e:'الغاز قابل للانضغاط والتمدد، وانخفاض الضغط المفاجئ يجعله يتمدد.'},
+{k:'n',v:2,q:'احسب الضغط المائي فقط (بوحدة atm) عند عمق 250 m تقريبًا.',n:25,u:'atm',tol:0.1},
+{k:'n',v:2,q:'احسب الضغط الكلي (بوحدة atm) عند عمق 50 m في البحر.',n:6,u:'atm',tol:0.05},
+{k:'n',v:2,q:'ضغط 2 × 10⁵ N/m² يؤثر على سطح مساحته 0.5 m². احسب القوة بالنيوتن.',n:100000,u:'N'},
+{k:'n',v:3,q:'احسب الضغط الكلي بوحدة N/m² على غواص عند عمق 40 m (1 atm = 1.013 × 10⁵ N/m²).',n:506500,u:'N/m²',tol:1000,e:'5 atm × 1.013 × 10⁵ = 5.065 × 10⁵ N/m²'},
+{k:'e',v:2,q:'علل: لسمكة الراي مثانة تحتوي على سوائل بدلًا من الغازات.',kw:['الغاز|الغازات','تنضغط|الانضغاط|قابله للانضغاط|قابلة','تنهار|انهيار|لا تنهار','السوائل|سوائل|تقاوم'],m:'لأن الغازات قابلة للانضغاط فقد تنهار المثانة الغازية تحت الضغط الهائل في الأعماق، أما السوائل فتقاوم الانضغاط.'},
+{k:'e',v:2,q:'علل: تتميز الكائنات التي تعيش في الأعماق الكبيرة بأجسام مدمجة ومكونات بروتينية وسوائل داخلية.',kw:['الضغط|ضغط','شديد|هائل|عالي|كبير','تتحمل|تحمل|تقاوم'],m:'لتتحمل الضغط المائي الشديد جدًّا في الأعماق الأكبر من 2000 m.'},
+{k:'e',v:1,q:'ما الدور الذي تلعبه المثانة الهوائية في بعض الأسماك العظمية؟',kw:['الطفو|طفو','الاتزان|اتزان|توازن','الاعماق|الأعماق|تتحرك بين'],m:'تتحكم في الطفو والاتزان في الماء، وتساعد السمكة على التحرك بين الأعماق المختلفة كما في هجرة السلمون.'}]);
+B('1-10',[
+{k:'m',v:2,q:'دور الأسماك المفترسة في الحفاظ على التوازن البيئي في النظم المائية:',o:['تقليل أعداد الأسماك الصغيرة','التحكم في أعداد المفترسات','تقليل المغذيات','تقليل نمو الطحالب'],a:0},
+{k:'m',v:2,q:'زيادة مستويات المغذيات في النظام المائي بشكل مفرط تؤدي إلى:',o:['نقص معدل نمو النباتات','زيادة التنوع البيولوجي','نمو غير طبيعي للطحالب','استقرار النظام البيئي'],a:2},
+{k:'m',v:2,q:'من أمثلة تأثير الصيد الجائر على التوازن البيئي:',o:['تحسن جودة المياه','انخفاض أعداد الأسماك المفترسة','زيادة التنوع البيولوجي','استقرار أعداد الفرائس'],a:1},
+{k:'m',v:1,q:'السبب الرئيسي لفقد التنوع البيولوجي في النظم المائية:',o:['الصيد المستدام','تدمير الموائل','الافتراس الطبيعي','توازن المغذيات'],a:1},
+{k:'m',v:1,q:'دور الإنسان في الحفاظ على التوازن البيئي:',o:['إهمال إدارة الموارد','الحفاظ على الموارد الطبيعية','زيادة التلوث','الإفراط في استخدام المياه'],a:1},
+{k:'m',v:1,q:'كل مما يلي من أدوار الإنسان في الحفاظ على التوازن البيئي ماعدا:',o:['الحفاظ على الموارد الطبيعية','الحد من برامج التوعية البيئية','تعزيز التنمية المستدامة','تجنب التلوث والإفراط في استخدام الموارد'],a:1,fx:1},
+{k:'m',v:2,q:'تساهم التنمية المستدامة في الحفاظ على التوازن البيئي عن طريق:',o:['زيادة التلوث','تلبية الاحتياجات الحالية بمسؤولية دون الإضرار بالأجيال القادمة','تجاهل احتياجات الأجيال القادمة','تشجيع الزراعة غير المستدامة'],a:1},
+{k:'m',v:1,q:'أي الأنشطة البشرية التالية يساهم إيجابيًّا في التوازن البيئي؟',o:['الصيد الجائر','استخدام تقنيات نظيفة ومستدامة','زيادة الأسمدة في البيئات المائية','الصيد المفرط للتحكم في الأعداد'],a:1},
+{k:'m',v:1,q:'كل مما يلي آثار سلبية للأنشطة البشرية على النظم المائية ماعدا:',o:['التلوث بالمبيدات والمعادن الثقيلة','برامج التنمية المستدامة','الصيد الجائر','تدمير الشعاب المرجانية'],a:1,fx:1},
+{k:'m',v:1,q:'كيف تتدفق الطاقة في الشبكة الغذائية المائية؟',o:['من المنتجات كالطحالب إلى المستهلكات كالأسماك العشبية والمفترسة','من المفترسات مباشرة إلى النباتات','من النيتروجين إلى الفوسفور','من كائنات الأعماق إلى السطح'],a:0},
+{k:'m',v:1,q:'من أهم عواقب عدم حماية النظم البيئية المائية:',o:['تحسن التوازن البيئي','فقد التنوع البيولوجي','تحسن جودة المياه','زيادة تنوع الأنواع'],a:1},
+{k:'m',v:2,q:'الهدف الرئيسي من الحفاظ على التوازن البيئي في النظم المائية:',o:['زيادة أعداد كل الكائنات','الحفاظ على الاستقرار الديناميكي للنظام البيئي','زيادة إنتاج الأسماك فقط','منع تدفق الطاقة'],a:1},
+{k:'m',v:1,q:'أي الأنشطة التالية قد يؤدي لاختلال التوازن في النظم المائية؟',o:['التلوث','الصيد الجائر','تدمير الموائل','جميع ما سبق'],a:3,fx:1},
+{k:'m',v:3,q:'في الشعاب المرجانية، لو تم صيد الأسماك المفترسة بكثافة، فالنتيجة المتوقعة:',o:['تزدهر الشعاب أكثر','تزيد قنافذ البحر بشكل غير طبيعي وتدمر الشعاب','تقل قنافذ البحر','لا تتأثر الشعاب'],a:1},
+{k:'m',v:3,q:'في السلسلة: طحالب ← عوالق حيوانية ← أسماك صغيرة ← أسماك مفترسة. لو استُهلكت الأسماك الصغيرة بأعداد كبيرة فإن:',o:['العوالق الحيوانية تقل والطحالب تزيد','العوالق الحيوانية تزيد فيتأثر نمو الطحالب','الطحالب والعوالق يزيدان','لا يتغير شيء'],a:1},
+{k:'m',v:3,q:'مصنع يعيد تدوير مياهه ويمنع صرف مخلفاته الصناعية في النيل. هذا السلوك يطبق مفهوم:',o:['الصيد الجائر','التنمية المستدامة','تدمير الموائل','الاستغلال المفرط'],a:1},
+{k:'m',v:2,q:'من التحديات التي تهدد استدامة نهر النيل:',o:['التلوث والاستغلال المفرط والتغير المناخي','زيادة التوعية','التنمية المستدامة','الري الحديث'],a:0},
+{k:'m',v:3,q:'شركة تصرف مياهًا ملوثة بالمبيدات والمعادن الثقيلة في مجرى مائي. الأثر الأدق:',o:['تحسين جودة المياه','تأثير سلبي على جودة المياه يضر الكائنات مباشرة','زيادة التنوع البيولوجي','لا تأثير'],a:1},
+{k:'e',v:2,q:'وضح أهمية توازن المغذيات في البيئات المائية.',kw:['النيتروجين|نيتروجين','الفوسفور|فوسفور','الطحالب|طحالب|النباتات','السلسله|السلسلة|الغذائيه|الغذائية','غير طبيعي|مفرط|المفرطة'],m:'النيتروجين والفوسفور ضروريان لنمو النباتات والطحالب أساس السلسلة الغذائية، وتوازنهما يمنع النمو غير الطبيعي للطحالب الناتج عن زيادتهما المفرطة.'},
+{k:'e',v:2,q:'وضح الأثر السلبي للصيد الجائر على التوازن البيئي.',kw:['المفترسه|المفترسة|مفترسة','تزيد|زيادة|يزيد','الصغيره|الصغيرة|الصغير','الموارد|الغذاء|الغذائية','يختل|اختلال'],m:'يقل عدد الأسماك المفترسة فتزيد الأسماك الصغيرة بشكل مفرط وتستهلك الموارد الغذائية بإفراط، فيختل التوازن.'},
+{k:'e',v:1,q:'عرّف التنمية المستدامة.',kw:['تلبي|تلبية','الحالي|الحاضر','القادمه|القادمة|المستقبل','دون|بدون'],m:'تنمية تلبي احتياجات الجيل الحالي دون الإضرار بقدرة الأجيال القادمة على تلبية احتياجاتها.'},
+{k:'e',v:1,q:'اذكر ثلاث ممارسات يومية صديقة للبيئة.',kw:['ترشيد|الماء|المياه','الطاقه|الطاقة|الكهرباء','فرز|المخلفات|النفايات','المواصلات|الدراجات|دراجة'],m:'ترشيد استهلاك الماء والطاقة، وفرز المخلفات، واستخدام المواصلات العامة أو الدراجات.'}]);
+B('2-1',[
+{k:'m',v:2,q:'رغم وفرة النيتروجين في الغلاف الجوي، فإن أكاسيده توجد بكميات قليلة جدًّا لأن:',o:['النيتروجين ينتج من تحلل الكائنات','وجود رابطة ثلاثية قوية بين ذرتيه تجعله خاملًا غالبًا','يتفاعل مع الأكسجين في درجات الحرارة المنخفضة','يتفاعل مع الأكسجين أثناء سقوط الأمطار'],a:1},
+{k:'m',v:1,q:'أكثر الغازات وفرة في الغلاف الجوي:',o:['الأكسجين','الأرجون','النيتروجين','ثاني أكسيد الكربون'],a:2},
+{k:'m',v:1,q:'يشكل الأكسجين حوالي ........ من حجم الهواء الجوي.',o:['0.04%','0.93%','21%','78%'],a:2,fx:1},
+{k:'m',v:1,q:'الطبقة التي تمتص الأشعة فوق البنفسجية قصيرة الموجة:',o:['الأرجون','الأوزون','النيتروجين','الأكسجين'],a:1},
+{k:'m',v:1,q:'تمتد طبقة الأوزون تقريبًا من ارتفاع:',o:['10 – 20 km','10 – 50 km','20 – 40 km','20 – 50 km'],a:2,fx:1},
+{k:'m',v:2,q:'سُمك طبقة الثرموسفير تقريبًا:',o:['30 km','40 km','620 km','700 km'],a:2,fx:1,e:'700 − 80 = 620 km'},
+{k:'m',v:2,q:'درجة الحرارة عند قمة جبل ارتفاعه 2 km إذا كانت الحرارة عند السطح 5 °C:',o:['0 °C','1.5 °C','−1.5 °C','−8 °C'],a:3,e:'5 − 6.5 × 2 = −8 °C'},
+{k:'m',v:1,q:'طبقة الغلاف الجوي الأقل حرارة والتي تصل حرارتها لحوالي −93 °C:',o:['الميزوسفير','الإكسوسفير','الستراتوسفير','التروبوسفير'],a:0},
+{k:'m',v:1,q:'تحدث معظم ظواهر الطقس في طبقة:',o:['التروبوسفير','الستراتوسفير','الميزوسفير','الثرموسفير'],a:0},
+{k:'m',v:1,q:'نسبة الأرجون في الغلاف الجوي حوالي:',o:['0.04%','0.93%','21%','78%'],a:1,fx:1},
+{k:'m',v:2,q:'سبب انخفاض درجة الحرارة بالارتفاع في التروبوسفير:',o:['زيادة الضغط فينكمش الهواء','قلة الضغط فيتمدد الهواء ويستهلك من طاقة حركة جزيئاته','امتصاص الأوزون للأشعة','قرب الطبقة من الشمس'],a:1},
+{k:'m',v:1,q:'الطبقة الانتقالية التي تمنع اختلاط هواء التروبوسفير البارد بهواء الستراتوسفير الدافئ:',o:['الأيونوسفير','التروبوبوز','الإكسوسفير','الميزوسفير'],a:1},
+{k:'m',v:2,q:'سبب ارتفاع درجة الحرارة داخل طبقة الأوزون بالارتفاع:',o:['احتراق الشهب','امتصاص الأوزون للأشعة فوق البنفسجية','الأنشطة البشرية','الضغط المرتفع'],a:1},
+{k:'m',v:1,q:'تفضل طبقة الستراتوسفير لتحليق الطائرات لأن:',o:['حرارتها مرتفعة جدًّا','حركة الهواء فيها أفقية ومستقرة','الأكسجين فيها كثير','تعكس موجات الراديو'],a:1},
+{k:'m',v:1,q:'تحترق معظم الشهب في طبقة:',o:['التروبوسفير','الستراتوسفير','الميزوسفير','الإكسوسفير'],a:2},
+{k:'m',v:2,q:'تستخدم طبقة الأيونوسفير في الاتصالات اللاسلكية البعيدة لأنها:',o:['تمتص موجات الراديو','تعكس الموجات الكهرومغناطيسية (الراديو)','شديدة البرودة','كثيفة جدًّا'],a:1},
+{k:'m',v:2,q:'سبب تأين الذرات في الأيونوسفير:',o:['امتصاص أشعة عالية التردد مثل X وجاما','البرق','الضغط العالي','الأوزون'],a:0},
+{k:'m',v:3,q:'يحدث الشفق القطبي قرب القطبين لأن:',o:['الحرارة هناك منخفضة','المجال المغناطيسي للأرض يوجه الجسيمات المشحونة من الشمس نحو القطبين','الأوزون أكثر هناك','الشمس عمودية على القطبين'],a:1},
+{k:'m',v:1,q:'الطبقة المثالية لوضع الأقمار الصناعية:',o:['التروبوسفير','الستراتوسفير','الميزوسفير','الإكسوسفير'],a:3},
+{k:'m',v:2,q:'سرعة الإفلات من الأرض حوالي:',o:['7.9 km/s','11.2 km/s','112 km/s','1.12 km/s'],a:1},
+{k:'m',v:3,q:'يحتفظ الكوكب بغاز معين في غلافه الجوي عندما:',o:['Vrms ≥ Ve','Vrms < Ve','Vrms = 0','Ve = 0'],a:1,fx:1},
+{k:'m',v:3,q:'تزيد السرعة الفعالة لجزيئات الغاز (Vrms) كلما:',o:['زادت الكتلة الجزيئية وقلت الحرارة','قلت الكتلة الجزيئية وزادت الحرارة','زادت الكتلة والحرارة معًا','قلت الكتلة والحرارة معًا'],a:1,fx:1},
+{k:'m',v:3,q:'سطح عطارد شديد السخونة نهارًا ويبرد بسرعة ليلًا لأن:',o:['له غلاف جوي سميك','ليس له غلاف جوي يحتفظ بالحرارة','بعيد عن الشمس','يدور ببطء فقط'],a:1},
+{k:'n',v:2,q:'جبل سيناء ارتفاعه حوالي 2285 m. إذا كانت الحرارة عند قاعدته 32 °C، احسب الحرارة عند ارتفاع 528 m فوق القاعدة (لأقرب رقم عشري).',n:28.6,u:'°C',tol:0.5,e:'32 − 6.5 × 0.528 = 28.57 ≈ 29 °C'},
+{k:'n',v:2,q:'طائرة على ارتفاع 8 km. إذا كانت حرارة سطح الأرض 15 °C، احسب الحرارة عند الطائرة.',n:-37,u:'°C',tol:0.1,e:'15 − 6.5 × 8 = −37 °C'},
+{k:'n',v:3,q:'متسلق جبل سجّل −2 °C عند القمة و24 °C عند السطح. احسب ارتفاع الجبل بالكيلومتر.',n:4,u:'km',tol:0.05,e:'الفرق 26 °C ÷ 6.5 = 4 km'},
+{k:'e',v:2,q:'علل: نسبة أكاسيد النيتروجين في الهواء قليلة جدًّا.',kw:['خامل|خاملا','رابطه ثلاثيه|رابطة ثلاثية|ثلاثية'],m:'لأن النيتروجين خامل غالبًا لوجود رابطة ثلاثية قوية بين ذرتيه، ولا يتفاعل إلا في ظروف خاصة كالبرق أو الحرارة العالية جدًّا.'},
+{k:'e',v:2,q:'علل: ثاني أكسيد الكربون مهم للنبات.',kw:['البناء الضوئي|بناء ضوئي','الجلوكوز|الغذاء|مواد عضويه|عضوية|كربوهيدرات'],m:'لأن النبات يمتصه ويستخدمه في عملية البناء الضوئي لتكوين الغذاء (الجلوكوز والمواد العضوية) ويطلق الأكسجين.'},
+{k:'e',v:2,q:'علل: تقل درجة حرارة الهواء بالارتفاع في التروبوسفير.',kw:['الضغط|ضغط','يتمدد|تمدد','طاقه|طاقة','حركه|حركة|الحركة'],m:'لأن الضغط الجوي يقل بالارتفاع فيتمدد الهواء، والتمدد يحتاج طاقة تؤخذ من طاقة حركة جزيئات الهواء فيبرد.'},
+{k:'e',v:3,q:'فسر: الأرض تحتفظ بغلافها الجوي بينما عطارد ليس له غلاف جوي.',kw:['سرعه الافلات|سرعة الإفلات|Ve','السرعه الفعاله|السرعة الفعالة|Vrms','اقل|أقل|اكبر|أكبر|تهرب'],m:'لأن السرعة الفعالة لجزيئات الغازات حول الأرض أقل من سرعة الإفلات منها (11.2 km/s) فلا تهرب، أما في عطارد (أصغر كوكب وقريب من الشمس) فتصل سرعة الجزيئات لسرعة الإفلات أو تتعداها فتهرب للفضاء.'}]);
+B('2-2',[
+{k:'m',v:2,q:'يمتص الأوزون فوتونات طولها الموجي:',o:['200 nm','250 nm','350 nm','400 nm'],a:1},
+{k:'m',v:1,q:'نوع التفاعل الممثل بالمعادلة O₂ ⎯UV→ O + O:',o:['تفكك ضوئي','تفكك نووي','تفكك حراري','تفكك أيوني'],a:0},
+{k:'m',v:1,q:'عند كسر الرابطة بين ذرتي الأكسجين في جزيء O₂ بالتفكك الضوئي ينتج:',o:['أيونا أكسجين O²⁻','ذرتا أكسجين منفردتان O','ذرة أكسجين وأيون أكسجين','ذرتان وأيونان'],a:1},
+{k:'m',v:2,q:'الطول الموجي للأشعة فوق البنفسجية الذي يسبب تفككًا ضوئيًّا للرابطة في جزيء الأكسجين:',o:['230 nm','240 nm','290 nm','305 nm'],a:0,fx:1,e:'التفكك يحدث بأطوال أقصر من 240 nm.'},
+{k:'m',v:1,q:'يتكون جزيء الأوزون من اتحاد:',o:['جزيئي أكسجين O₂','ذرتي أكسجين منفردتين','ثلاث ذرات منفردة','ذرة أكسجين منفردة مع جزيء أكسجين'],a:3},
+{k:'m',v:3,q:'يتكون الضباب الدخاني نتيجة تراكم نواتج كل التفاعلات التالية ماعدا:',o:['تفاعل النيتروجين مع الأكسجين أثناء البرق','تفاعل الأكسجين مع الكبريت في ظروف مناسبة','تفاعل الهيدروجين مع الأكسجين في ظروف مناسبة','تفاعل أكاسيد النيتروجين مع الهيدروكربونات في ضوء الشمس'],a:2,fx:1,e:'تفاعل الهيدروجين مع الأكسجين ينتج ماء، وليس ملوثًا للضباب الدخاني.'},
+{k:'m',v:1,q:'الأشعة فوق البنفسجية مقارنة بالضوء المرئي:',o:['أطول موجة وأقل طاقة','أقصر موجة وأعلى طاقة','نفس الطول الموجي','ليس لها طاقة'],a:1},
+{k:'m',v:1,q:'من استخدامات مصابيح الأشعة فوق البنفسجية:',o:['تعقيم أدوات الجراحة وكشف العملات المزيفة','تسخين الطعام','الاتصالات اللاسلكية','التصوير بالأشعة السينية'],a:0},
+{k:'m',v:1,q:'السبب الرئيسي لاستنزاف طبقة الأوزون:',o:['ثاني أكسيد الكربون','مركبات الكلور والبروم مثل CFCs','بخار الماء','الأرجون'],a:1},
+{k:'m',v:2,q:'من آثار زيادة الأشعة فوق البنفسجية على العين:',o:['قصر النظر','المياه البيضاء (الكتاراكت)','عمى الألوان','المياه الزرقاء'],a:1},
+{k:'m',v:2,q:'الخلايا المناعية التي تتأثر بالأشعة فوق البنفسجية فتضعف المناعة:',o:['خلايا الدم الحمراء','الخلايا التائية المساعدة','الصفائح الدموية','الخلايا العصبية'],a:1},
+{k:'m',v:2,q:'من أنواع سرطان الجلد المرتبطة بالأشعة فوق البنفسجية:',o:['الميلانوما','اللوكيميا','الكتاراكت','الربو'],a:0},
+{k:'m',v:2,q:'الاتفاقية الدولية التي منعت إنتاج كثير من المواد المستنزفة للأوزون:',o:['اتفاقية باريس','بروتوكول مونتريال','بروتوكول كيوتو','اتفاقية جنيف'],a:1},
+{k:'m',v:2,q:'من البدائل الآمنة لغاز التبريد CFCs في الأجهزة الحديثة:',o:['الهالون','غاز 410A','الكلور','البروم'],a:1},
+{k:'m',v:2,q:'يجب تجنب طفايات الحريق المحتوية على الهالون لأنه يحتوي على:',o:['الكلور فقط','البروم أحد أقوى المواد المستنزفة للأوزون','النيتروجين','ثاني أكسيد الكربون'],a:1},
+{k:'m',v:1,q:'يتكون الأوزون في التروبوسفير من تفاعل:',o:['الأكسجين مع النيتروجين في الظلام','أكاسيد النيتروجين مع الهيدروكربونات في وجود ضوء الشمس','CO₂ مع الماء','الكلور مع الأوزون'],a:1},
+{k:'m',v:2,q:'من الآثار السلبية للأوزون في التروبوسفير:',o:['حماية الجلد من UV','حرق أوراق النبات وتآكل البلاستيك والمطاط','زيادة البناء الضوئي','تعقيم الهواء'],a:1},
+{k:'m',v:3,q:'بديل منظفات تحتوي على مركبات الكلور للحفاظ على الأوزون:',o:['منظفات فيها بروم','الخل وبيكربونات الصوديوم','الهالون','الكلوروفورم'],a:1},
+{k:'m',v:3,q:'لو اختفت طبقة الأوزون تمامًا، فأول ما يتأثر:',o:['زيادة الأشعة تحت الحمراء','زيادة وصول الأشعة فوق البنفسجية الضارة وتلف DNA الخلايا','انخفاض حرارة الأرض','زيادة الأمطار'],a:1},
+{k:'e',v:1,q:'ما المقصود باستنزاف طبقة الأوزون؟',kw:['تدهور|التدهور|تآكل|ترقق','تدريجي|التدريجي','الكلور|البروم|CFCs|الكلوروفلوروكربون'],m:'التدهور التدريجي لطبقة الأوزون الواقية، ويحدث أساسًا بسبب مركبات الكلور والبروم مثل CFCs الناتجة من الأنشطة الصناعية.'},
+{k:'e',v:2,q:'اكتب خطوتي تكوين الأوزون.',kw:['تفكك ضوئي|التفكك الضوئي','240','O + O2|ذره|ذرة','O3|اوزون|أوزون'],m:'(1) تفكك ضوئي: الأشعة فوق البنفسجية الأقصر من 240 nm تكسر رابطة O₂ إلى ذرتي O. (2) تتحد ذرة O مع جزيء O₂ فيتكون O₃.'},
+{k:'e',v:2,q:'كيف يؤثر الأوزون في التروبوسفير سلبًا على النباتات؟',kw:['حرق|يحرق','الاوراق|الأوراق|أوراق','البناء الضوئي|بناء ضوئي','المحاصيل|نمو|جوده|جودة'],m:'يحرق أوراق النبات فتقل قدرتها على البناء الضوئي، ويتلف النباتات والمحاصيل فيقل نموها وجودتها.'},
+{k:'e',v:2,q:'اذكر خطوتين لتقليل استنزاف طبقة الأوزون.',kw:['صديقه|صديقة|الخل|بيكربونات','CFCs|التبريد|410A|الثلاجات','الهالون|طفايات'],m:'استخدام منتجات صديقة للأوزون كالخل وبيكربونات الصوديوم، وتجنب أجهزة التبريد التي تستخدم CFCs واستخدام بدائل مثل 410A، وتجنب طفايات الهالون.'}]);
+B('2-3',[
+{k:'m',v:1,q:'يستخدم ........ لقياس الضغط الجوي.',o:['الترمومتر','الهيدروميتر','البارومتر','الهيجرومتر'],a:2},
+{k:'m',v:2,q:'إذا كان الضغط الجوي عند قمة جبل 750 mmHg فإنه يساوي (الضغط المعتاد 1.013 × 10⁵ N/m² = 76 cmHg):',o:['99967.11 N/m²','89967.11 N/m²','101300 N/m²','1013 N/m²'],a:0},
+{k:'m',v:2,q:'العبارة الصحيحة عن تأثير الضغط الجوي على الأكسجين المتاح للتنفس:',o:['أقل في مناطق الضغط المنخفض','أكثر في مناطق الضغط المنخفض','متساوٍ في كل المناطق','أقل أو يساوي في الضغط المنخفض'],a:0},
+{k:'m',v:2,q:'جسم درجة حرارته 283 K تساوي بمقياس فهرنهايت:',o:['10 °F','30 °F','50 °F','70 °F'],a:2,fx:1},
+{k:'m',v:1,q:'درجة غليان الماء النقي تساوي:',o:['100 K','212 °F','373 °F','273 K'],a:1},
+{k:'m',v:3,q:'جبل سيناء ارتفاعه حوالي 2285 m، والحرارة عند قاعدته 32 °C. الحرارة عند ارتفاع 528 m فوق القاعدة تقريبًا:',o:['16 °C','35 °C','19 °C','29 °C'],a:3},
+{k:'m',v:2,q:'8 مللي بار تساوي:',o:['800 N/m²','100 N/m²','0.01 N/m²','0.1 N/m²'],a:0,fx:1,e:'1 mbar = 100 N/m²'},
+{k:'m',v:2,q:'من صور التكيف مع التجمد:',o:['إنتاج كمية كبيرة من البروتينات قبل البيات كما في ضفدع الخشب','إنتاج كمية كبيرة من الدهون قبل البيات كما في ضفدع الخشب','إنتاج بروتينات مضادة للتجمد كما في سمكة الجليد','إنتاج جلوكوز مضاد للتجمد كما في سمكة الجليد'],a:2},
+{k:'m',v:1,q:'المقياس المستخدم في مصر لقياس درجة الحرارة:',o:['فهرنهايت','سيلزيوس','كلفن','رانكين'],a:1},
+{k:'m',v:1,q:'انتقال الحرارة بدون وسط مادي يتم بـ:',o:['التوصيل','الحمل','الإشعاع','التبخر'],a:2},
+{k:'m',v:2,q:'الطيران الحراري للطيور تطبيق على انتقال الحرارة بـ:',o:['التوصيل','الحمل','الإشعاع','الانعكاس'],a:1},
+{k:'m',v:1,q:'من المواد رديئة التوصيل للحرارة:',o:['الحديد','النحاس','الفلين','الألومنيوم'],a:2},
+{k:'m',v:2,q:'يخزن ضفدع الخشب كمادة مانعة للتجمد في أعضائه الحيوية:',o:['البروتينات المضادة للتجمد','الجلوكوز','الدهون','اليوريا'],a:1},
+{k:'m',v:2,q:'سمكة الجليد تمتص الأكسجين مباشرة من الماء لأن دمها:',o:['غني بالهيموجلوبين','لا يحتوي على الهيموجلوبين','يحتوي على جلوكوز','متجمد'],a:1},
+{k:'m',v:2,q:'سحلية الشيطان الشائك تحصل على الماء في الصحراء عن طريق:',o:['شرب الندى بلسانها فقط','قنوات دقيقة على سطح الجلد توجه الرطوبة لفمها','البيات الشتوي','إفراز بروتينات مضادة للجفاف'],a:1},
+{k:'m',v:2,q:'يتكيف جسم الإنسان مع المرتفعات العالية بـ:',o:['نقص خلايا الدم الحمراء','زيادة إنتاج خلايا الدم الحمراء','زيادة الصفائح الدموية فقط','خفض ضغط الدم'],a:1},
+{k:'m',v:1,q:'الخطوط التي تصل بين الأماكن المتساوية في الضغط الجوي على خرائط الطقس:',o:['خطوط الطول','الخطوط الأيزوبارية','خطوط الكنتور','خطوط العرض'],a:1},
+{k:'m',v:1,q:'ضغط الدم الطبيعي للبالغ الصحيح حوالي:',o:['80/120 mmHg','120/80 mmHg','760 mmHg','100/100 mmHg'],a:1,fx:1},
+{k:'m',v:1,q:'مكون الدم المسؤول عن التجلط:',o:['خلايا الدم الحمراء','خلايا الدم البيضاء','الصفائح الدموية','البلازما'],a:2},
+{k:'m',v:2,q:'تهب الرياح عندما يتحرك الهواء من مناطق:',o:['الضغط المنخفض إلى المرتفع','الضغط المرتفع إلى المنخفض','الحرارة المنخفضة إلى المرتفعة دائمًا','الرطوبة المنخفضة فقط'],a:1},
+{k:'m',v:1,q:'المادة المشتركة في جدر خلايا الأنسجة النباتية البسيطة الثلاثة:',o:['اللجنين','البكتين','السليلوز','الكيوتين'],a:2},
+{k:'m',v:2,q:'الخاصية التي يكسبها التغلظ غير المنتظم بالسليلوز والبكتين في النسيج الكولنشيمي:',o:['صلابة قصوى تمنع النمو','الجمع بين القوة والليونة والمرونة','منع نفاذ الماء والغازات كليًّا','تخزين النشا'],a:1},
+{k:'m',v:2,q:'النسيج النباتي الذي خلاياه القديمة ميتة عادة وجدرها غير منفذة للماء:',o:['البرنشيمي','الكولنشيمي','الإسكلرنشيمي','البشرة'],a:2},
+{k:'m',v:3,q:'لتأكيد وجود النسيج الإسكلرنشيمي في قطاع نباتي نستخدم صبغة:',o:['تلون مادة اللجنين','تلون الفجوة العصارية','تتفاعل مع النشا','تلون البلاستيدات الخضراء'],a:0},
+{k:'m',v:1,q:'الجهاز المستخدم لقياس الرطوبة:',o:['البارومتر','الهيجرومتر','الهيدروميتر','الأنيمومتر'],a:1},
+{k:'m',v:2,q:'يشعر الإنسان بالراحة عندما تكون الرطوبة النسبية:',o:['10% – 20%','40% – 60%','80% – 100%','أكثر من 90%'],a:1,fx:1},
+{k:'m',v:3,q:'خطر التعرض الطويل لحرارة ورطوبة عاليتين:',o:['زيادة خلايا الدم البيضاء','زيادة الخلايا العصبية','الإجهاد الحراري وحتى ضربة الشمس','تجمد الكلى'],a:2},
+{k:'m',v:3,q:'في الجو الجاف، يصبح بول الإنسان مركزًا لأن:',o:['الكلى تفرز أملاحًا أكثر','الكلى تعيد امتصاص الماء من البول بعد استشعار المخ لنقصه','العرق يقل','الدم يزيد'],a:1},
+{k:'m',v:2,q:'عند زيادة الرطوبة حول النبات:',o:['يزيد النتح وصعود الماء والأملاح','يقل النتح ويقل صعود الماء والأملاح','لا يتأثر النتح','يتوقف البناء الضوئي فورًا'],a:1},
+{k:'m',v:3,q:'يُفضل تعليق جهاز التكييف أعلى حائط الغرفة لأن:',o:['الهواء البارد أقل كثافة فيرتفع','الهواء البارد أكثر كثافة فيهبط ويحل محله الهواء الدافئ فيتوزع التبريد بتيارات الحمل','الإشعاع يتطلب الارتفاع','التوصيل أفضل أعلى الحائط'],a:1},
+{k:'n',v:1,q:'حوّل 20 °C إلى مقياس كلفن.',n:293,u:'K'},
+{k:'n',v:2,q:'حوّل 20 °C إلى مقياس فهرنهايت.',n:68,u:'°F'},
+{k:'n',v:2,q:'حوّل 212 °F إلى سيلزيوس.',n:100,u:'°C'},
+{k:'n',v:3,q:'الضغط الجوي عند قمة جبل 70 cmHg. احسبه بوحدة N/m² (الضغط المعتاد 1.013 × 10⁵ N/m² = 76 cmHg) لأقرب عدد صحيح.',n:93303,u:'N/m²',tol:60,e:'(70 ÷ 76) × 1.013 × 10⁵ ≈ 93303 N/m²'},
+{k:'e',v:2,q:'فسر: قد يصاب متسلقو الجبال بتمزق الشعيرات الدموية الدقيقة في الأنف.',kw:['الضغط الجوي|ضغط جوي','منخفض|ينخفض|يقل','فرق|الفرق','داخل الجسم|الداخلي'],m:'لأن الضغط الجوي في قمم الجبال منخفض فيكبر الفرق بين الضغط داخل الجسم والضغط الخارجي المنخفض.'},
+{k:'e',v:2,q:'وضح ضرورة الحفاظ على ضغط الدم الطبيعي للإنسان الصحيح.',kw:['120|80','الاكسجين|الأكسجين|أكسجين','المغذيات|الغذاء','الانسجه|الأنسجة|القلب|الاوعية|الأوعية'],m:'ضغط الدم الطبيعي حوالي 120/80 mmHg، والحفاظ عليه ضروري لتوصيل الأكسجين والمغذيات للأنسجة ولصحة القلب والأوعية الدموية.'},
+{k:'e',v:2,q:'وضح تأثير الضغط الجوي على الطقس والمناخ.',kw:['فرق|اختلاف','الرياح|رياح','المرتفع|مرتفع','المنخفض|منخفض'],m:'اختلاف الضغط الجوي بين منطقتين على نفس المستوى الأفقي يحرك الهواء من الضغط المرتفع للمنخفض فتهب الرياح التي توزع الحرارة والرطوبة فتؤثر على الطقس والمناخ.'},
+{k:'e',v:3,q:'قارن بين الأنسجة البرنشيمية والكولنشيمية والإسكلرنشيمية من حيث مكونات الجدار ووظيفة النسيج.',kw:['رقيقه|رقيقة|السليلوز','البكتين|بكتين','اللجنين|لجنين','مرونه|مرونة|ليونة','قوه ميكانيكيه|قوة ميكانيكية|دعامة|صلابة'],m:'البرنشيمي: جدر رقيقة من السليلوز، وظيفته البناء الضوئي والتخزين والتهوية. الكولنشيمي: جدار سميك غير منتظم من السليلوز والبكتين، يعطي قوة مع مرونة للأجزاء النامية. الإسكلرنشيمي: جدر سميكة جدًّا من السليلوز واللجنين، يعطي قوة ميكانيكية كبيرة.'},
+{k:'e',v:3,q:'فسر: يشعر الإنسان بالحر والإرهاق في الجو شديد الرطوبة.',kw:['العرق|عرق','تبخر|يتبخر|التبخر','يبطئ|يقل|ببطء|بطء','التبريد|تبريد|يبرد'],m:'لأن الرطوبة العالية تبطئ تبخر العرق من الجلد، فيفقد الجسم قدرته على التبريد لأن تبخر العرق هو ما يسحب الحرارة منه.'}]);
+B('2-4',[
+{k:'m',v:2,q:'كل مما يأتي من غازات الاحتباس الحراري المذكورة في الكتاب ماعدا:',o:['CH₄','CFCs','O₃','N₂O'],a:2,fx:1,e:'قائمة الكتاب: CO₂ و CH₄ و N₂O و CFCs وبخار الماء. (علميًّا للأوزون أثر احتباس، لكنه غير مذكور في قائمة الكتاب.)'},
+{k:'m',v:2,q:'كل مما يأتي من الآثار السلبية للاحتباس الحراري ماعدا:',o:['ذوبان الجليد وغرق السواحل','قلة التنوع البيولوجي لانقراض الكائنات القطبية','موجات الجفاف والأعاصير','قلة التنوع البيولوجي لانقراض كائنات الصحراء'],a:3,fx:1},
+{k:'m',v:2,q:'زيادة غازات الاحتباس في الغلاف الجوي تمنع نفاذ ........ للخارج فتسبب الاحتباس الحراري.',o:['الأشعة فوق البنفسجية','الأشعة تحت الحمراء','موجات الراديو','الميكروويف'],a:1},
+{k:'m',v:2,q:'الدور الرئيسي لانبعاثات حرق الوقود الحفري في الاحتباس الحراري:',o:['زيادة امتصاص السطح للضوء','تكوين طبقة في الغلاف الجوي تحبس الحرارة وتمنع هروبها','التفاعل مباشرة مع الجليد','زيادة الأكسجين في الهواء'],a:1},
+{k:'m',v:1,q:'يمتص سطح الأرض الإشعاع الشمسي قصير الموجة ثم يعيد إشعاعه في صورة:',o:['إشعاع حراري','أشعة مرئية','إشعاع مؤين','أشعة فوق بنفسجية'],a:0},
+{k:'m',v:1,q:'الاحتباس الحراري هو:',o:['انخفاض مستمر في حرارة الهواء','ارتفاع مستمر في درجة حرارة الهواء الملامس لسطح الأرض','زيادة سمك طبقة الأوزون','زيادة الرطوبة فقط'],a:1},
+{k:'m',v:2,q:'يساهم التشجير في الحد من الاحتباس الحراري لأن النباتات:',o:['تطلق CO₂','تمتص CO₂ في البناء الضوئي','ترفع الحرارة','تطلق CFCs'],a:1},
+{k:'m',v:1,q:'ينتج أول أكسيد الكربون من:',o:['الاحتراق الكامل للوقود','الاحتراق غير الكامل للوقود الحفري','البناء الضوئي','تحلل الأوزون'],a:1},
+{k:'m',v:2,q:'يرتبط CO بالهيموجلوبين بقوة أكبر من الأكسجين بحوالي:',o:['2 – 5 مرات','20 – 25 مرة','200 – 250 مرة','2000 مرة'],a:2,fx:1},
+{k:'m',v:2,q:'المركب الناتج من ارتباط CO بالهيموجلوبين:',o:['أوكسي هيموجلوبين','كربوكسي هيموجلوبين HbCO','كربونات الكالسيوم','حمض الكربونيك'],a:1},
+{k:'m',v:3,q:'سبب الإرهاق والصداع عند التعرض لـ CO:',o:['زيادة الأكسجين في الخلايا','نقص الأكسجة فتلجأ الخلايا للتنفس اللاهوائي ويتراكم حمض اللاكتيك','زيادة الهيموجلوبين','ارتفاع ضغط الدم فقط'],a:1},
+{k:'m',v:2,q:'المصدر الرئيسي لأكاسيد الكبريت في الجو:',o:['حرق الفحم والبترول في محطات الكهرباء والمصانع','البناء الضوئي','تنفس الكائنات','البرق فقط'],a:0},
+{k:'m',v:1,q:'يتكون حمض الكبريتيك في الجو من تفاعل:',o:['SO₂ مع الماء مباشرة','SO₃ مع الماء','NO₂ مع الأكسجين','CO₂ مع الماء'],a:1},
+{k:'m',v:2,q:'العامل الحفاز في تفاعل 2SO₂ + O₂ → 2SO₃ في الجو:',o:['الماء','ضوء الشمس','الأوزون','البرق'],a:1},
+{k:'m',v:2,q:'ناتج تفاعل 2NO₂ + H₂O:',o:['H₂SO₄','HNO₂ + HNO₃','H₂CO₃','HNO₃ فقط'],a:1},
+{k:'m',v:2,q:'تآكل الآثار والمباني الأثرية بالمطر الحمضي يحدث بسبب تفاعل الحمض مع:',o:['الجرانيت','الحجر الجيري CaCO₃','الحديد','الزجاج'],a:1},
+{k:'m',v:3,q:'من أضرار المطر الحمضي على التربة:',o:['زيادة خصوبتها','غسل أملاح الكالسيوم والماغنسيوم فتقل خصوبتها','زيادة النيتروجين المفيد','زيادة pH'],a:1},
+{k:'m',v:2,q:'تقنية تزيل أكاسيد الكبريت والنيتروجين من المداخن قبل خروجها:',o:['النماذج المناخية','أجهزة غسل الغازات','الأقمار الصناعية','مصابيح LED'],a:1},
+{k:'m',v:1,q:'اكتُشف ثقب الأوزون عام 1985 بواسطة:',o:['قمر صناعي أمريكي','محطة رصد بريطانية في القارة القطبية الجنوبية','نموذج مناخي','بروتوكول مونتريال'],a:1},
+{k:'m',v:2,q:'تهدف اتفاقية باريس 2015 إلى:',o:['الحد من ارتفاع الحرارة العالمية لأقل من 2 °C','منع استخدام CFCs فقط','زيادة الوقود الحفري','زيادة سمك الأوزون'],a:0},
+{k:'m',v:2,q:'تتنبأ النماذج المناخية بارتفاع متوسط حرارة الأرض خلال العقود القادمة بحوالي:',o:['0.1 – 0.2 °C','1.5 – 2 °C','10 – 20 °C','5 – 8 °C'],a:1,fx:1},
+{k:'m',v:3,q:'ارتفاع حرارة مياه المحيط بالنسبة للشعاب المرجانية يؤدي إلى:',o:['زيادة نمو الطحالب التكافلية','ابيضاض المرجان بطرد الطحالب التكافلية ففقد مصدر غذائه','زيادة التكلس','لا تأثير'],a:1},
+{k:'m',v:3,q:'الأهمية البيولوجية للتنبؤ بزيادة الأشعة فوق البنفسجية في مجال:',o:['الزراعة فقط','الصحة العامة لحماية الإنسان من سرطان الجلد','الاتصالات','الملاحة الجوية'],a:1},
+{k:'m',v:2,q:'من وسائل الحد من الاحتباس الحراري:',o:['زيادة استخدام السيارات الخاصة','استخدام المواصلات العامة ومصابيح LED والطاقة المتجددة','قطع الأشجار','حرق الفحم'],a:1},
+{k:'e',v:2,q:'فسر: زيادة غازات الاحتباس في الغلاف الجوي تسبب ظاهرة الاحتباس الحراري.',kw:['قصير|قصيره|قصيرة','طويل|طويله|طويلة|تحت الحمراء|حراري','تمنع|يمنع|تحبس','هروب|الفضاء'],m:'الإشعاع الشمسي قصير الموجة ينفذ للأرض فيمتصه السطح ويعيد إشعاعه كإشعاع حراري طويل الموجة، وغازات الاحتباس تمنع هروبه للفضاء فترتفع حرارة السطح تدريجيًّا.'},
+{k:'e',v:2,q:'للاحتباس الحراري آثار سلبية تسبب كوارث طبيعية. وضح ذلك.',kw:['ذوبان|الجليد|جليد','غرق|السواحل|فيضان','انقراض|التنوع','اعاصير|أعاصير|جفاف'],m:'يذيب الجليد في القطبين فيهدد بغرق السواحل، ويسبب انقراض كائنات قطبية فيقل التنوع البيولوجي، ويسبب تغيرات مناخية حادة كالأعاصير والفيضانات والجفاف.'},
+{k:'e',v:2,q:'اكتب معادلتي تكوين حمض الكبريتيك في الغلاف الجوي.',kw:['2SO2|SO2','SO3','H2SO4|الكبريتيك','ضوء الشمس|حفاز'],m:'⁦2SO₂ + O₂ → 2SO₃⁩ (في وجود ضوء الشمس كعامل حفاز)، ثم ⁦SO₃ + H₂O → H₂SO₄⁩.'},
+{k:'e',v:3,q:'ماذا يحدث عند ارتباط جزيء أول أكسيد الكربون بهيموجلوبين خلايا الدم الحمراء؟',kw:['كربوكسي|HbCO','ثابت|ثابتا|مستقر','يمنع|منع','الاكسجين|الأكسجين','نقص الاكسجه|نقص الأكسجة|الأنسجة'],m:'يتكون كربوكسي هيموجلوبين HbCO الثابت نسبيًّا الذي يمنع ارتباط الأكسجين بالهيموجلوبين، فيقل الأكسجين الواصل للأنسجة فيحدث نقص الأكسجة.'},
+{k:'e',v:2,q:'اذكر ثلاث وسائل يستخدمها العلم لرصد الغلاف الجوي والتنبؤ بتغيراته.',kw:['الاقمار|الأقمار|استشعار','محطات|الرصد','النماذج المناخيه|النماذج المناخية|نماذج'],m:'الأقمار الصناعية والاستشعار عن بعد، ومحطات الرصد الجوي، والنماذج المناخية.'}]);
+BANK.forEach((q,i)=>{q.id=q.l+'#'+i;});
+
+/* ===== Core engine shared by explainer & bank ===== */
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const h=(tag,attrs={},html='')=>{const e=document.createElement(tag);for(const k in attrs){if(k==='class')e.className=attrs[k];else if(k.startsWith('on'))e.addEventListener(k.slice(2),attrs[k]);else e.setAttribute(k,attrs[k]);}if(html!==undefined&&html!==null)e.innerHTML=html;return e;};
+const LS={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function toast(msg){let t=$('#toast');if(!t){t=h('div',{id:'toast',class:'toast',role:'status'});document.body.appendChild(t);}t.textContent=msg;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),2200);}
+function norm(s){return (s||'').toString().toLowerCase().replace(/[\u064B-\u065F\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/ؤ/g,'و').replace(/ئ/g,'ي').replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[₀-₉]/g,d=>d.charCodeAt(0)-8320).replace(/[^\p{L}\p{N}]+/gu,' ').trim();}
+function parseNum(s){s=(s||'').toString().trim().replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/٫/g,'.').replace(/,/g,'.').replace(/[×x]\s*10\^?\s*(-?\d+)/i,'e$1').replace(/\s/g,'');const v=parseFloat(s);return isNaN(v)?null:v;}
+const LET=T.letters;
+/* prepare a question copy with shuffled options */
+function prep(q,doShuffle=true){const c=Object.assign({},q);if(q.k==='m'&&doShuffle&&!q.fx){const idx=shuffle(q.o.map((_,i)=>i));c.o=idx.map(i=>q.o[i]);c.a=idx.indexOf(q.a);}return c;}
+/* grade: returns {s:score 0..1, ok:bool, detail} */
+function grade(q,ans){
+ if(ans===undefined||ans===null||ans===''){return {s:0,ok:false,empty:true};}
+ if(q.k==='m')return {s:ans===q.a?1:0,ok:ans===q.a};
+ if(q.k==='n'){const v=parseNum(ans);if(v===null)return {s:0,ok:false};const tol=q.tol!==undefined?q.tol:Math.max(Math.abs(q.n)*0.01,0.01);const ok=Math.abs(v-q.n)<=tol;return {s:ok?1:0,ok};}
+ if(q.k==='e'){const text=typeof ans==='object'?ans.text:ans;if(!text||!text.trim())return {s:0,ok:false,empty:true,hits:q.kw.map(()=>false)};const hits=(typeof ans==='object'&&ans.self)?ans.self:essayHits(q,text);const r=hits.filter(Boolean).length/q.kw.length;const s=r>=0.67?1:(r>=0.34?0.5:0);return {s,ok:s===1,hits,r};}
+ return {s:0,ok:false};}
+function stem(s){return norm(s).split(' ').map(w=>w.replace(/^(و|ف|ب|ل|ك)?ال(?=[\u0621-\u064A]{2})/,'')).join(' ');}
+function essayHits(q,text){const t=' '+stem(text)+' ';return q.kw.map(g=>g.split('|').some(w=>{const k=stem(w);return k&&(k.length<=2?t.includes(' '+k+' '):t.includes(k));}));}
+const kwLabel=g=>g.split('|')[0];
+/* Render one question. opts:{n, instant, saved, onAnswer(ans,res)} */
+function renderQ(q,opts={}){
+ const box=h('div',{class:'q','data-id':q.id||''});
+ const lvl=T.levels[q.v||1];
+ box.appendChild(h('div',{class:'qh'},`<span class="pill">${opts.n?T.q+' '+opts.n:''}</span><span class="tag v${q.v||1}">${lvl}</span>${opts.lessonTag?`<span class="tag">${opts.lessonTag}</span>`:''}<span class="tag">${T.kinds[q.k]}</span>`));
+ box.appendChild(h('div',{class:'qt'},q.q));
+ const fb=h('div',{class:'fb'});
+ const done=(ans)=>{const r=grade(q,ans);if(opts.onAnswer)opts.onAnswer(ans,r);if(opts.instant)showFb(r,ans);return r;};
+ const showFb=(r,ans)=>{fb.className='fb show '+(r.s===1?'ok':r.s>0?'part':'no');let html='';
+  if(q.k==='m'){html=`<b>${r.ok?T.right:T.wrong}</b>${r.ok?'':` ${T.correctIs}: <b>${LET[q.a]}) ${q.o[q.a]}</b>`}`;}
+  else if(q.k==='n'){html=`<b>${r.ok?T.right:T.wrong}</b> ${T.correctIs}: <b class="ltr">${fmt(q.n)} ${q.u||''}</b>`;}
+  else {html=`<b>${r.s===1?T.essayFull:r.s>0?T.essayPart:T.essayNone}</b><div class="muted">${T.keyPoints}:</div><ul class="kp">${q.kw.map((g,i)=>`<li>${r.hits[i]?'✅':'⬜'} ${kwLabel(g)}</li>`).join('')}</ul><div><b>${T.model}:</b> ${q.m}</div>`;}
+  if(q.e)html+=`<div style="margin-top:6px">🧠 ${q.e}</div>`;fb.innerHTML=html;};
+ if(q.k==='m'){const wrap=h('div',{class:'opts'});q.o.forEach((o,i)=>{const b=h('button',{class:'opt',type:'button'},`<span class="L">${LET[i]}</span><span>${o}</span>`);b.onclick=()=>{if(box.dataset.locked)return;$$('.opt',wrap).forEach(x=>x.classList.remove('sel'));b.classList.add('sel');const r=done(i);if(opts.instant){box.dataset.locked=1;$$('.opt',wrap).forEach((x,j)=>{if(j===q.a)x.classList.add('right');else if(j===i)x.classList.add('wrong');});}};wrap.appendChild(b);});box.appendChild(wrap);
+  if(opts.saved!==undefined){const b=wrap.children[opts.saved];if(b)b.classList.add('sel');}}
+ else if(q.k==='n'){const row=h('div',{class:'numrow'});const inp=h('input',{type:'text',inputmode:'decimal',placeholder:T.numPh,'aria-label':T.numPh});if(opts.saved!==undefined)inp.value=opts.saved;row.appendChild(inp);if(q.u)row.appendChild(h('span',{class:'ltr'},q.u));
+  if(opts.instant){const b=h('button',{class:'btn teal',type:'button'},T.check);b.onclick=()=>{if(box.dataset.locked)return;if(!inp.value.trim()){toast(T.enterAns);return;}box.dataset.locked=1;inp.disabled=true;b.disabled=true;done(inp.value);};row.appendChild(b);}else inp.oninput=()=>done(inp.value);
+  box.appendChild(row);}
+ else if(q.k==='e'){const ta=h('textarea',{placeholder:T.essayPh,'aria-label':T.essayPh});if(opts.saved!==undefined)ta.value=opts.saved;box.appendChild(ta);
+  if(opts.instant){const b=h('button',{class:'btn teal',type:'button',style:'margin-top:8px'},T.check);b.onclick=()=>{if(box.dataset.locked)return;if(!ta.value.trim()){toast(T.enterAns);return;}box.dataset.locked=1;ta.disabled=true;b.disabled=true;done(ta.value);};box.appendChild(b);}else ta.oninput=()=>done(ta.value);}
+ box.appendChild(fb);return box;}
+function fmt(n){if(Math.abs(n)>=1e5||(Math.abs(n)<0.001&&n!==0))return n.toExponential(3).replace('e+','×10^').replace('e','×10^');return (+n.toFixed(3)).toString();}
+/* Mark-scheme item for review (after exam) with self-assessment for essays */
+function reviewItem(q,ans,n,onChange,lessonTag){
+ const r=grade(q,ans);const box=h('div',{class:'q'});
+ box.appendChild(h('div',{class:'qh'},`<span class="pill">${T.q} ${n}</span><span class="tag v${q.v||1}">${T.levels[q.v||1]}</span>${lessonTag?`<span class="tag">${lessonTag}</span>`:''}<span class="tag">${T.kinds[q.k]}</span><span class="tag" style="background:${r.s===1?'var(--ok)':r.s>0?'var(--warn)':'var(--bad)'};color:#fff">${r.empty?T.blank:(r.s===1?'✔ 1/1':r.s>0?'◐ 0.5/1':'✘ 0/1')}</span>`));
+ box.appendChild(h('div',{class:'qt'},q.q));
+ if(q.k==='m'){box.appendChild(h('div',{class:'opts'},q.o.map((o,i)=>`<div class="opt ${i===q.a?'right':(i===ans?'wrong':'')}"><span class="L">${LET[i]}</span><span>${o}</span></div>`).join('')));}
+ else if(q.k==='n'){box.appendChild(h('div',{},`${T.yourAns}: <b class="ltr">${ans||'—'}</b> &nbsp;|&nbsp; ${T.correctIs}: <b class="ltr">${fmt(q.n)} ${q.u||''}</b>`));}
+ else {const hits=ans&&ans.self?ans.self:essayHits(q,ans&&ans.text!==undefined?ans.text:ans);const txt=ans&&ans.text!==undefined?ans.text:(ans||'');
+  box.appendChild(h('div',{class:'mini'},`<b>${T.yourAns}:</b> ${txt?txt.replace(/</g,'&lt;'):'—'}`));
+  const ul=h('ul',{class:'kp'});q.kw.forEach((g,i)=>{const li=h('li');const lab=h('label');const cb=h('input',{type:'checkbox'});cb.checked=!!hits[i];cb.onchange=()=>{const self=$$('input',ul).map(x=>x.checked);onChange&&onChange({text:txt,self});};lab.appendChild(cb);lab.appendChild(h('span',{},kwLabel(g)));li.appendChild(lab);ul.appendChild(li);});
+  box.appendChild(h('div',{class:'muted',style:'margin-top:8px'},T.markScheme+' — '+T.selfHint));box.appendChild(ul);box.appendChild(h('div',{},`<b>${T.model}:</b> ${q.m}`));}
+ if(q.e)box.appendChild(h('div',{class:'fb show '+(r.s===1?'ok':'no'),style:'display:block'},'🧠 '+q.e));
+ return box;}
+function gradeLabel(p){for(const g of T.grades)if(p>=g[0])return g;return T.grades[T.grades.length-1];}
+function barRow(label,pct,sub){const c=pct>=85?'var(--ok)':pct>=65?'var(--teal)':pct>=50?'var(--warn)':'var(--bad)';return `<div class="hb"><span>${label}</span><span class="tr"><i style="width:${pct}%;background:${c}"></i></span><b>${Math.round(pct)}%${sub?` <small class="muted">${sub}</small>`:''}</b></div>`;}
+/* Build an analysis report. items: [{q,ans}] ; lessonName(id) */
+function buildReport(items,lessonName,extra={}){
+ let tot=0,got=0;const by={l:{},v:{},k:{}};
+ items.forEach(({q,ans})=>{const r=grade(q,ans);tot++;got+=r.s;[['l',q.l],['v',q.v||1],['k',q.k]].forEach(([d,key])=>{by[d][key]=by[d][key]||{t:0,g:0};by[d][key].t++;by[d][key].g+=r.s;});});
+ const pct=tot?got/tot*100:0;const g=gradeLabel(pct);
+ const wrong=items.filter(({q,ans})=>grade(q,ans).s<1).length,blank=items.filter(({q,ans})=>grade(q,ans).empty).length;
+ const lessonRows=Object.entries(by.l).sort((a,b)=>a[1].g/a[1].t-b[1].g/b[1].t);
+ const weak=lessonRows.filter(([,o])=>o.g/o.t<0.65).map(([l])=>lessonName(l));
+ const strong=lessonRows.filter(([,o])=>o.g/o.t>=0.85).map(([l])=>lessonName(l));
+ let html=`<div class="score"><div class="big">${(+got.toFixed(1))}/${tot}</div><div><b style="font-size:20px">${g[1]} ${g[2]}</b><div class="muted">${Math.round(pct)}% ${extra.time?'• '+T.timeUsed+': '+extra.time:''}</div></div></div>
+ <div class="stats"><div class="stat"><b>${items.length-wrong}</b><small>${T.fullMarks}</small></div><div class="stat"><b>${wrong-blank}</b><small>${T.wrongOrPart}</small></div><div class="stat"><b>${blank}</b><small>${T.blankN}</small></div>${extra.avg?`<div class="stat"><b>${extra.avg}</b><small>${T.avgTime}</small></div>`:''}</div>
+ <h3>📚 ${T.byLesson}</h3>${lessonRows.map(([l,o])=>barRow(lessonName(l),o.g/o.t*100,`(${+o.g.toFixed(1)}/${o.t})`)).join('')}
+ <h3>🧠 ${T.byLevel}</h3>${Object.entries(by.v).map(([v,o])=>barRow(T.levels[v],o.g/o.t*100,`(${+o.g.toFixed(1)}/${o.t})`)).join('')}
+ <h3>🧩 ${T.byType}</h3>${Object.entries(by.k).map(([k,o])=>barRow(T.kinds[k],o.g/o.t*100,`(${+o.g.toFixed(1)}/${o.t})`)).join('')}
+ <h3>🎯 ${T.advice}</h3><ul class="keys">${strong.length?`<li>💪 ${T.strongIn}: <b>${strong.join('، ')}</b></li>`:''}${weak.length?`<li>🔁 ${T.weakIn}: <b>${weak.join('، ')}</b></li>`:`<li>🔥 ${T.noWeak}</li>`}
+ ${by.v[3]&&by.v[3].g/by.v[3].t<0.6?`<li>${T.adviceHigh}</li>`:''}${by.k.n&&by.k.n.g/by.k.n.t<0.6?`<li>${T.adviceNum}</li>`:''}${by.k.e&&by.k.e.g/by.k.e.t<0.6?`<li>${T.adviceEssay}</li>`:''}${blank?`<li>${T.adviceBlank}</li>`:''}</ul>`;
+ return {html,pct,got,tot};}
+/* RTL helper: keep numbers with their Latin units (240 nm, −8 °C, 1.013 × 10⁵ N/m²) in reading order inside Arabic text */
+const BIDI_RX=/(?<![\u2066\d.,A-Za-z])([−\-]?\d[\d.,]*(?:\s?[×x]\s?10[⁰-⁹⁻]+)?(?:\/\d+)?(?:\s?[–\-]\s?[−\-]?\d[\d.,]*)?\s?(?:°C|°F|km\/s|km|cm|mm|nm|kg\/m³|g\/cm³|m³|m²|J\/kg\.K|kg|mmHg|cmHg|mbar|atm|N\/m²|Pa|K|m|g|J|N|%|°))(?![A-Za-z²³])/g;
+function bidiFix(root){if(document.documentElement.dir!=='rtl'||!root)return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>(/\d/.test(n.data)&&n.parentElement&&!n.parentElement.closest('script,style,textarea,.eq,.ltr'))?1:3});const ns=[];while(w.nextNode())ns.push(w.currentNode);ns.forEach(n=>{const d=n.data.replace(BIDI_RX,m=>'\u2066'+m.replace(/ /g,'\u00A0')+'\u2069');if(d!==n.data)n.data=d;});}
+if(document.documentElement.dir==='rtl'){const _bo=new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(x=>bidiFix(x.nodeType===1?x:x.parentNode))));_bo.observe(document.body,{childList:true,subtree:true});bidiFix(document.body);}
+
+/* ===== Question bank app ===== */
+const KEY='scibank_'+T.lang+'_';
+(function(){const t=LS.get(KEY+'theme',null);if(t)document.documentElement.dataset.theme=t;})();
+const lname=id=>{const l=LESSONS.find(x=>x.id===id);return l?`${id} ${l.t}`:id;};
+const lshort=id=>{const l=LESSONS.find(x=>x.id===id);return l?`${T.lessonWord} ${id}`:id;};
+let EX=null;let timerInt=null;
+function themeBtn(){const b=h('button',{type:'button','aria-label':T.theme,title:T.theme},'🌓');b.onclick=()=>{const r=document.documentElement;const cur=r.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');r.dataset.theme=cur==='dark'?'light':'dark';LS.set(KEY+'theme',r.dataset.theme);};return b;}
+const COMPANION='lessons-ar.html',NAV_LABEL='الشرح التفاعلي';
+
+/* Companion navigation and QR scopes. Only known lesson and unit IDs are accepted. */
+function scienceScope(){
+ const part=location.hash.match(/^#\/(l|u)\/([0-9]+(?:-[0-9]+)?)$/);
+ if(!part)return null;
+ if(part[1]==='l')return LESSONS.some(l=>l.id===part[2])?{kind:'l',id:part[2]}:null;
+ return UNITS.some(u=>String(u.id)===part[2])?{kind:'u',id:part[2]}:null;
+}
+function scienceNav(scope){
+ const nav=h('nav',{class:'science-nav','aria-label':NAV_LABEL});
+ const w=h('div',{class:'wrap'});
+ w.appendChild(h('a',{href:COMPANION+(scope?'#/'+scope.kind+'/'+scope.id:'')},NAV_LABEL));
+ nav.appendChild(w);return nav;
+}
+function topBar(title,backFn){const t=h('header',{class:'top'});const w=h('div',{class:'wrap'});if(backFn){const b=h('button',{class:'back',type:'button'},T.back);b.onclick=backFn;w.appendChild(b);}w.appendChild(h('div',{class:'brand'},title));const tm=h('span',{class:'pill hide',id:'timer'});w.appendChild(tm);w.appendChild(themeBtn());t.appendChild(w);t.appendChild(scienceNav(scienceScope()));t.appendChild(h('div',{class:'bar'},'<i id="exBar"></i>'));return t;}
+function stopTimer(){clearInterval(timerInt);timerInt=null;}
+const mmss=s=>`${String(Math.floor(s/60)).padStart(2,'0')}:${String(Math.floor(s%60)).padStart(2,'0')}`;
+/* ---------- picking ---------- */
+function pick(pool,n,dist){pool=shuffle(pool);if(!dist)return pool.slice(0,n);const out=[];const by={1:[],2:[],3:[]};pool.forEach(q=>by[q.v||1].push(q));
+ const want={1:Math.round(n*dist[0]),2:Math.round(n*dist[1])};want[3]=n-want[1]-want[2];
+ [1,2,3].forEach(v=>{out.push(...by[v].splice(0,want[v]));});const rest=shuffle([].concat(by[1],by[2],by[3]));while(out.length<n&&rest.length)out.push(rest.shift());return out;}
+function buildExam(lessons,nM,nW,dist){const pool=BANK.filter(q=>lessons.includes(q.l));const M=pick(pool.filter(q=>q.k==='m'),nM,dist);const Wr=pick(pool.filter(q=>q.k!=='m'),nW,dist);return M.concat(Wr);}
+/* ---------- home ---------- */
+function home(){stopTimer();EX=null;const app=$('#app');app.innerHTML='';app.appendChild(topBar(T.appName,scienceScope()?()=>{location.hash='#/';}:undefined));
+ const scope=scienceScope();
+ const selected=scope?(scope.kind==='l'?LESSONS.filter(l=>l.id===scope.id):LESSONS.filter(l=>String(l.u)===scope.id)):null;
+ const selectedIds=selected?new Set(selected.map(l=>l.id)):null;
+ const hist=LS.get(KEY+'hist',[]),mist=LS.get(KEY+'mist',[]);
+ app.appendChild(h('section',{class:'hero'},`<div class="wrap heroGrid"><div><span class="kicker">${T.kicker}</span><h1>${scope?(scope.kind==='l'?lname(scope.id):UNITS.find(u=>String(u.id)===scope.id).name):T.heroTitle}</h1><p>${scope?'اتدرّب على أسئلة النطاق ده بتصحيح فوري، أو اختار عدد الأسئلة ونوعها تحت.':T.heroText}</p>${scope&&scope.kind==='l'?'<button id="science-quick" class="btn sun" type="button">ابدأ تدريب الدرس</button>':''}</div><div class="ring" style="--p:${hist.length?hist[0].pct:0}"><b>${hist.length?hist[0].pct+'%':'—'}<small>${T.lastExam}</small></b></div></div>`));
+ const quick=$('#science-quick');if(quick)quick.onclick=()=>startExam(BANK.filter(q=>q.l===scope.id),{title:lname(scope.id),mode:'p'});
+ const main=h('main',{class:'wrap'});
+ /* Mock cards */
+ if(!scope){
+ main.appendChild(h('h2',{},T.mockH));
+ const g=h('div',{class:'grid2'});
+ T.mocks.forEach((m,i)=>{const c=h('div',{class:'card',style:'margin:0'},`<h3 style="margin-top:0">${m.ico} ${m.t}</h3><p class="muted" style="margin:0 0 10px">${m.d}</p>`);
+  const sc=h('select',{'aria-label':T.scope,style:'border:2px solid var(--line);border-radius:10px;padding:6px 10px;background:var(--card);margin-bottom:10px;width:100%'},T.scopes.map((s,j)=>`<option value="${j}">${s}</option>`).join(''));c.appendChild(sc);
+  const b=h('button',{class:'btn '+(i===0?'sun':i===1?'hot':'teal'),type:'button'},T.startBtn);b.onclick=()=>{const sv=+sc.value;const ls=LESSONS.filter(l=>sv===0||l.u===sv).map(l=>l.id);const qs=buildExam(ls,m.nM,m.nW,m.dist);startExam(qs,{title:m.t+' • '+T.scopes[sv],mode:m.mode,time:m.min*60});};c.appendChild(b);g.appendChild(c);});
+ main.appendChild(g);}
+ /* Custom */
+ main.appendChild(h('h2',{},T.customH));
+ const cc=h('div',{class:'card'});
+ UNITS.filter(u=>!selected||selected.some(l=>l.u===u.id)).forEach(u=>{const all=h('label',{style:'display:flex;gap:8px;align-items:center;font-weight:800;margin-top:10px'},`<input type="checkbox" class="uall" checked data-u="${u.id}" style="width:20px;height:20px"> ${u.ico} ${u.name} — ${T.selectAll}`);cc.appendChild(all);
+  const grid=h('div',{class:'grid2',style:'margin-top:6px'});LESSONS.filter(l=>l.u===u.id&&(!selectedIds||selectedIds.has(l.id))).forEach(l=>{const cnt=BANK.filter(q=>q.l===l.id).length;grid.appendChild(h('label',{class:'mini',style:'display:flex;gap:8px;align-items:flex-start;cursor:pointer'},`<input type="checkbox" class="lsel" checked data-u="${u.id}" value="${l.id}" style="width:20px;height:20px;margin-top:4px"><span><b>${l.id} ${l.t}</b><small class="muted">${cnt} ${T.qWord}</small></span>`));});cc.appendChild(grid);});
+ cc.appendChild(h('div',{class:'grid2',style:'margin-top:16px'},`<label class="mini"><b>${T.countLbl}: <span id="cnt">15</span></b><input id="cntR" type="range" min="5" max="60" value="15" style="width:100%;accent-color:var(--teal)"></label>
+ <div class="mini"><b>${T.typesLbl}</b><label><input type="checkbox" class="ksel" value="m" checked> ${T.kinds.m}</label><br><label><input type="checkbox" class="ksel" value="n" checked> ${T.kinds.n}</label><br><label><input type="checkbox" class="ksel" value="e" checked> ${T.kinds.e}</label></div>
+ <div class="mini"><b>${T.levelsLbl}</b><label><input type="checkbox" class="vsel" value="1" checked> ${T.levels[1]}</label><br><label><input type="checkbox" class="vsel" value="2" checked> ${T.levels[2]}</label><br><label><input type="checkbox" class="vsel" value="3" checked> ${T.levels[3]}</label></div>
+ <div class="mini"><b>${T.modeLbl}</b><label><input type="radio" name="md" value="p" checked> ${T.modeP}</label><br><label><input type="radio" name="md" value="x"> ${T.modeX}</label></div>`));
+ const sb=h('button',{class:'btn hot',type:'button',style:'margin-top:14px'},T.startCustom);cc.appendChild(sb);main.appendChild(cc);
+ /* Mistakes & history */
+ main.appendChild(h('h2',{},T.mineH));
+ const mc=h('div',{class:'grid2'});
+ const m1=h('div',{class:'card',style:'margin:0'},`<h3 style="margin-top:0">🧯 ${T.mistH}</h3><p class="muted">${T.mistD.replace('{n}',mist.length)}</p>`);const mb=h('button',{class:'btn hot',type:'button'},T.startBtn);mb.disabled=!mist.length;mb.onclick=()=>{const qs=shuffle(BANK.filter(q=>mist.includes(q.id))).slice(0,30);startExam(qs,{title:T.mistH,mode:'p'});};m1.appendChild(mb);
+ const cl=h('button',{class:'btn ghost',type:'button',style:'margin-inline-start:8px'},T.clear);cl.disabled=!mist.length;cl.onclick=()=>{LS.set(KEY+'mist',[]);home();};m1.appendChild(cl);mc.appendChild(m1);
+ const m2=h('div',{class:'card',style:'margin:0'},`<h3 style="margin-top:0">📈 ${T.histH}</h3>${hist.length?hist.slice(0,8).map(x=>barRow(`<small>${x.d}</small> ${x.title}`,x.pct)).join(''):`<p class="muted">${T.noHist}</p>`}`);mc.appendChild(m2);
+ main.appendChild(mc);
+ main.appendChild(h('div',{class:'card center',style:'margin-top:24px'},T.bankFoot.replace('{n}',BANK.length)));
+ app.appendChild(main);app.appendChild(h('footer',{},T.footer));
+ const upd=()=>{const ls=$$('.lsel:checked').map(x=>x.value);const ks=$$('.ksel:checked').map(x=>x.value);const vs=$$('.vsel:checked').map(x=>+x.value);const av=BANK.filter(q=>ls.includes(q.l)&&ks.includes(q.k)&&vs.includes(q.v||1)).length;const r=$('#cntR');r.max=Math.max(5,Math.min(60,av));if(+r.value>+r.max)r.value=r.max;$('#cnt').textContent=`${r.value} (${T.available}: ${av})`;return av;};
+ $$('.uall').forEach(a=>a.onchange=()=>{$$(`.lsel[data-u="${a.dataset.u}"]`).forEach(x=>x.checked=a.checked);upd();});
+ $$('.lsel,.ksel,.vsel').forEach(x=>x.onchange=upd);$('#cntR').oninput=upd;upd();
+ sb.onclick=()=>{const ls=$$('.lsel:checked').map(x=>x.value);if(!ls.length){toast(T.pickLesson);return;}const ks=$$('.ksel:checked').map(x=>x.value);const vs=$$('.vsel:checked').map(x=>+x.value);if(!ks.length||!vs.length){toast(T.pickType);return;}
+  const pool=BANK.filter(q=>ls.includes(q.l)&&ks.includes(q.k)&&vs.includes(q.v||1));if(!pool.length){toast(T.noQs);return;}const n=Math.min(+$('#cntR').value,pool.length);
+  const md=$('input[name=md]:checked').value;const qs=shuffle(pool).slice(0,n).sort((a,b)=>(a.k==='m'?0:1)-(b.k==='m'?0:1));startExam(qs,{title:T.customH,mode:md,time:md==='x'?Math.ceil(n*1.5)*60:0});};
+ scrollTo(0,0);}
+/* ---------- exam ---------- */
+function startExam(qs,cfg){if(!qs.length){toast(T.noQs);return;}
+ EX={qs:qs.map(q=>prep(q)),ans:{},flag:{},i:0,cfg,t0:Date.now(),locked:{}};render();
+ if(cfg.time){$('#timer').classList.remove('hide');const end=Date.now()+cfg.time*1000;const tick=()=>{const left=(end-Date.now())/1000;$('#timer').textContent='⏳ '+mmss(Math.max(0,left));if(left<=60)$('#timer').style.background='var(--bad)';if(left<=0){stopTimer();toast(T.timeUp);submit();}};tick();timerInt=setInterval(tick,1000);}}
+function render(){const app=$('#app');const keepTimer=$('#timer')&&!$('#timer').classList.contains('hide')?$('#timer').outerHTML:null;
+ app.innerHTML='';app.appendChild(topBar(EX.cfg.title,()=>{if(confirmLeave())home();}));if(keepTimer){$('#timer').outerHTML=keepTimer;}
+ const main=h('main',{class:'wrap',style:'padding-top:16px'});const q=EX.qs[EX.i];const n=EX.qs.length;
+ $('#exBar').style.width=(Object.keys(EX.ans).length/n*100)+'%';
+ const map=h('div',{class:'toc',style:'top:66px'});EX.qs.forEach((x,i)=>{const a=h('a',{href:'javascript:void(0)',style:`${i===EX.i?'border-color:var(--hot);':''}${EX.ans[x.id]!==undefined&&EX.ans[x.id]!==''?'background:var(--teal);color:#fff;':''}`},`${i+1}${EX.flag[x.id]?'🚩':''}`);a.onclick=()=>{EX.i=i;render();};map.appendChild(a);});main.appendChild(map);
+ main.appendChild(h('p',{class:'muted'},`${EX.cfg.mode==='p'?T.modeP:T.modeX} • ${T.q} ${EX.i+1} ${T.of} ${n}`));
+ const saved=EX.ans[q.id];
+ const el=renderQ(q,{n:EX.i+1,lessonTag:lshort(q.l),instant:EX.cfg.mode==='p'&&!EX.locked[q.id],saved:q.k==='e'?(saved&&saved.text!==undefined?saved.text:saved):saved,onAnswer:(ans)=>{EX.ans[q.id]=ans;if(EX.cfg.mode==='p')EX.locked[q.id]=1;$('#exBar').style.width=(Object.keys(EX.ans).length/n*100)+'%';const a=$$('.toc a',main)[EX.i];if(a){a.style.background='var(--teal)';a.style.color='#fff';}}});
+ if(EX.cfg.mode==='p'&&EX.locked[q.id]){main.appendChild(reviewItem(q,saved,EX.i+1,null,lshort(q.l)));}else main.appendChild(el);
+ const nav=h('div',{class:'nextPrev',style:'margin:14px 0'});
+ const pv=h('button',{class:'btn ghost',type:'button'},T.prevQ);pv.disabled=EX.i===0;pv.onclick=()=>{EX.i--;render();};
+ const fl=h('button',{class:'btn ghost',type:'button'},EX.flag[q.id]?T.unflag:T.flag);fl.onclick=()=>{EX.flag[q.id]=!EX.flag[q.id];render();};
+ const nx=h('button',{class:'btn',type:'button'},EX.i<n-1?T.nextQ:T.finish);nx.onclick=()=>{if(EX.i<n-1){EX.i++;render();}else askSubmit(main);};
+ nav.appendChild(pv);nav.appendChild(fl);nav.appendChild(nx);main.appendChild(nav);
+ const sub=h('button',{class:'btn hot',type:'button'},`✅ ${T.submit}`);sub.onclick=()=>askSubmit(main);main.appendChild(h('div',{class:'center'})).appendChild(sub);
+ main.appendChild(h('div',{id:'confirmBox'}));
+ app.appendChild(main);scrollTo(0,0);}
+let leaveT=0;function confirmLeave(){if(!EX||Object.keys(EX.ans).length===0)return true;if(Date.now()-leaveT<3000)return true;leaveT=Date.now();toast(T.leaveAgain);return false;}
+function askSubmit(main){const n=EX.qs.length,a=EX.qs.filter(q=>EX.ans[q.id]!==undefined&&EX.ans[q.id]!=='').length;const box=$('#confirmBox');box.innerHTML='';const c=h('div',{class:'card',style:'border:2px solid var(--hot)'},`<b>${T.sureSubmit}</b><p class="muted">${T.answered}: ${a}/${n}${a<n?' — '+T.someBlank:''}</p>`);const y=h('button',{class:'btn hot',type:'button'},T.yesSubmit);y.onclick=submit;const no=h('button',{class:'btn ghost',type:'button',style:'margin-inline-start:8px'},T.cancel);no.onclick=()=>box.innerHTML='';c.appendChild(y);c.appendChild(no);box.appendChild(c);c.scrollIntoView({behavior:'smooth'});}
+function submit(){stopTimer();const secs=(Date.now()-EX.t0)/1000;EX.secs=secs;
+ const mist=new Set(LS.get(KEY+'mist',[]));EX.qs.forEach(q=>{const r=grade(q,EX.ans[q.id]);if(r.s<1)mist.add(q.id);else mist.delete(q.id);});LS.set(KEY+'mist',[...mist]);
+ const R=buildReport(EX.qs.map(q=>({q,ans:EX.ans[q.id]})),lname);
+ const hist=LS.get(KEY+'hist',[]);const d=new Date();hist.unshift({d:`${d.getDate()}/${d.getMonth()+1}`,title:EX.cfg.title,pct:Math.round(R.pct),got:R.got,tot:R.tot});LS.set(KEY+'hist',hist.slice(0,20));EX.histIdx=0;
+ result();}
+function result(){const app=$('#app');app.innerHTML='';app.appendChild(topBar(T.resultT,home));
+ const main=h('main',{class:'wrap',style:'padding-top:16px'});const n=EX.qs.length;
+ const R=buildReport(EX.qs.map(q=>({q,ans:EX.ans[q.id]})),lname,{time:mmss(EX.secs),avg:Math.round(EX.secs/n)+' '+T.secWord});
+ const hist=LS.get(KEY+'hist',[]);if(hist[0]){hist[0].pct=Math.round(R.pct);hist[0].got=R.got;LS.set(KEY+'hist',hist);}
+ const prev=hist[1];
+ main.appendChild(h('h1',{style:'font-size:30px;margin-top:8px'},`📊 ${T.reportT}`));
+ main.appendChild(h('div',{class:'card'},R.html+(prev?`<p class="muted">${T.vsPrev}: ${prev.pct}% → <b>${Math.round(R.pct)}%</b> ${R.pct>prev.pct?'📈':R.pct<prev.pct?'📉':'➖'}</p>`:'')));
+ const row=h('div',{class:'stepNav'});
+ const wrong=EX.qs.filter(q=>grade(q,EX.ans[q.id]).s<1);
+ const b1=h('button',{class:'btn sun',type:'button'},`📝 ${T.showScheme}`);b1.onclick=()=>{$('#scheme').classList.toggle('hide');$('#scheme').scrollIntoView({behavior:'smooth'});};row.appendChild(b1);
+ if(wrong.length){const b2=h('button',{class:'btn hot',type:'button'},`🔁 ${T.retryWrong} (${wrong.length})`);b2.onclick=()=>startExam(wrong.map(q=>BANK.find(x=>x.id===q.id)),{title:T.retryTitle,mode:'p'});row.appendChild(b2);}
+ const b3=h('button',{class:'btn teal',type:'button'},`🏠 ${T.newExam}`);b3.onclick=home;row.appendChild(b3);
+ const b4=h('button',{class:'btn ghost',type:'button'},`🖨️ ${T.print}`);b4.onclick=()=>{$('#scheme').classList.remove('hide');print();};row.appendChild(b4);
+ main.appendChild(row);
+ const sc=h('section',{id:'scheme',class:'hide'});sc.appendChild(h('h2',{},`📝 ${T.schemeT}`));sc.appendChild(h('p',{class:'muted'},T.schemeHint));
+ EX.qs.forEach((q,i)=>sc.appendChild(reviewItem(q,EX.ans[q.id],i+1,(v)=>{EX.ans[q.id]=v;const keep=!$('#scheme').classList.contains('hide');const y=scrollY;result();if(keep){$('#scheme').classList.remove('hide');scrollTo(0,y);}},lshort(q.l))));
+ main.appendChild(sc);app.appendChild(main);scrollTo(0,0);toast(R.pct>=85?T.cheer3:R.pct>=65?T.cheer2:T.cheer1);}
+addEventListener('hashchange',home);home();
+
+</script></body></html>

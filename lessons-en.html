@@ -1071,7 +1071,9 @@ function buildReport(items,lessonName,extra={}){
  const lessonRows=Object.entries(by.l).sort((a,b)=>a[1].g/a[1].t-b[1].g/b[1].t);
  const weak=lessonRows.filter(([,o])=>o.g/o.t<0.65).map(([l])=>lessonName(l));
  const strong=lessonRows.filter(([,o])=>o.g/o.t>=0.85).map(([l])=>lessonName(l));
- let html=(pending?`<p class="mini" role="status"><b>${ES.provisional}</b><br>${ES.count} ${pending}</p>`:'')+`<div class="score"><div class="big">${(+got.toFixed(1))}/${tot}</div><div><b style="font-size:20px">${g[1]} ${g[2]}</b><div class="muted">${Math.round(pct)}% ${extra.time?'• '+T.timeUsed+': '+extra.time:''}</div></div></div>
+ const status=pending?`<p class="mini" role="status"><b>${ES.provisional}</b><br>${ES.count} ${pending}</p>`:'';
+ if(pending&&!tot)return {html:status,pct,got,tot,pending};
+ let html=status+`<div class="score"><div class="big">${(+got.toFixed(1))}/${tot}</div><div><b style="font-size:20px">${g[1]} ${g[2]}</b><div class="muted">${Math.round(pct)}% ${extra.time?'• '+T.timeUsed+': '+extra.time:''}</div></div></div>
  <div class="stats"><div class="stat"><b>${items.length-wrong}</b><small>${T.fullMarks}</small></div><div class="stat"><b>${wrong-blank}</b><small>${T.wrongOrPart}</small></div><div class="stat"><b>${blank}</b><small>${T.blankN}</small></div>${extra.avg?`<div class="stat"><b>${extra.avg}</b><small>${T.avgTime}</small></div>`:''}</div>
  <h3>📚 ${T.byLesson}</h3>${lessonRows.map(([l,o])=>barRow(lessonName(l),o.g/o.t*100,`(${+o.g.toFixed(1)}/${o.t})`)).join('')}
  <h3>🧠 ${T.byLevel}</h3>${Object.entries(by.v).map(([v,o])=>barRow(T.levels[v],o.g/o.t*100,`(${+o.g.toFixed(1)}/${o.t})`)).join('')}

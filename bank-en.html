@@ -157,11 +157,6 @@ footer{color:var(--mut);font-size:14px;padding:24px 0 40px;text-align:center}
 .hide{display:none!important}
 @media (max-width:640px){.heroGrid{grid-template-columns:1fr}.ring{display:none}.hb{grid-template-columns:1fr auto;gap:2px 10px}.hb>span:first-child{grid-column:1/-1;font-weight:600}body{font-size:16px}}
 @media print{.top,.toc,.nextPrev,button{display:none!important}.hero,.lessonHero{color:#000;background:none}.card,.q{break-inside:avoid}}
-
-.science-nav{border-top:1px solid var(--line);background:var(--card)}
-.science-nav .wrap{min-height:0;padding-block:5px;justify-content:flex-end}
-.science-nav a{display:inline-flex;align-items:center;min-height:36px;padding-inline:12px;border:1px solid var(--line);border-radius:10px;font-size:.88rem;font-weight:700;color:var(--text);text-decoration:none}
-.science-nav a:hover,.science-nav a:focus-visible{border-color:var(--teal);text-decoration:underline}
 </style></head>
 <body><div id="app"></div>
 <noscript>This page needs JavaScript.</noscript>
@@ -211,7 +206,7 @@ const LESSONS=LMETA.map(a=>({id:a[0],u:a[1],t:a[2],s:a[3],min:a[4]}));
 const BANK=[];const B=(l,arr)=>arr.forEach(q=>{q.l=l;BANK.push(q);});
 B('1-1',[
 {k:'m',v:1,q:'The continuous change between states of matter on Earth’s surface through an almost closed system is known as the ...... cycle.',o:['Nitrogen','Carbon','Oxygen','Water'],a:3},
-{k:'m',v:1,q:'Approximately what percentage of Earth’s surface is covered with water?',o:['1%','3%','70%','30%'],a:2,e:'Water covers about 71% of the surface, or about 70% rounded: a little over two-thirds.'},
+{k:'m',v:1,q:'The percentage of Earth’s surface covered with water is:',o:['1%','3%','70%','30%'],a:2},
 {k:'m',v:2,q:'Which process, if stopped, would directly disturb the balance of the water cycle on Earth’s surface and in the atmosphere?',o:['Surface runoff','Evaporation','Infiltration into soil','Transpiration'],a:1,e:'Evaporation from water bodies is the main source of water vapour in the air.'},
 {k:'m',v:2,q:'An increase in plant transpiration indirectly affects the water cycle through:',o:['Decreasing rainfall','Increasing water vapour in the atmosphere','Reducing evaporation from water bodies','Fixing CO₂ in leaves'],a:1},
 {k:'m',v:1,q:'The percentage of Earth’s water frozen in ice caps and glaciers is about:',o:['1%','2%','70%','97%'],a:1},
@@ -219,18 +214,18 @@ B('1-1',[
 {k:'m',v:2,q:'Salty water is not directly suitable for irrigation because of its:',o:['Low boiling point','High salt content','Low dissolved oxygen','Lower density than fresh water'],a:1},
 {k:'m',v:1,q:'The word «Environ», from which “environment” comes, is:',o:['English, meaning life','French, meaning what surrounds us','Latin, meaning water','Greek, meaning earth'],a:1},
 {k:'m',v:1,q:'All of the following are abiotic factors except:',o:['Light','Soil','Microorganisms','Air'],a:2},
-{k:'m',v:2,q:'One benefit of transpiration for the plant is:',o:['Raising the plant’s temperature','Creating a pulling force that draws water and minerals up the xylem','Producing glucose','Storing water in the roots'],a:1},
+{k:'m',v:2,q:'One benefit of transpiration for the plant is:',o:["Raising the temperature of the plant’s tissues","Drawing water and minerals upwards","Producing glucose at night","Storing extra water in the roots"],a:1},
 {k:'m',v:1,q:'A nitrogenous waste removed by excretion:',o:['Glucose','Urea','Oxygen','Starch'],a:1},
-{k:'m',v:3,q:'If large forest areas are cut down in a region, the expected effect on its water cycle is:',o:['More water vapour from transpiration','Less water vapour from transpiration and fewer chances of rain','More groundwater infiltration only','No effect'],a:1},
-{k:'m',v:1,q:'Groundwater forms as a result of:',o:['Condensation','Infiltration through pores of soil and sedimentary rocks','Evaporation','Transpiration'],a:1},
+{k:'m',v:3,q:'If large forest areas are cut down in a region, the expected effect on its water cycle is:',o:['More water vapour from transpiration',"Fewer chances of rain",'More groundwater infiltration only',"No change in the water cycle at all"],a:1},
+{k:'m',v:1,q:'Groundwater forms as a result of:',o:["Condensation of water vapour","Infiltration through rock pores","Evaporation from the surface of seas and oceans",'Transpiration'],a:1},
 {k:'m',v:2,q:'The water cycle can change Earth’s surface:',o:['Physically only','Chemically only','Biologically only','Physically, chemically and biologically'],a:3,fx:1},
-{k:'m',v:3,q:'If Earth’s total water were 1000 units, about how many units would be liquid freshwater in the rounded lesson breakdown?',o:['700 units','970 units','20 units','10 units'],a:3,e:'Liquid freshwater is about 1% of all water, so about 10 units. All freshwater totals about 30 units, of which about 20 are frozen.'},
+{k:'m',v:3,q:'If Earth’s total water were 1000 units, the fresh water available for use would be about:',o:['700 units','970 units','20 units','10 units'],a:3,e:'1% of 1000 = 10.'},
 {k:'e',v:1,q:'What biological processes contribute to the water cycle in nature?',kw:['respiration','excretion','transpiration'],m:'Respiration and excretion in plants and animals, and transpiration in plants.'},
 {k:'e',v:2,q:'Why is the water cycle considered an almost closed system?',kw:['amount|quantity|constant','moves|movement|moving','states|state|changes'],m:'Because water moves continuously and changes between its three states, travelling between air, land, oceans and organisms, yet its total amount on Earth stays almost constant.'},
 {k:'e',v:2,q:'State two benefits of transpiration for the plant.',kw:['lower|cool|temperature','pull|pulling|draws|upward','xylem|minerals'],m:'It lowers the plant’s temperature and creates a pulling force that draws water and minerals up from the roots through the xylem.'},
 {k:'e',v:1,q:'Name the four spheres of the natural environment.',kw:['hydrosphere','atmosphere','lithosphere','biosphere'],m:'Hydrosphere, atmosphere, lithosphere and biosphere.'}]);
 B('1-2',[
-{k:'m',v:1,q:'The angle between the two covalent bonds in a water molecule is about:',o:['90°','104.5°','120°','180°'],a:1},
+{k:'m',v:1,q:'The angle between the two covalent bonds in a water molecule is about:',o:["90.5°",'104.5°',"120.5°",'180°'],a:1},
 {k:'m',v:2,q:'The polarity of the water molecule is due to the fact that:',o:['Oxygen becomes a positive ion and hydrogen a negative ion','Hydrogen is more electronegative than oxygen','Oxygen carries a partial positive charge and hydrogen a partial negative charge','Oxygen carries a partial negative charge and hydrogen a partial positive charge'],a:3},
 {k:'m',v:2,q:'The solution from hydrolysis of ammonium chloride is acidic because:',o:['[OH⁻] is less than [H⁺]','[OH⁻] is greater than [H⁺]','[OH⁻] equals [H⁺]','[OH⁻] is less than or equal to [H⁺]'],a:0,fx:1},
 {k:'m',v:2,q:'The solution from hydrolysis of sodium bicarbonate is alkaline because:',o:['[OH⁻] is less than [H⁺]','[OH⁻] is greater than [H⁺]','[OH⁻] equals [H⁺]','No hydrolysis occurs'],a:1,fx:1},
@@ -238,21 +233,21 @@ B('1-2',[
 {k:'m',v:2,q:'The mass ratio of hydrogen to oxygen in a water molecule, respectively:',o:['1 : 8','8 : 1','1 : 9','2 : 1'],a:0},
 {k:'m',v:2,q:'Which correctly describes the composition of the water molecule?',o:['Hydrogen is 66.67% by mass','Oxygen is 33.33% by mass','Hydrogen is 11.11% by mass','Oxygen is 50% by mass'],a:2},
 {k:'m',v:1,q:'The maximum number of hydrogen bonds around a liquid water molecule:',o:['2','3','4','6'],a:2},
-{k:'m',v:3,q:'Water boils at 100 °C while H₂S boils at −61 °C even though H₂S has a greater molecular mass. The reason:',o:['Covalent bonds in water are weaker','Hydrogen bonds between water molecules','Water is an ionic compound','H₂S is more polar'],a:1},
-{k:'m',v:1,q:'A hydrogen bond between water molecules is:',o:['Electron sharing between two hydrogen atoms','Electrostatic attraction between O (δ⁻) of one molecule and H (δ⁺) of a neighbour','An ionic bond between O and H','Repulsion between oxygen atoms'],a:1},
+{k:'m',v:3,q:'Water boils at 100 °C while H₂S boils at −61 °C even though H₂S has a greater molecular mass. The reason:',o:["Weaker covalent bonds inside the water molecule",'Hydrogen bonds between water molecules',"Water being an ionic compound","H₂S being more polar than water"],a:1},
+{k:'m',v:1,q:'A hydrogen bond between water molecules is:',o:["Sharing of electrons between two hydrogen atoms in two molecules","Attraction between O of one molecule and H of another","Complete transfer of electrons from a hydrogen atom to an oxygen atom",'Repulsion between oxygen atoms'],a:1},
 {k:'m',v:2,q:'When NaCl dissolves in water, the Na⁺ ion is surrounded by:',o:['Hydrogen atoms of water molecules','Oxygen atoms of water molecules','Chloride ions','OH⁻ ions'],a:1},
-{k:'m',v:2,q:'Dissolving table salt in water is not hydrolysis because:',o:['Salt does not dissolve','The ions formed do not react with water to form an acid or a base','Salt forms a strong acid','Water is non-polar'],a:1},
+{k:'m',v:2,q:'Dissolving table salt in water is not hydrolysis because:',o:["Salt dissolves in water only when heated","Its ions do not react with water","Salt forms a strong acid when it dissolves","Water molecules are non-polar"],a:1},
 {k:'m',v:1,q:'Pure water is neutral because:',o:['It never ionises','[H⁺] = [OH⁻]','[H⁺] is greater','[OH⁻] is greater'],a:1},
 {k:'m',v:2,q:'According to the textbook, the salt that gives a neutral solution on hydrolysis:',o:['NH₄Cl','NaHCO₃','NH₄HCO₃','(NH₄)₂SO₄'],a:2},
 {k:'m',v:3,q:'A solution has pH 3. Which is correct?',o:['[OH⁻] > [H⁺]','[H⁺] > [OH⁻]','[H⁺] = [OH⁻]','The solution is basic'],a:1},
-{k:'m',v:3,q:'Ammonium sulfate (NH₄)₂SO₄ is dissolved in water. The solution is expected to be:',o:['Acidic: strong acid + weak base','Basic: strong base','Neutral: both strong','It does not dissolve'],a:0},
-{k:'m',v:1,q:'Electronegativity is:',o:['An atom’s ability to lose electrons','A measure of an atom’s ability to pull bond electrons toward itself','The nuclear charge','The number of bonds around an atom'],a:1},
-{k:'m',v:2,q:"In the textbook pH activity, which liquid is listed for calibration?",o:["Sea water","Well water","Distilled water","Salt solution"],a:2,e:"The textbook lists distilled water for calibration. In practice, calibrate a pH meter with known buffer solutions according to the instrument instructions; distilled or deionized water is used to rinse the electrode."},
-{k:'m',v:3,q:"Which salt hydrolyses to increase the hydroxide ion concentration?",o:["NH₄Cl","NaHCO₃","NaCl","KCl"],a:1},
+{k:'m',v:3,q:'Ammonium sulfate (NH₄)₂SO₄ is dissolved in water. The solution is expected to be:',o:["Acidic","Basic","Neutral","Neutral, then basic"],a:0},
+{k:'m',v:1,q:'Electronegativity is:',o:["The energy needed to remove an electron from an atom","An atom’s ability to attract bond electrons","The amount of positive charge in the nucleus",'The number of bonds around an atom'],a:1},
+{k:'m',v:2,q:'In the pH activity, the pH meter is calibrated with:',o:['Sea water','Well water','Distilled water','Salt solution'],a:2},
+{k:'m',v:3,q:'Which salt hydrolyses to increase the hydroxide ion concentration?',o:['NH₄Cl','NaHCO₃','NaCl','NH₄HCO₃'],a:1},
 {k:'n',v:2,q:'Calculate the percentage by mass of oxygen in water (H = 1, O = 16).',n:88.89,u:'%',tol:0.1,e:'16 ÷ 18 × 100 = 88.89%'},
 {k:'e',v:2,q:'Explain: water is considered a polar (universal) solvent.',kw:['polar|polarity','partial|oxygen|δ','ionic','covalent|polar molecules'],m:'Because the water molecule is polar (partial negative charge on oxygen, partial positive on hydrogen), so it dissolves ionic and polar covalent compounds; its molecules surround the ions and stop them recombining.'},
 {k:'e',v:2,q:'What happens to [H⁺] and [OH⁻] during hydrolysis of ammonium chloride?',kw:['increase|increases|rises','decrease|decreases|falls','acidic|acid'],m:'[H⁺] increases and [OH⁻] decreases, so the solution becomes acidic (pH < 7).'},
-{k:'e',v:3,q:"You have NH₄Cl, NaHCO₃ and NaCl solutions. How can pH strips distinguish them?",kw:["less than 7|below 7|acidic","more than 7|greater than 7|above 7|basic|alkaline","around 7|approximately neutral|neutral"],m:"Dip a strip into each and compare with the chart: NH₄Cl is acidic, NaHCO₃ is basic and NaCl is approximately neutral."}]);
+{k:'e',v:3,q:'You have NH₄Cl, NaHCO₃ and NH₄HCO₃ solutions. How can pH strips distinguish them?',kw:['less than 7|below 7|acidic','more than 7|greater than 7|above 7|basic|alkaline','equal 7|equals 7|= 7|neutral'],m:'Dip a strip in each and compare its colour with the chart: NH₄Cl is acidic (pH < 7), NaHCO₃ is basic (pH > 7), NH₄HCO₃ is neutral (pH ≈ 7).'}]);
 B('1-3',[
 {k:'m',v:1,q:'Water density at 4 °C is 1 g/cm³. This means:',o:['1 cm³ of water has a mass of 4 kg','1 cm³ of water has a mass of 1 g','1 m³ of water has a mass of 1 g','1 cm³ of water has a mass of 1 L'],a:1},
 {k:'m',v:1,q:'The temperature at which water density is maximum:',o:['0 °C','4 °C','2 °C','6 °C'],a:1},
@@ -262,14 +257,14 @@ B('1-3',[
 {k:'m',v:2,q:'Four 1 kg water samples. Which has the greatest volume?',o:['Salt water at 4 °C','Salt water at 8 °C','Fresh water at 4 °C','Fresh water at 8 °C'],a:3,e:'Greatest volume = lowest density: fresh is less dense than salty, and 8 °C less dense than 4 °C.'},
 {k:'m',v:2,q:'When a lot of salt is dissolved in pure water, the submerged part of a hydrometer placed in it:',o:['Increases','Decreases','Does not change','Cannot be determined'],a:1},
 {k:'m',v:3,q:'Three cups of water of different salinity (densities X, Y, Z). An identical egg sinks in X, hangs mid-way in Y and floats at the top in Z. The order of densities:',o:['X = Y = Z','X > Y > Z','Z > Y > X','Z > Y = X'],a:2,fx:1,e:'Floating means the liquid is denser than the egg, so Z is greatest, then Y, then X.'},
-{k:'m',v:1,q:'On a hydrometer, the lower part of the scale indicates:',o:['The lowest densities','The highest densities','Temperature','Pressure'],a:1},
-{k:'m',v:2,q:'Polar lakes freeze at the surface because:',o:['Water at 0 °C is denser than at 4 °C','Below 4 °C water expands and becomes less dense, staying on top','Ice is denser than water','Pressure at the bottom is low'],a:1},
+{k:'m',v:1,q:'On a hydrometer, the lower part of the scale indicates:',o:['The lowest densities','The highest densities',"The liquid’s temperature","The pressure at the bottom"],a:1},
+{k:'m',v:2,q:'Polar lakes freeze at the surface because:',o:["Water at 0 °C is denser than water at 4 °C","Water below 4 °C is less dense","Ice is denser than liquid water at any temperature","Pressure at the bottom of the lake is low"],a:1},
 {k:'m',v:1,q:'The heat needed to raise 1 kg of a substance by 1 K is:',o:['Heat capacity','Specific heat','Latent heat','Internal energy'],a:1},
-{k:'m',v:2,q:'Specific heat does NOT depend on:',o:['Type of substance','Its physical state','Dissolved impurities','The mass of the sample'],a:3},
+{k:'m',v:2,q:'Specific heat does NOT depend on:',o:["The type of substance",'Its physical state','Dissolved impurities',"The sample’s mass"],a:3},
 {k:'m',v:1,q:'Temperature represents:',o:['Sum of potential and kinetic energy','Average kinetic energy of the molecules','Energy transferred due to temperature difference','Mass of the molecules'],a:1},
 {k:'m',v:2,q:'Water’s high specific heat is due to:',o:['Ionic bonds','Hydrogen bonds between its molecules','Its small molecular mass only','Its low density'],a:1},
 {k:'m',v:3,q:'On a hot summer day at the beach, near-surface air moves:',o:['From land to sea','From sea to land','Upward over the sea','It doesn’t move'],a:1,e:'Land heats faster and its air rises; cooler air over the sea replaces it: sea breeze.'},
-{k:'m',v:2,q:'Many cold-blooded organisms live in the deep seas because:',o:['Light is strong there','Temperature there is stable','Pressure is low','There is more oxygen'],a:1},
+{k:'m',v:2,q:'Many cold-blooded organisms live in the deep seas because:',o:["Light is strong there all year","Temperature is stable","Pressure is lower than at the surface","There is more dissolved oxygen"],a:1},
 {k:'m',v:1,q:'Warm-blooded organisms include:',o:['Fish','Reptiles','Birds and mammals','Arthropods'],a:2},
 {k:'m',v:2,q:'Water’s latent heat of vaporization is high because:',o:['Hydrogen bonds must be broken','Water is dense','Its specific heat is small','Of atmospheric pressure'],a:0},
 {k:'n',v:2,q:'Water density is 1000 kg/m³. Find the mass of 4 m³ of pure water at 4 °C.',n:4000,u:'kg'},
@@ -283,28 +278,28 @@ B('1-3',[
 {k:'e',v:2,q:'Explain: places near large water bodies have a moderate climate.',kw:['specific heat','high','slowly|sea breeze'],m:'Water’s specific heat is high, so it heats and cools slowly, absorbing much heat by day and releasing it at night, and creating sea breezes, which moderates temperature.'},
 {k:'e',v:2,q:'What is the difference between heat and temperature?',kw:['energy','difference','average','joule|j','kelvin|k'],m:'Heat is energy transferred because of a temperature difference, measured in joules; temperature describes how hot a body is, representing the average kinetic energy of its molecules, measured in kelvin.'}]);
 B('1-4',[
-{k:'m',v:1,q:'Colligative properties of solutions depend on:',o:['The type of solute','The number of non-volatile solute molecules or ions','The colour of the solution','The volume of solvent only'],a:1},
+{k:'m',v:1,q:'Colligative properties of solutions depend on:',o:["The chemical type of the solute","The number of solute particles","The colour and transparency of the solution","The volume of the container"],a:1},
 {k:'m',v:1,q:'All of the following are colligative properties except:',o:['Decrease in vapour pressure','Elevation of boiling point','Depression of freezing point','Increase in density'],a:3,fx:1},
 {k:'m',v:2,q:'When a non-volatile substance dissolves in water, its vapour pressure:',o:['Increases','Decreases','Does not change','Becomes zero'],a:1},
-{k:'m',v:1,q:'The boiling point of a liquid is the temperature at which:',o:['Its vapour pressure equals atmospheric pressure','Its density equals its vapour’s density','Freezing rate equals melting rate','Its temperature equals the surroundings'],a:0},
-{k:'m',v:2,q:'Food cooks faster in a pressure cooker because:',o:['Pressure lowers the boiling point','Pressure raises water’s boiling point','Water freezes faster','Vapour pressure decreases'],a:1},
+{k:'m',v:1,q:'The boiling point of a liquid is the temperature at which:',o:["Vapour pressure equals atmospheric pressure","Liquid density equals the density of its vapour",'Freezing rate equals melting rate',"Liquid temperature equals that of its surroundings"],a:0},
+{k:'m',v:2,q:'Food cooks faster in a pressure cooker because:',o:["Higher pressure lowers the boiling point of water","Higher pressure raises the boiling point","Higher pressure stops water from evaporating",'Vapour pressure decreases'],a:1},
 {k:'m',v:2,q:'The boiling point of water on a high mountain top is:',o:['Above 100 °C','Below 100 °C','Always 100 °C','Water does not boil'],a:1},
 {k:'m',v:2,q:'Spreading salt on roads in cold countries applies:',o:['Boiling point elevation','Freezing point depression','Osmosis','Dynamic equilibrium'],a:1},
 {k:'m',v:1,q:'In a closed system, when evaporation rate equals condensation rate, it is called:',o:['Dynamic equilibrium','Boiling','Osmotic saturation','Freezing'],a:0},
 {k:'m',v:1,q:'Movement of water from a dilute to a concentrated solution through a semi-permeable membrane:',o:['Diffusion','Osmosis','Evaporation','Filtration'],a:1},
 {k:'m',v:3,q:'Equal-concentration solutions of sugar, NaCl and CaCl₂. The highest boiling point is:',o:['Sugar','NaCl','CaCl₂','All equal'],a:2,e:'CaCl₂ gives 3 ions, NaCl 2 ions, sugar 1 particle.'},
-{k:'m',v:2,q:'The boiling point of a pure liquid indicates purity because it is:',o:['Variable','Constant under normal pressure','Dependent on amount','Equal to its freezing point'],a:1},
-{k:'m',v:3,q:'A cucumber left in concentrated salt solution for hours wilts. Explanation:',o:['Water entered the cucumber by osmosis','Water left the cucumber toward the more concentrated solution','Salt entered and sugar left','Water froze inside'],a:1},
-{k:'m',v:2,q:'Why is the freezing point of an aqueous solution lower?',o:['Higher vapour pressure','Water–solute attractions hinder ice crystal formation','The solute evaporates','Water becomes less dense'],a:1},
+{k:'m',v:2,q:'The boiling point of a pure liquid indicates purity because it is:',o:["Different in each container","Constant at normal pressure","Dependent on the amount of liquid",'Equal to its freezing point'],a:1},
+{k:'m',v:3,q:'A cucumber left in concentrated salt solution for hours wilts. Explanation:',o:["Water entered the cucumber cells by osmosis","Water left the cucumber cells","Salt entered the cucumber and sugar left it","Water froze inside the cucumber cells"],a:1},
+{k:'m',v:2,q:'Why is the freezing point of an aqueous solution lower?',o:["The solution has a higher vapour pressure than pure water","The solute hinders ice crystal formation","The solute particles evaporate from the surface",'Water becomes less dense'],a:1},
 {k:'m',v:3,q:'Compared with river water at the same pressure, seawater:',o:['Boils lower and freezes higher','Boils higher and freezes lower','Boils and freezes at the same points','Has higher vapour pressure'],a:1},
-{k:'m',v:1,q:'A solution is:',o:['A heterogeneous mixture','A homogeneous mixture of solvent and solute','A pure compound','An element'],a:1},
+{k:'m',v:1,q:'A solution is:',o:["A heterogeneous mixture of two substances","A homogeneous mixture","A pure chemical compound","An element in the liquid state"],a:1},
 {k:'e',v:2,q:'Explain: the vapour pressure of water decreases when a non-volatile substance is dissolved in it.',kw:['surface','fewer|less|number','attraction|attractive|forces','energy'],m:'Solute particles occupy part of the surface so fewer water molecules can evaporate, and attractions between water and solute need more energy to overcome, so evaporation decreases.'},
-{k:'e',v:1,q:"Define osmotic pressure.",kw:["pressure","stop|prevent","net movement|net flow","semipermeable membrane|semi-permeable membrane"],m:"The extra pressure applied to a solution to stop the net movement of water across a semipermeable membrane. Without this balancing pressure, water moves from the dilute solution toward the more concentrated one."},
+{k:'e',v:1,q:'Define osmotic pressure.',kw:['pressure','difference','concentration','lower|dilute','higher|concentrated'],m:'The pressure arising in a solution due to differences in solute concentration, causing water to move from the lower-concentration to the higher-concentration solution.'},
 {k:'e',v:2,q:'Why is salt spread on roads in cold countries?',kw:['freezing','lower|lowers|depress|reduces','skid|skidding|accidents'],m:'Dissolved salt lowers the freezing point of rainwater so it doesn’t freeze on roads, reducing skidding and accidents.'}]);
 B('1-5',[
-{k:'m',v:2,q:'An organism has its genetic material free in the cytoplasm and lacks mitochondria. It is a/an:',o:['Prokaryote','Eukaryote','Plant','Animal'],a:0},
-{k:'m',v:2,q:'Which correctly links water and metabolic reactions?',o:['Water stores energy directly','Water is a medium for biochemical reactions','Water stops enzyme activity','Water forms the plasma membrane'],a:1},
-{k:'m',v:2,q:'Which factor directly slows enzyme activity?',o:['More mitochondria','Raising temperature above the optimum','Plenty of substrate molecules','A larger vacuole'],a:1},
+{k:'m',v:2,q:'An organism has its genetic material free in the cytoplasm and lacks mitochondria. It is a/an:',o:['Prokaryote','Eukaryote',"Plant cell","Multicellular animal"],a:0},
+{k:'m',v:2,q:'Which correctly links water and metabolic reactions?',o:["Water stores energy directly in the cell","Water is a medium for reactions",'Water stops enzyme activity',"Water alone forms the plasma membrane"],a:1},
+{k:'m',v:2,q:'Which factor directly slows enzyme activity?',o:["More mitochondria in the cell","Heating above the optimum","Plenty of substrate molecules around the enzyme",'A larger vacuole'],a:1},
 {k:'m',v:3,q:'If the nuclear membrane is removed from a eukaryotic cell, it will resemble a cell of:',o:['Bacteria','Protists','Fungi','Multicellular algae'],a:0},
 {k:'m',v:2,q:'Mitochondrial dysfunction directly leads to:',o:['Stopping protein synthesis','Reduced energy production','Failure of cell division','Stopping transpiration'],a:1},
 {k:'m',v:1,q:'Water makes up about ...... of mammal body mass.',o:['23%','47%','70%','97%'],a:2},
@@ -314,12 +309,12 @@ B('1-5',[
 {k:'m',v:2,q:'An autotrophic protist:',o:['Protozoa','Golden algae','Yeast','Bacteria'],a:1},
 {k:'m',v:1,q:'All of the following are invertebrates except:',o:['Jellyfish','Starfish','Clams','Amphibians'],a:3,fx:1},
 {k:'m',v:1,q:'The structure around every living cell that regulates what passes in and out:',o:['Cell wall','Plasma membrane','Vacuole','Plastids'],a:1},
-{k:'m',v:2,q:'Vacuoles in plant cells are:',o:['Many and small','Few, large and central','Absent','Energy producers'],a:1},
+{k:'m',v:2,q:'Vacuoles in plant cells are:',o:["Many and small in size","Few and large","Completely absent","Responsible for energy production"],a:1},
 {k:'m',v:1,q:'The organelle that transports materials inside the cell:',o:['Mitochondria','Endoplasmic reticulum','Nucleus','Chloroplasts'],a:1},
-{k:'m',v:2,q:'An example of anabolism:',o:['Breaking glucose in respiration','Making proteins from amino acids','Oxidising glucose','Releasing CO₂'],a:1},
+{k:'m',v:2,q:'An example of anabolism:',o:["Breaking down glucose in respiration","Making proteins","Oxidising glucose in mitochondria","Releasing CO₂ from the cell"],a:1},
 {k:'m',v:1,q:'The minimum energy needed to start a chemical reaction:',o:['Potential energy','Activation energy','Internal energy','Latent heat'],a:1},
-{k:'m',v:2,q:'Enzymes speed up reactions by:',o:['Raising activation energy','Lowering activation energy','Being consumed','Raising temperature'],a:1},
-{k:'m',v:3,q:'After the reaction an enzyme catalyses:',o:['The enzyme turns into products','The enzyme stays unchanged, ready for another reaction','The enzyme is always damaged','It becomes a substrate'],a:1},
+{k:'m',v:2,q:'Enzymes speed up reactions by:',o:["Raising the activation energy","Lowering the activation energy","Being consumed in the reaction","Raising the temperature of the mixture"],a:1},
+{k:'m',v:3,q:'After the reaction an enzyme catalyses:',o:["The enzyme turns into one of the products","The enzyme stays unchanged","The enzyme is damaged and cannot be reused","The enzyme becomes a substrate"],a:1},
 {k:'m',v:3,q:'Pepsin works well in the very acidic stomach but stops in a basic medium. This shows that:',o:['Each enzyme has an optimum pH','Enzymes are not affected by pH','The enzyme works differently in each medium','A basic medium only raises activation energy'],a:0},
 {k:'e',v:2,q:'Explain: water helps living organisms keep a stable internal temperature.',kw:['specific heat','high','large amount|without|slowly'],m:'Water’s specific heat is high, so it absorbs a large amount of heat without a big rise in temperature, keeping body temperature stable.'},
 {k:'e',v:1,q:'Compare catabolism and anabolism with an example of each.',kw:['break|breaking','release|releases','consume|consumes|uses','respiration|glucose','photosynthesis|protein'],m:'Catabolism breaks bonds of complex molecules and releases energy (e.g. breaking glucose in cellular respiration). Anabolism builds complex molecules from simple ones and consumes energy (e.g. photosynthesis, protein synthesis).'},
@@ -327,22 +322,22 @@ B('1-5',[
 B('1-6',[
 {k:'m',v:2,q:'Which adaptation enables deep-sea fish to cope with oxygen deficiency?',o:['Slowing the metabolic rate','A compressed body','Higher salt concentration in cells','Strong blood vessels'],a:0},
 {k:'m',v:2,q:'The type of osmotic adaptation found in salmon moving between fresh and salt water:',o:['Behavioural','Physiological','Structural','Structural and physiological'],a:1},
-{k:'m',v:3,q:"How are the act of salmon migration and the regulation of water and salts during the move classified, respectively?",o:["Behavioural, then physiological","Physiological, then behavioural","Structural, then behavioural","Physiological, then structural"],a:0,e:"The act of migration is a behavioural adaptation. Regulation of water and salts inside the body during the move is a physiological (functional) adaptation."},
+{k:'m',v:3,q:'Salmon migration between fresh and salt water is considered:',o:['Only a behavioural adaptation','Only a functional adaptation','Both behavioural and functional','Not an adaptation'],a:2,fx:1},
 {k:'m',v:1,q:'Icefish live in the cold Southern Oceans at depths of up to about:',o:['2 km','20 km','200 km','2000 km'],a:0,fx:1},
 {k:'m',v:1,q:'Streamlined body, mucus and scales reduce water resistance to fish movement. This is a ...... adaptation.',o:['Behavioural','Functional','Structural','Osmotic'],a:2},
 {k:'m',v:1,q:'The importance of the swim bladder for bony fish:',o:['Helps buoyancy','Improves oxygen extraction','Reduces water resistance','Withstands high pressure'],a:0},
-{k:'m',v:1,q:'An adaptation is:',o:['Traits that help an organism survive better in its ecosystem','A change in population size','Only moving to another place','Death of weak organisms'],a:0},
+{k:'m',v:1,q:'An adaptation is:',o:["Traits that help an organism survive","A yearly change in the population size of a species","Moving permanently to another place","The death of weak organisms in an ecosystem"],a:0},
 {k:'m',v:2,q:'Whales producing sounds to communicate and hunt is a ...... adaptation.',o:['Structural','Behavioural','Physiological','Osmotic'],a:1},
 {k:'m',v:2,q:'The breathing openings on top of a dolphin’s head are a ...... adaptation.',o:['Behavioural','Structural','Physiological','Not an adaptation'],a:1},
 {k:'m',v:1,q:'Deep-sea fish have very large eyes in order to:',o:['Withstand pressure','See in the dark','Float','Breathe'],a:1},
-{k:'m',v:2,q:'The viper fish copes with low oxygen at depth by:',o:['A flexible skeleton','A high haemoglobin concentration in its blood','Small eyes','Large fins'],a:1},
+{k:'m',v:2,q:'The viper fish copes with low oxygen at depth by:',o:["A flexible skeleton with little bone","High haemoglobin in its blood","Small eyes compared with its body",'Large fins'],a:1},
 {k:'m',v:1,q:'The structure an amoeba uses to remove excess water:',o:['Sap vacuole','Contractile vacuole','Kidney','Gills'],a:1},
 {k:'m',v:2,q:'Freshwater fish get rid of excess water through:',o:['Gills as salts','Kidneys as dilute urine','Skin','Kidneys as concentrated urine'],a:1},
-{k:'m',v:2,q:'Most marine fish replace lost water by:',o:['Absorbing water through the skin','Swallowing large amounts of seawater','Producing dilute urine','Contractile vacuoles'],a:1},
+{k:'m',v:2,q:'Most marine fish replace lost water by:',o:["Absorbing water through the skin and scales","Swallowing seawater","Producing large amounts of dilute urine","Using contractile vacuoles"],a:1},
 {k:'m',v:2,q:'Marine fish excrete excess salts through:',o:['Kidneys and specialised gill cells','Contractile vacuole','Fins','Swim bladder'],a:0},
-{k:'m',v:3,q:'Sharks keep a high urea concentration in their blood. The result:',o:['Their osmotic pressure drops and water floods in','Their osmotic pressure nears seawater’s, so they lose less water','They excrete salts','They float better'],a:1},
-{k:'m',v:3,q:'If an amoeba is moved from fresh water to very salty water, its contractile vacuole:',o:['Works harder','Works less, since less water enters','Is unaffected','Becomes a sap vacuole'],a:1,e:'In salty water less water enters by osmosis, so less needs to be pumped out.'},
-{k:'m',v:3,q:'Which is a physiological adaptation that needs a structural one to support it?',o:['Regulating high blood pressure with strong arteries and veins','Salmon migration with fins','Making sounds with big eyes','Mucus with scales'],a:0},
+{k:'m',v:3,q:'Sharks keep a high urea concentration in their blood. The result:',o:["Their osmotic pressure drops and water floods into their bodies","Their osmotic pressure nears that of seawater","They get rid of all the salts in their blood","They float better and stay near the surface"],a:1},
+{k:'m',v:3,q:'If an amoeba is moved from fresh water to very salty water, its contractile vacuole:',o:["Works harder as more water enters","Works less","Is unaffected by the change","Turns into a sap vacuole"],a:1,e:'In salty water less water enters by osmosis, so less needs to be pumped out.'},
+{k:'m',v:3,q:'Which is a physiological adaptation that needs a structural one to support it?',o:["Regulating high blood pressure with strong vessels","Salmon migrating over long distances with the help of strong fins",'Making sounds with big eyes',"Producing mucus with scales"],a:0},
 {k:'e',v:2,q:'How do deep-sea fish adapt to (a) oxygen deficiency, (b) increased pressure, (c) lack of light? State the type of each.',kw:['metabolism|metabolic|haemoglobin|hemoglobin','physiological|functional','compressed|arteries|flexible','structural|anatomical','eyes|large'],m:'(a) Slower metabolic rate or more haemoglobin: physiological. (b) Compressed bodies, strong arteries and veins, flexible skeleton: structural; regulating blood pressure: physiological. (c) Very large eyes: structural.'},
 {k:'e',v:2,q:'What is the effect of fresh water on the osmotic pressure of freshwater organisms’ cells? How do they deal with it?',kw:['enter|enters|flows in|into','contractile vacuole','kidney|kidneys','dilute urine|dilute'],m:'The surroundings have low osmotic pressure, so water enters in large amounts; unicellular organisms expel it with the contractile vacuole and fish with their kidneys as dilute urine, so they don’t burst.'},
 {k:'e',v:3,q:'Physiological adaptations sometimes require structural adaptations. Give one example.',kw:['blood pressure','arteries|veins|vessels','strong|durable'],m:'Regulating blood pressure to match high depth pressure (physiological) requires strong, durable arteries and veins (structural).'}]);
@@ -352,18 +347,18 @@ B('1-7',[
 {k:'m',v:2,q:'An increase of CO₂ in water leads to:',o:['More acidification and more coral calcification','More acidification and less coral calcification','Less acidification and more calcification','Less acidification and less calcification'],a:1,fx:1},
 {k:'m',v:2,q:'Which causes a decrease in the pH of water?',o:['More dissolved O₂','More dissolved CO₂','Less dissolved O₂','Less dissolved CO₂'],a:1},
 {k:'m',v:1,q:'When CO₂ combines with water, it produces ...... acid.',o:['H₂CO₂','H₂CO₃','H₂CO₄','H₂CO₅'],a:1,fx:1},
-{k:'m',v:2,q:'More dissolved CO₂ converts:',o:['Slightly soluble calcium carbonate into soluble calcium bicarbonate','Soluble calcium carbonate into insoluble bicarbonate','Insoluble calcium bicarbonate into soluble carbonate','Soluble calcium bicarbonate into insoluble carbonate'],a:0,fx:1},
+{k:'m',v:2,q:'More dissolved CO₂ converts:',o:['Slightly soluble calcium carbonate into soluble calcium bicarbonate',"Soluble calcium carbonate into insoluble calcium bicarbonate","Insoluble calcium bicarbonate into soluble calcium carbonate","Soluble calcium bicarbonate into slightly soluble calcium carbonate"],a:0,fx:1},
 {k:'m',v:1,q:'The main source of dissolved oxygen in water:',o:['Atmospheric air','Rocks','Decomposition of organic matter','Consumers'],a:0},
-{k:'m',v:2,q:'Waves and currents increase dissolved oxygen because they:',o:['Warm the water','Increase gas exchange between air and water','Increase salinity','Reduce pressure'],a:1},
+{k:'m',v:2,q:'Waves and currents increase dissolved oxygen because they:',o:["Raise the temperature of the surface water","Increase gas exchange with air","Increase the salinity of the water","Reduce the pressure at the surface"],a:1},
 {k:'m',v:1,q:'Aquatic plants and most algae get CO₂ by:',o:['Osmosis','Diffusion','Active transport','Precipitation'],a:1},
-{k:'m',v:2,q:'O₂ is about 500 times more concentrated in air than CO₂, but its solubility in water is:',o:['50 times greater than CO₂','About 50 times less than CO₂','Equal to CO₂','500 times greater'],a:1},
+{k:'m',v:2,q:'O₂ is about 500 times more concentrated in air than CO₂, but its solubility in water is:',o:["About 50 times greater than CO₂",'About 50 times less than CO₂',"Almost equal to that of CO₂","About 500 times greater than CO₂"],a:1},
 {k:'m',v:1,q:'Solubility of O₂ and CO₂ in salty ocean water compared with fresh water:',o:['20–30% higher','20–30% lower','Equal','50 times lower'],a:1},
 {k:'m',v:2,q:'The exoskeleton of shrimp is made of:',o:['Calcium carbonate','Chitin','Calcium phosphate','Cellulose'],a:1},
-{k:'m',v:2,q:'The bony skeleton of fish like tilapia is mainly:',o:['Calcium carbonate and chitin','Calcium phosphate and collagen protein','Cellulose and lignin','Peptidoglycan'],a:1},
-{k:'m',v:3,q:'A big drop in CO₂ in a lake leads to:',o:['More acidification','Less photosynthesis and less energy in the food chain','More calcification only','A large rise in dissolved O₂'],a:1},
+{k:'m',v:2,q:'The bony skeleton of fish like tilapia is mainly:',o:['Calcium carbonate and chitin',"Calcium phosphate and collagen","Cellulose, lignin and pectin in layers",'Peptidoglycan'],a:1},
+{k:'m',v:3,q:'A big drop in CO₂ in a lake leads to:',o:["Stronger acidification of the lake","Less photosynthesis","Faster dissolving of shells","A large rise in dissolved oxygen"],a:1},
 {k:'m',v:3,q:'For eggs and larvae of marine organisms, the most dangerous effect of more CO₂ is:',o:['More photosynthesis','Acidification and lower pH','More buoyancy','Lower temperature'],a:1},
 {k:'m',v:3,q:'A closed aquarium with aquatic plants is kept in the dark for days. Expected:',o:['O₂ up, CO₂ down','O₂ down, CO₂ up','No change','Both gases up'],a:1,e:'In the dark photosynthesis stops while respiration continues.'},
-{k:'m',v:2,q:'An effect of more dissolved oxygen:',o:['Impaired respiration','More activity in swimming, hunting and reproduction','Acidification','Weaker calcification'],a:1},
+{k:'m',v:2,q:'An effect of more dissolved oxygen:',o:["Impaired respiration in marine organisms","More active organisms","Stronger acidification of the water","Weaker calcification in corals"],a:1},
 {k:'m',v:1,q:'Solubility is calculated as:',o:['Volume of solution ÷ mass of dissolved gas','Mass of dissolved gas ÷ volume of solution','Mass of solvent × volume','Density of the solution'],a:1},
 {k:'e',v:2,q:'Compare acidification and calcification in terms of increased dissolved CO₂.',kw:['acidification increases|more acidification|increases acidification|acidification rises','carbonic|h2co3|ph','calcification decreases|less calcification|reduces calcification|decreases','bicarbonate|carbonate'],m:'More CO₂ forms more carbonic acid so acidification increases and pH falls; it also converts calcium carbonate into soluble calcium bicarbonate, so calcification decreases.'},
 {k:'e',v:2,q:'Write the photosynthesis equation and explain the importance of CO₂ in it.',kw:['6co2|co2|carbon dioxide','c6h12o6|glucose','sunlight|light|chlorophyll','organic|carbohydrate|carbohydrates'],m:'6CO₂ + 12H₂O → (sunlight, chlorophyll) C₆H₁₂O₆ + 6H₂O + 6O₂. CO₂ is a key element in forming organic matter such as glucose.'},
@@ -373,7 +368,7 @@ B('1-8',[
 {k:'m',v:1,q:'The correct order of light zones from top to bottom:',o:['Twilight – Dark – Sunlit','Dark – Sunlit – Twilight','Sunlit – Twilight – Dark','Twilight – Sunlit – Dark'],a:2,fx:1},
 {k:'m',v:2,q:'The amount of light penetrating the water surface is greatest when the angle between the rays and the surface is:',o:['0°','45°','90°','120°'],a:2,fx:1},
 {k:'m',v:1,q:'Which colours are absorbed first after light enters water?',o:['Red and blue','Orange and blue','Orange and red','Red and yellow'],a:2},
-{k:'m',v:2,q:'Which statement is correct?',o:['Depth affects only light absorption','Depth affects only light intensity','Depth affects both absorption and intensity','Depth affects neither'],a:2,fx:1},
+{k:'m',v:2,q:'Which statement is correct?',o:["Depth affects light absorption but not intensity","Depth affects light intensity but not absorption",'Depth affects both absorption and intensity',"Depth affects neither absorption nor intensity"],a:2,fx:1},
 {k:'m',v:1,q:'Photosynthesis mainly occurs in the ...... layers of water bodies.',o:['Surface','Mid-depth','Deep','Abyssal floor'],a:0,fx:1},
 {k:'m',v:1,q:'Water absorbs almost all infrared from sunlight within:',o:['10 cm','10 m','100 m','1000 m'],a:0,fx:1},
 {k:'m',v:2,q:'At a depth of 10 m, water absorbs more than ...... of visible light energy.',o:['1%','10%','50%','99%'],a:2,fx:1},
@@ -384,31 +379,31 @@ B('1-8',[
 {k:'m',v:1,q:'Coral reefs thrive in:',o:['Cold deep water','Warm shallow water near the equator','Polar water','Fresh rivers'],a:1},
 {k:'m',v:2,q:'A fish that prefers cooler waters far from the equator:',o:['Tuna','Barracuda','Cod','Reef fish'],a:2},
 {k:'m',v:2,q:'Western Europe has a moderate climate because of:',o:['Polar currents','The Gulf Stream carrying warm equatorial water','Trade winds','Melting ice'],a:1},
-{k:'m',v:3,q:'A diver photographs a red fish at 30 m without a flash and it looks dark. Explanation:',o:['The fish changed colour','Red light was absorbed before reaching that depth','Pressure changed its colour','Blue light was absorbed first'],a:1},
-{k:'m',v:3,q:'In polar winters, food for marine organisms drops because:',o:['Temperature rises','Solar radiation is low or absent so photosynthesis falls','Salinity rises','Phytoplankton increases'],a:1},
+{k:'m',v:3,q:'A diver photographs a red fish at 30 m without a flash and it looks dark. Explanation:',o:["The fish changed colour as camouflage in the deep","Water absorbed the red light","High pressure changed the colour of its skin",'Blue light was absorbed first'],a:1},
+{k:'m',v:3,q:'In polar winters, food for marine organisms drops because:',o:["The water temperature rises sharply","Weak light reduces photosynthesis","The salinity rises and kills all plankton","Phytoplankton multiply quickly"],a:1},
 {k:'e',v:2,q:'Give a reason: algae and phytoplankton are abundant in surface layers of water bodies.',kw:['autotroph|autotrophic|photosynthesis','light|radiation|sunlight','sufficient|enough|available|surface'],m:'They are autotrophs relying on photosynthesis, and enough solar radiation is available in the surface layers.'},
 {k:'e',v:2,q:'Give a reason: solar radiation is a vital factor in keeping ecological balance in aquatic environments.',kw:['photosynthesis','temperature','distribution|distribute','currents'],m:'It drives photosynthesis, the base of marine life; it affects water temperature and the distribution of organisms; and it helps form ocean currents.'},
 {k:'e',v:2,q:'Give a reason: coral reefs thrive in warm, shallow waters near the equator.',kw:['radiation|light|sunlight','all year|year round|year-round|available','symbiotic','food'],m:'Solar radiation is available there all year, stimulating the symbiotic algae inside coral tissues that provide them with food.'}]);
 B('1-9',[
 {k:'m',v:1,q:'A liquid’s pressure at any point equals the ...... of the liquid column above it acting on the unit area around it.',o:['Density','Volume','Weight','Mass'],a:2},
 {k:'m',v:1,q:'Water pressure increases by about ...... for every 10 m below the surface.',o:['1 pascal','10 pascals','1 atmosphere','10 atmospheres'],a:2,fx:1},
-{k:'m',v:1,q:'The main function of the swim bladder in fish at intermediate depths:',o:['Producing heat','Helping digestion','Controlling buoyancy','Storing oxygen'],a:2},
-{k:'m',v:2,q:'How do fish at great depths adapt to high pressure?',o:['Larger swim bladders','Compact bodies, protein components and internal fluids that withstand pressure','Faster heart rate','Larger gills'],a:1},
-{k:'m',v:2,q:'The importance of more unsaturated fatty acids in deep-sea cell membranes:',o:['Make membranes rigid','Keep membranes fluid and stable under pressure','Make membranes more permeable to salts','Reduce membrane area'],a:1},
+{k:'m',v:1,q:'The main function of the swim bladder in fish at intermediate depths:',o:["Producing body heat","Helping to digest food",'Controlling buoyancy',"Storing oxygen for breathing"],a:2},
+{k:'m',v:2,q:'How do fish at great depths adapt to high pressure?',o:["They have larger gas-filled swim bladders","They have compact bodies","They have a faster heart rate","They have much larger gills"],a:1},
+{k:'m',v:2,q:'The importance of more unsaturated fatty acids in deep-sea cell membranes:',o:["They make membranes rigid and block all materials","They keep membranes fluid","They make membranes more permeable to salts","They reduce membrane area"],a:1},
 {k:'m',v:1,q:'Standard atmospheric pressure at 0 °C equals:',o:['1.013 × 10³ N/m²','1.013 × 10⁵ N/m²','10⁵ atm','76 mmHg'],a:1},
 {k:'m',v:2,q:'The total pressure at 100 m deep in the sea is about:',o:['10 atm','11 atm','100 atm','1 atm'],a:1},
 {k:'m',v:2,q:'At the same depth, pressure in seawater is ...... than in a freshwater lake.',o:['Greater','Smaller','Equal','Half'],a:0},
 {k:'m',v:1,q:'The force from liquid pressure on a submerged object is:',o:['Parallel to its surface','Perpendicular to its surface','Upward only','Zero'],a:1},
-{k:'m',v:1,q:'Liquids differ from gases in that they:',o:['Compress easily','Resist compression, keeping a nearly constant volume','Fill any space','Cannot flow'],a:1},
+{k:'m',v:1,q:'Liquids differ from gases in that they:',o:["Are easily compressed when pressure rises","Have a nearly fixed volume","Fill any space they are placed in",'Cannot flow'],a:1},
 {k:'m',v:2,q:'A cartilaginous fish:',o:['Tilapia','Mullet','Shark','Salmon'],a:2},
-{k:'m',v:2,q:'Compared with bone, a cartilage skeleton is:',o:['Heavier and harder','More flexible and lighter','Not supportive','Only calcium phosphate'],a:1},
+{k:'m',v:2,q:'Compared with bone, a cartilage skeleton is:',o:['Heavier and harder',"Lighter and flexible","Unable to support the body","Made only of calcium phosphate"],a:1},
 {k:'m',v:2,q:'The ray controls its depth mainly by:',o:['A gas-filled bladder','A large oil-rich liver','Huge fins','Gills'],a:1},
-{k:'m',v:3,q:'A fish with a gas swim bladder is pulled quickly from 800 m to the surface. Expected:',o:['The bladder shrinks','The bladder expands strongly as pressure drops','No change','The bladder fills with water'],a:1,e:'Gas expands when pressure suddenly falls.'},
+{k:'m',v:3,q:'A fish with a gas swim bladder is pulled quickly from 800 m to the surface. Expected:',o:["The bladder shrinks because pressure rises","The bladder expands as pressure drops","The bladder keeps its volume because the gas is fixed",'The bladder fills with water'],a:1,e:'Gas expands when pressure suddenly falls.'},
 {k:'n',v:2,q:'Find the water pressure only (in atm) at a depth of about 250 m.',n:25,u:'atm',tol:0.1},
 {k:'n',v:2,q:'Find the total pressure (in atm) at a depth of 50 m in the sea.',n:6,u:'atm',tol:0.05},
 {k:'n',v:2,q:'A pressure of 2 × 10⁵ N/m² acts on an area of 0.5 m². Find the force in newtons.',n:100000,u:'N'},
 {k:'n',v:3,q:'Find the total pressure in N/m² on a diver at 40 m (1 atm = 1.013 × 10⁵ N/m²).',n:506500,u:'N/m²',tol:1000,e:'5 atm × 1.013 × 10⁵ = 5.065 × 10⁵ N/m²'},
-{k:'e',v:2,q:"How does an oil-rich liver help a ray stay buoyant without a swim bladder?",kw:["ray","lack a swim bladder|without a swim bladder|no swim bladder","oil","low-density|lower density|less dense","buoyant|buoyancy|float"],m:"Rays lack a swim bladder. The low-density oils in their large liver lower the body’s average density and help it stay buoyant."},
+{k:'e',v:2,q:'Give a reason: the ray has a bladder containing liquids instead of gases.',kw:['gas|gases','compress|compressible|compression','collapse','liquid|liquids|resist'],m:'Gases are compressible, so a gas bladder could collapse under the huge pressure at depth, while liquids resist compression.'},
 {k:'e',v:2,q:'Give a reason: organisms living at great depths have compact bodies, protein components and internal fluids.',kw:['pressure','intense|high|huge|great','withstand|resist|tolerate'],m:'To withstand the very intense water pressure at depths greater than 2000 m.'},
 {k:'e',v:1,q:'What role does the swim bladder play in some bony fish?',kw:['buoyancy|float','balance','depth|depths|move between'],m:'It controls buoyancy and balance and helps the fish move between depths, as in salmon migration.'}]);
 B('1-10',[
@@ -417,25 +412,25 @@ B('1-10',[
 {k:'m',v:2,q:'An example of the impact of overfishing on ecological balance:',o:['Better water quality','Decline in predatory fish numbers','More biodiversity','Stable prey populations'],a:1},
 {k:'m',v:1,q:'The main cause of biodiversity loss in aquatic ecosystems:',o:['Sustainable fishing','Habitat destruction','Natural predation','Balanced nutrients'],a:1},
 {k:'m',v:1,q:'The role of humans in maintaining ecological balance:',o:['Ignoring resource management','Preserving natural resources','Increasing pollution','Overusing water'],a:1},
-{k:'m',v:1,q:'Which is NOT a role humans can play in maintaining ecological balance?',o:['Preserving natural resources','Limiting environmental awareness programs','Promoting sustainable development','Avoiding pollution and overuse'],a:1,fx:1},
-{k:'m',v:2,q:'Sustainable development helps ecological balance by:',o:['Increasing pollution','Responsibly meeting current needs without harming future generations','Ignoring future generations','Unsustainable farming'],a:1},
+{k:'m',v:1,q:'Which is NOT a role humans can play in maintaining ecological balance?',o:['Preserving natural resources',"Limiting awareness programs",'Promoting sustainable development','Avoiding pollution and overuse'],a:1,fx:1},
+{k:'m',v:2,q:'Sustainable development helps ecological balance by:',o:["Using up resources to achieve fast economic growth","Meeting today’s needs without harming the future","Postponing today’s needs for the sake of future generations","Expanding unsustainable farming"],a:1},
 {k:'m',v:1,q:'Which human activity positively contributes to ecological balance?',o:['Overfishing','Using clean, sustainable technologies','More fertiliser in water','Overfishing to control numbers'],a:1},
 {k:'m',v:1,q:'Which is NOT a negative impact of human activities on aquatic ecosystems?',o:['Pesticide and heavy-metal pollution','Sustainable development programs','Overfishing','Destroying coral reefs'],a:1,fx:1},
-{k:'m',v:1,q:'How does energy flow in an aquatic food web?',o:['From producers like algae to consumers like herbivorous and predatory fish','Directly from predators to plants','From nitrogen to phosphorus','From deep-sea organisms to surface ones'],a:0},
+{k:'m',v:1,q:'How does energy flow in an aquatic food web?',o:["From producers to consumers",'Directly from predators to plants','From nitrogen to phosphorus','From deep-sea organisms to surface ones'],a:0},
 {k:'m',v:1,q:'A major consequence of not protecting aquatic ecosystems:',o:['Better ecological balance','Loss of biodiversity','Better water quality','More species diversity'],a:1},
-{k:'m',v:2,q:'The main purpose of maintaining ecological balance in aquatic ecosystems:',o:['Increase all populations','Maintain the dynamic stability of the ecosystem','Increase fish production only','Stop energy flow'],a:1},
+{k:'m',v:2,q:'The main purpose of maintaining ecological balance in aquatic ecosystems:',o:["Increasing the numbers of all living things","Keeping the ecosystem stable","Increasing fish production only","Stopping energy flow between organisms"],a:1},
 {k:'m',v:1,q:'Which human activities can lead to imbalance in aquatic ecosystems?',o:['Pollution','Overfishing','Habitat destruction','All of the above'],a:3,fx:1},
-{k:'m',v:3,q:'On a coral reef, if predatory fish are heavily fished, the expected result:',o:['Reefs flourish more','Sea urchins increase abnormally and destroy the reef','Sea urchins decrease','No effect on reefs'],a:1},
+{k:'m',v:3,q:'On a coral reef, if predatory fish are heavily fished, the expected result:',o:["The reef flourishes more than before","Sea urchins increase and destroy the reef","Sea urchins decrease and small fish die of hunger","The reef is not affected"],a:1},
 {k:'m',v:3,q:'Chain: algae → zooplankton → small fish → predatory fish. If small fish are eaten in large numbers:',o:['Zooplankton decreases and algae increase','Zooplankton increases, affecting algae growth','Algae and zooplankton both increase','Nothing changes'],a:1},
 {k:'m',v:3,q:'A factory recycles its water and stops dumping industrial waste in the Nile. This applies:',o:['Overfishing','Sustainable development','Habitat destruction','Overexploitation'],a:1},
 {k:'m',v:2,q:'Challenges threatening the Nile’s sustainability include:',o:['Pollution, overexploitation and climate change','More awareness','Sustainable development','Modern irrigation'],a:0},
-{k:'m',v:3,q:'A company discharges water polluted with pesticides and heavy metals into a waterway. The most accurate effect:',o:['Improves water quality','Harms water quality and directly harms organisms','Increases biodiversity','No effect'],a:1},
+{k:'m',v:3,q:'A company discharges water polluted with pesticides and heavy metals into a waterway. The most accurate effect:',o:["Better water quality over time","Direct harm to organisms","More biodiversity in the waterway","No change in water quality"],a:1},
 {k:'e',v:2,q:'Explain the importance of nutrient balance in aquatic environments.',kw:['nitrogen','phosphorus','algae|plants','food chain|base','abnormal|excessive|bloom'],m:'Nitrogen and phosphorus are essential for plants and algae at the base of the food chain; balance prevents abnormal algal growth caused by excess.'},
 {k:'e',v:2,q:'Explain the negative impact of overfishing on ecological balance.',kw:['predatory|predators','increase|increases','small fish|small','food|resources','imbalance|disturb|disrupt'],m:'Predatory fish decrease, so small fish increase excessively and overconsume food resources, disturbing the balance.'},
 {k:'e',v:1,q:'Define sustainable development.',kw:['meets|meet','present|current','future','without|compromising'],m:'Development that meets the needs of the present generation without compromising the ability of future generations to meet their own needs.'},
 {k:'e',v:1,q:'Mention three eco-friendly daily practices.',kw:['water','energy|electricity','sort|sorting|waste','public transport|bicycle|bicycles|bike'],m:'Reducing water and energy use, sorting waste, and using public transport or bicycles.'}]);
 B('2-1',[
-{k:'m',v:2,q:'Although nitrogen is abundant in the atmosphere, its oxides are present in very small amounts because:',o:['Nitrogen comes from the decay of organisms','A strong triple bond between its two atoms makes it mostly inert','It reacts with oxygen at low temperatures','It reacts with oxygen during rainfall'],a:1},
+{k:'m',v:2,q:'Although nitrogen is abundant in the atmosphere, its oxides are present in very small amounts because:',o:["Nitrogen comes from the decay of dead organisms","The triple bond between its atoms is strong","It reacts with oxygen at very low temperatures",'It reacts with oxygen during rainfall'],a:1},
 {k:'m',v:1,q:'The most abundant gas in the atmosphere:',o:['Oxygen','Argon','Nitrogen','Carbon dioxide'],a:2},
 {k:'m',v:1,q:'Oxygen makes up about ........ of the volume of air.',o:['0.04%','0.93%','21%','78%'],a:2,fx:1},
 {k:'m',v:1,q:'The layer that absorbs short-wavelength ultraviolet rays:',o:['Argon','Ozone','Nitrogen','Oxygen'],a:1},
@@ -445,19 +440,19 @@ B('2-1',[
 {k:'m',v:1,q:'The coldest atmospheric layer, reaching about −93 °C:',o:['Mesosphere','Exosphere','Stratosphere','Troposphere'],a:0},
 {k:'m',v:1,q:'Most weather phenomena occur in the:',o:['Troposphere','Stratosphere','Mesosphere','Thermosphere'],a:0},
 {k:'m',v:1,q:'The percentage of argon in the atmosphere is about:',o:['0.04%','0.93%','21%','78%'],a:1,fx:1},
-{k:'m',v:2,q:'Temperature decreases with altitude in the troposphere because:',o:['Pressure increases so air contracts','Pressure decreases so air expands, using up the kinetic energy of its molecules','Ozone absorbs radiation','The layer is close to the Sun'],a:1},
+{k:'m',v:2,q:'Temperature decreases with altitude in the troposphere because:',o:["Pressure increases, so air contracts and loses heat","Pressure decreases, so air expands","Ozone absorbs ultraviolet radiation",'The layer is close to the Sun'],a:1},
 {k:'m',v:1,q:'The transitional layer that prevents cold tropospheric air from mixing with warm stratospheric air:',o:['Ionosphere','Tropopause','Exosphere','Mesosphere'],a:1},
 {k:'m',v:2,q:'Temperature rises with altitude inside the ozone layer because of:',o:['Burning meteors','Ozone absorbing ultraviolet rays','Human activities','High pressure'],a:1},
-{k:'m',v:1,q:'Aeroplanes prefer flying in the stratosphere because:',o:['It is very hot','Its air movement is horizontal and stable','It has a lot of oxygen','It reflects radio waves'],a:1},
+{k:'m',v:1,q:'Aeroplanes prefer flying in the stratosphere because:',o:["It is very hot all year round","Its air moves horizontally","It has more oxygen than the troposphere",'It reflects radio waves'],a:1},
 {k:'m',v:1,q:'Most meteors burn up in the:',o:['Troposphere','Stratosphere','Mesosphere','Exosphere'],a:2},
-{k:'m',v:2,q:'The ionosphere is used in long-distance wireless communication because it:',o:['Absorbs radio waves','Reflects electromagnetic (radio) waves','Is extremely cold','Is very dense'],a:1},
-{k:'m',v:2,q:'Atoms in the ionosphere are ionised because of:',o:['Absorbing high-frequency rays such as X-rays and gamma rays','Lightning','High pressure','Ozone'],a:0},
-{k:'m',v:3,q:'The aurora appears near the poles because:',o:['Temperatures are low there','Earth’s magnetic field directs charged particles from the Sun towards the poles','There is more ozone there','The Sun is vertical over the poles'],a:1},
+{k:'m',v:2,q:'The ionosphere is used in long-distance wireless communication because it:',o:["Absorbs radio waves and stores them","Reflects radio waves","Is extremely cold all year","Has very dense air"],a:1},
+{k:'m',v:2,q:'Atoms in the ionosphere are ionised because of:',o:["Absorbing X-rays and gamma rays","Lightning in the clouds","The high pressure of the surrounding air","Reactions of ozone with chlorine"],a:0},
+{k:'m',v:3,q:'The aurora appears near the poles because:',o:["Temperatures are low there all year round","Earth’s magnetic field directs particles there","The ozone layer is thicker there than over the equator",'The Sun is vertical over the poles'],a:1},
 {k:'m',v:1,q:'The ideal layer for placing satellites:',o:['Troposphere','Stratosphere','Mesosphere','Exosphere'],a:3},
 {k:'m',v:2,q:'Earth’s escape velocity is about:',o:['7.9 km/s','11.2 km/s','112 km/s','1.12 km/s'],a:1},
 {k:'m',v:3,q:'A planet keeps a certain gas in its atmosphere when:',o:['Vrms ≥ Ve','Vrms < Ve','Vrms = 0','Ve = 0'],a:1,fx:1},
 {k:'m',v:3,q:'The root-mean-square speed of gas molecules (Vrms) increases as:',o:['Molecular mass increases and temperature decreases','Molecular mass decreases and temperature increases','Both mass and temperature increase','Both mass and temperature decrease'],a:1,fx:1},
-{k:'m',v:3,q:'Mercury’s surface is extremely hot by day and cools quickly at night because:',o:['It has a thick atmosphere','It has no atmosphere to retain heat','It is far from the Sun','It only rotates slowly'],a:1},
+{k:'m',v:3,q:'Mercury’s surface is extremely hot by day and cools quickly at night because:',o:["It has a thick atmosphere that traps heat","It has almost no atmosphere","It is farther from the Sun than Earth","Its surface is made of ice"],a:1},
 {k:'n',v:2,q:'Mount Sinai is about 2285 m high. If the temperature at its base is 32 °C, calculate the temperature 528 m above the base (to one decimal place).',n:28.6,u:'°C',tol:0.5,e:'32 − 6.5 × 0.528 = 28.57 ≈ 29 °C'},
 {k:'n',v:2,q:'An aeroplane flies at 8 km. If the ground temperature is 15 °C, calculate the temperature at the plane.',n:-37,u:'°C',tol:0.1,e:'15 − 6.5 × 8 = −37 °C'},
 {k:'n',v:3,q:'A climber recorded −2 °C at the summit and 24 °C at the surface. Calculate the mountain’s height in km.',n:4,u:'km',tol:0.05,e:'Difference 26 °C ÷ 6.5 = 4 km'},
@@ -470,21 +465,21 @@ B('2-2',[
 {k:'m',v:1,q:'The type of reaction O₂ ⎯UV→ O + O:',o:['Photodissociation','Nuclear dissociation','Thermal dissociation','Ionic dissociation'],a:0},
 {k:'m',v:1,q:'When the bond between the oxygen atoms in O₂ breaks by photodissociation, the product is:',o:['Two oxide ions O²⁻','Two free oxygen atoms O','An oxygen atom and an oxide ion','Two atoms and two ions'],a:1},
 {k:'m',v:2,q:'The UV wavelength that causes photodissociation of the oxygen molecule:',o:['230 nm','240 nm','290 nm','305 nm'],a:0,fx:1,e:'Dissociation happens at wavelengths shorter than 240 nm.'},
-{k:'m',v:1,q:'An ozone molecule forms from the combination of:',o:['Two O₂ molecules','Two free oxygen atoms','Three free atoms','A free oxygen atom and an oxygen molecule'],a:3},
-{k:'m',v:3,q:'Smog forms from the accumulated products of all the following reactions EXCEPT:',o:['Nitrogen with oxygen during lightning','Oxygen with sulphur under suitable conditions','Hydrogen with oxygen under suitable conditions','Nitrogen oxides with hydrocarbons in sunlight'],a:2,fx:1,e:'Hydrogen + oxygen gives water, which is not a smog pollutant.'},
-{k:'m',v:1,q:'Compared with visible light, ultraviolet rays have:',o:['Longer wavelength and less energy','Shorter wavelength and more energy','The same wavelength','No energy'],a:1},
-{k:'m',v:1,q:'One use of ultraviolet lamps:',o:['Sterilising surgical tools and detecting fake banknotes','Heating food','Wireless communication','X-ray imaging'],a:0},
+{k:'m',v:1,q:'An ozone molecule forms from the combination of:',o:["Two oxygen molecules",'Two free oxygen atoms',"Three oxygen molecules and a free atom","An oxygen atom and an oxygen molecule"],a:3},
+{k:'m',v:3,q:'Smog forms from the accumulated products of all the following reactions EXCEPT:',o:['Nitrogen with oxygen during lightning','Oxygen with sulphur under suitable conditions',"Hydrogen with oxygen",'Nitrogen oxides with hydrocarbons in sunlight'],a:2,fx:1,e:'Hydrogen + oxygen gives water, which is not a smog pollutant.'},
+{k:'m',v:1,q:'Compared with visible light, ultraviolet rays have:',o:['Longer wavelength and less energy','Shorter wavelength and more energy',"Longer wavelength and more energy","Shorter wavelength and less energy"],a:1},
+{k:'m',v:1,q:'One use of ultraviolet lamps:',o:["Sterilising surgical tools","Heating food quickly","Long-distance wireless communication","Taking images of broken bones"],a:0},
 {k:'m',v:1,q:'The main cause of ozone depletion:',o:['Carbon dioxide','Chlorine and bromine compounds such as CFCs','Water vapour','Argon'],a:1},
 {k:'m',v:2,q:'One effect of increased ultraviolet radiation on the eye:',o:['Short-sightedness','Cataracts','Colour blindness','Glaucoma'],a:1},
 {k:'m',v:2,q:'The immune cells affected by UV, weakening immunity:',o:['Red blood cells','Helper T cells','Platelets','Nerve cells'],a:1},
 {k:'m',v:2,q:'A type of skin cancer linked to UV radiation:',o:['Melanoma','Leukaemia','Cataract','Asthma'],a:0},
 {k:'m',v:2,q:'The international agreement that banned production of many ozone-depleting substances:',o:['Paris Agreement','Montreal Protocol','Kyoto Protocol','Geneva Convention'],a:1},
 {k:'m',v:2,q:'A safe alternative to CFC refrigerants in modern devices:',o:['Halon','410A gas','Chlorine','Bromine'],a:1},
-{k:'m',v:2,q:'Fire extinguishers containing halon should be avoided because halon contains:',o:['Chlorine only','Bromine, one of the strongest ozone-depleting substances','Nitrogen','Carbon dioxide'],a:1},
-{k:'m',v:1,q:'Ozone in the troposphere forms from the reaction of:',o:['Oxygen with nitrogen in the dark','Nitrogen oxides with hydrocarbons in sunlight','CO₂ with water','Chlorine with ozone'],a:1},
-{k:'m',v:2,q:'A harmful effect of tropospheric ozone:',o:['Protecting skin from UV','Burning plant leaves and corroding plastic and rubber','Increasing photosynthesis','Sterilising the air'],a:1},
+{k:'m',v:2,q:'Fire extinguishers containing halon should be avoided because halon contains:',o:["Chlorine that never reaches the stratosphere","Bromine that depletes ozone","Nitrogen that is chemically inert","Carbon dioxide that causes warming"],a:1},
+{k:'m',v:1,q:'Ozone in the troposphere forms from the reaction of:',o:["Oxygen with nitrogen in the dark and cold air","Nitrogen oxides with hydrocarbons in light","Carbon dioxide with water vapour in high clouds",'Chlorine with ozone'],a:1},
+{k:'m',v:2,q:'A harmful effect of tropospheric ozone:',o:["Protecting the skin from harmful rays","Burning plant leaves","Increasing the rate of photosynthesis","Sterilising the air of bacteria"],a:1},
 {k:'m',v:3,q:'An ozone-friendly alternative to cleaners containing chlorine compounds:',o:['Cleaners with bromine','Vinegar and sodium bicarbonate','Halon','Chloroform'],a:1},
-{k:'m',v:3,q:'If the ozone layer disappeared completely, the first effect would be:',o:['More infrared radiation','More harmful UV reaching Earth, damaging cell DNA','Lower Earth temperature','More rainfall'],a:1},
+{k:'m',v:3,q:'If the ozone layer disappeared completely, the first effect would be:',o:["More infrared radiation and frozen oceans","UV damage to cell DNA","A large drop in Earth’s temperature",'More rainfall'],a:1},
 {k:'e',v:1,q:'What is meant by ozone depletion?',kw:['deterioration|degradation|thinning|erosion','gradual|gradually','chlorine|bromine|CFCs|chlorofluorocarbon'],m:'The gradual deterioration of the protective ozone layer, caused mainly by chlorine and bromine compounds such as CFCs from industrial activities.'},
 {k:'e',v:2,q:'Write the two steps of ozone formation.',kw:['photodissociation','240','O + O2|O + O₂|atom','O3|O₃|ozone'],m:'(1) Photodissociation: UV shorter than 240 nm breaks the O₂ bond into two O atoms. (2) An O atom combines with an O₂ molecule to form O₃.'},
 {k:'e',v:2,q:'How does tropospheric ozone harm plants?',kw:['burn|burns','leaves|leaf','photosynthesis','crops|growth|quality'],m:'It burns plant leaves, reducing their ability to photosynthesise, and damages plants and crops, reducing their growth and quality.'},
@@ -503,23 +498,23 @@ B('2-3',[
 {k:'m',v:2,q:'Thermal soaring of birds is an application of heat transfer by:',o:['Conduction','Convection','Radiation','Reflection'],a:1},
 {k:'m',v:1,q:'A poor conductor of heat:',o:['Iron','Copper','Cork','Aluminium'],a:2},
 {k:'m',v:2,q:'The wood frog stores, as an antifreeze in its vital organs:',o:['Antifreeze proteins','Glucose','Fat','Urea'],a:1},
-{k:'m',v:2,q:'The icefish absorbs oxygen directly from water because its blood:',o:['Is rich in haemoglobin','Contains no haemoglobin','Contains glucose','Is frozen'],a:1},
-{k:'m',v:2,q:'The thorny devil lizard gets water in the desert through:',o:['Drinking dew with its tongue only','Tiny channels on its skin that direct moisture to its mouth','Hibernation','Secreting anti-drying proteins'],a:1},
+{k:'m',v:2,q:'The icefish absorbs oxygen directly from water because its blood:',o:['Is rich in haemoglobin',"Has no haemoglobin","Contains a high level of glucose","Is frozen most of the year"],a:1},
+{k:'m',v:2,q:'The thorny devil lizard gets water in the desert through:',o:["Drinking dew drops with its long tongue only","Tiny channels on its skin","Hibernation under the sand",'Secreting anti-drying proteins'],a:1},
 {k:'m',v:2,q:'The human body adapts to high altitudes by:',o:['Fewer red blood cells','Producing more red blood cells','More platelets only','Lowering blood pressure'],a:1},
 {k:'m',v:1,q:'Lines on weather maps joining places of equal atmospheric pressure:',o:['Longitude lines','Isobars','Contour lines','Latitude lines'],a:1},
 {k:'m',v:1,q:'The normal blood pressure of a healthy adult is about:',o:['80/120 mmHg','120/80 mmHg','760 mmHg','100/100 mmHg'],a:1,fx:1},
 {k:'m',v:1,q:'The blood component responsible for clotting:',o:['Red blood cells','White blood cells','Platelets','Plasma'],a:2},
 {k:'m',v:2,q:'Winds blow when air moves from regions of:',o:['Low to high pressure','High to low pressure','Always low to high temperature','Low humidity only'],a:1},
 {k:'m',v:1,q:'The substance common to the cell walls of all three simple plant tissues:',o:['Lignin','Pectin','Cellulose','Cutin'],a:2},
-{k:'m',v:2,q:'The property given to collenchyma by uneven thickening with cellulose and pectin:',o:['Maximum rigidity that prevents growth','Combining strength with softness and flexibility','Completely blocking water and gases','Storing starch'],a:1},
+{k:'m',v:2,q:'The property given to collenchyma by uneven thickening with cellulose and pectin:',o:['Maximum rigidity that prevents growth',"Strength with flexibility",'Completely blocking water and gases',"Storing starch and sugars"],a:1},
 {k:'m',v:2,q:'The plant tissue whose old cells are usually dead and whose walls are impermeable to water:',o:['Parenchyma','Collenchyma','Sclerenchyma','Epidermis'],a:2},
 {k:'m',v:3,q:'To confirm sclerenchyma in a plant section, we use a stain that:',o:['Stains lignin','Stains the sap vacuole','Reacts with starch','Stains chloroplasts'],a:0},
 {k:'m',v:1,q:'The instrument used to measure humidity:',o:['Barometer','Hygrometer','Hydrometer','Anemometer'],a:1},
 {k:'m',v:2,q:'People feel comfortable when relative humidity is:',o:['10% – 20%','40% – 60%','80% – 100%','Above 90%'],a:1,fx:1},
-{k:'m',v:3,q:'The danger of long exposure to high heat and humidity:',o:['More white blood cells','More nerve cells','Heat exhaustion and even heat stroke','Frozen kidneys'],a:2},
-{k:'m',v:3,q:'In dry weather, human urine becomes concentrated because:',o:['Kidneys excrete more salts','Kidneys reabsorb water from urine after the brain senses a shortage','Sweating decreases','Blood increases'],a:1},
+{k:'m',v:3,q:'The danger of long exposure to high heat and humidity:',o:['More white blood cells',"A larger number of nerve cells","Heat exhaustion","A drop in body temperature"],a:2},
+{k:'m',v:3,q:'In dry weather, human urine becomes concentrated because:',o:["The kidneys excrete larger amounts of salts","The kidneys reabsorb water","Sweating decreases until it stops","The blood volume increases"],a:1},
 {k:'m',v:2,q:'When humidity around a plant increases:',o:['Transpiration and the rise of water and salts increase','Transpiration and the rise of water and salts decrease','Transpiration is unaffected','Photosynthesis stops at once'],a:1},
-{k:'m',v:3,q:'An air conditioner is best mounted high on the wall because:',o:['Cold air is less dense so it rises','Cold air is denser so it sinks and warm air replaces it, spreading cooling by convection currents','Radiation needs height','Conduction is better high up'],a:1},
+{k:'m',v:3,q:'An air conditioner is best mounted high on the wall because:',o:["Cold air is less dense than warm air so it rises","Cold air is denser so it sinks","Heat transfer by radiation needs height","Conduction is better high up on the wall"],a:1},
 {k:'n',v:1,q:'Convert 20 °C to Kelvin.',n:293,u:'K'},
 {k:'n',v:2,q:'Convert 20 °C to Fahrenheit.',n:68,u:'°F'},
 {k:'n',v:2,q:'Convert 212 °F to Celsius.',n:100,u:'°C'},
@@ -530,30 +525,30 @@ B('2-3',[
 {k:'e',v:3,q:'Compare parenchyma, collenchyma and sclerenchyma in terms of wall components and function.',kw:['thin|cellulose','pectin','lignin','flexib|soft','mechanical|support|strength|rigid'],m:'Parenchyma: thin cellulose walls; photosynthesis, storage and aeration. Collenchyma: thick uneven cellulose and pectin walls; strength with flexibility for growing parts. Sclerenchyma: very thick cellulose and lignin walls; great mechanical strength.'},
 {k:'e',v:3,q:'Explain: People feel hot and exhausted in very humid weather.',kw:['sweat|sweating','evaporat','slow|less|reduce','cool|cooling'],m:'High humidity slows the evaporation of sweat from the skin, so the body loses its ability to cool down, since sweat evaporation is what removes heat.'}]);
 B('2-4',[
-{k:'m',v:2,q:'Which group contains only greenhouse gases?',o:['CO₂, CH₄ and O₃','CO₂, O₂ and Ar','CH₄, N₂ and Ne','N₂O, O₂ and He'],a:0,e:'Ozone (O₃) is a greenhouse gas, like CO₂ and CH₄. The ozone layer also absorbs harmful ultraviolet radiation.'},
-{k:'m',v:2,q:'All of the following are negative effects of global warming EXCEPT:',o:['Melting ice and flooding coasts','Less biodiversity due to extinction of polar organisms','Droughts and hurricanes','Less biodiversity due to extinction of desert organisms'],a:3,fx:1},
+{k:'m',v:2,q:'All of the following are greenhouse gases mentioned in the book EXCEPT:',o:['CH₄','CFCs','O₃','N₂O'],a:2,fx:1,e:'The book lists CO₂, CH₄, N₂O, CFCs and water vapour. (Scientifically ozone also has a greenhouse effect, but it is not in the book’s list.)'},
+{k:'m',v:2,q:'All of the following are negative effects of global warming EXCEPT:',o:["Melting ice and flooded coasts","Extinction of polar organisms","More droughts and hurricanes","Extinction of desert organisms"],a:3,fx:1},
 {k:'m',v:2,q:'Increased greenhouse gases prevent ........ from escaping, causing global warming.',o:['Ultraviolet rays','Infrared rays','Radio waves','Microwaves'],a:1},
-{k:'m',v:2,q:'The main role of fossil-fuel emissions in global warming:',o:['Making the surface absorb more light','Forming a layer in the atmosphere that traps heat and stops it escaping','Reacting directly with ice','Increasing oxygen in the air'],a:1},
+{k:'m',v:2,q:'The main role of fossil-fuel emissions in global warming:',o:["Making Earth’s surface absorb more visible light","Trapping heat in the atmosphere","Reacting directly with ice and melting it","Increasing the share of oxygen in the air"],a:1},
 {k:'m',v:1,q:'Earth’s surface absorbs short-wave solar radiation and re-emits it as:',o:['Thermal radiation','Visible light','Ionising radiation','Ultraviolet rays'],a:0},
-{k:'m',v:1,q:'Global warming is:',o:['A continuous drop in air temperature','A continuous rise in the temperature of air near Earth’s surface','Thickening of the ozone layer','Increased humidity only'],a:1},
+{k:'m',v:1,q:'Global warming is:',o:["A continuous drop in the temperature of surface air","A continuous rise in the temperature of surface air","A continuous thickening of the ozone layer over the poles","An increase in air humidity"],a:1},
 {k:'m',v:2,q:'Afforestation helps reduce global warming because plants:',o:['Release CO₂','Absorb CO₂ in photosynthesis','Raise temperature','Release CFCs'],a:1},
 {k:'m',v:1,q:'Carbon monoxide is produced by:',o:['Complete combustion of fuel','Incomplete combustion of fossil fuels','Photosynthesis','Ozone breakdown'],a:1},
 {k:'m',v:2,q:'CO binds to haemoglobin more strongly than oxygen by about:',o:['2 – 5 times','20 – 25 times','200 – 250 times','2000 times'],a:2,fx:1},
-{k:'m',v:2,q:'The compound formed when CO binds to haemoglobin:',o:['Oxyhaemoglobin','Carboxyhaemoglobin HbCO','Calcium carbonate','Carbonic acid'],a:1},
-{k:'m',v:3,q:'Fatigue and headache on exposure to CO happen because:',o:['Cells get more oxygen','Hypoxia makes cells switch to anaerobic respiration and lactic acid builds up','Haemoglobin increases','Only blood pressure rises'],a:1},
-{k:'m',v:2,q:'The main source of sulphur oxides in the air:',o:['Burning coal and oil in power stations and factories','Photosynthesis','Respiration of organisms','Lightning only'],a:0},
+{k:'m',v:2,q:'The compound formed when CO binds to haemoglobin:',o:['Oxyhaemoglobin',"Carboxyhaemoglobin",'Calcium carbonate',"Carbaminohaemoglobin"],a:1},
+{k:'m',v:3,q:'Fatigue and headache on exposure to CO happen because:',o:["More oxygen reaches the body’s cells","Lack of oxygen makes lactic acid build up","Bone marrow produces more haemoglobin than needed","Blood pressure rises"],a:1},
+{k:'m',v:2,q:'The main source of sulphur oxides in the air:',o:["Burning coal and oil","Photosynthesis in plants","Respiration of living organisms","Lightning during storms"],a:0},
 {k:'m',v:1,q:'Sulphuric acid forms in the air from the reaction of:',o:['SO₂ directly with water','SO₃ with water','NO₂ with oxygen','CO₂ with water'],a:1},
 {k:'m',v:2,q:'The catalyst in 2SO₂ + O₂ → 2SO₃ in the air:',o:['Water','Sunlight','Ozone','Lightning'],a:1},
 {k:'m',v:2,q:'The product of 2NO₂ + H₂O:',o:['H₂SO₄','HNO₂ + HNO₃','H₂CO₃','HNO₃ only'],a:1},
 {k:'m',v:2,q:'Acid rain erodes monuments and ancient buildings because the acid reacts with:',o:['Granite','Limestone CaCO₃','Iron','Glass'],a:1},
-{k:'m',v:3,q:'One harmful effect of acid rain on soil:',o:['Increasing its fertility','Washing away calcium and magnesium salts, reducing fertility','Adding useful nitrogen','Raising pH'],a:1},
+{k:'m',v:3,q:'One harmful effect of acid rain on soil:',o:["Increasing its fertility over time","Washing away calcium salts","Adding nitrogen that is useful for plants","Raising its pH to alkaline values"],a:1},
 {k:'m',v:2,q:'Technology that removes sulphur and nitrogen oxides from chimneys before release:',o:['Climate models','Scrubbers (gas-washing devices)','Satellites','LED lamps'],a:1},
-{k:'m',v:1,q:'The ozone hole was discovered in 1985 by:',o:['An American satellite','A British monitoring station in Antarctica','A climate model','The Montreal Protocol'],a:1},
-{k:'m',v:2,q:'The 2015 Paris Agreement aims to:',o:['Limit global temperature rise to below 2 °C','Ban only CFCs','Increase fossil fuels','Thicken the ozone layer'],a:0},
+{k:'m',v:1,q:'The ozone hole was discovered in 1985 by:',o:["An American satellite orbiting Earth","A British monitoring station","A computer climate model","Scientists of the Montreal Protocol"],a:1},
+{k:'m',v:2,q:'The 2015 Paris Agreement aims to:',o:["Limit global temperature rise","Ban the use of CFCs in refrigeration","Increase fossil fuel production","Thicken the ozone layer over the poles"],a:0},
 {k:'m',v:2,q:'Climate models predict Earth’s average temperature will rise in coming decades by about:',o:['0.1 – 0.2 °C','1.5 – 2 °C','10 – 20 °C','5 – 8 °C'],a:1,fx:1},
-{k:'m',v:3,q:'Warmer ocean water affects coral reefs by:',o:['Increasing growth of symbiotic algae','Coral bleaching: expelling symbiotic algae and losing its food source','Increasing calcification','No effect'],a:1},
+{k:'m',v:3,q:'Warmer ocean water affects coral reefs by:',o:['Increasing growth of symbiotic algae',"Causing coral bleaching","Increasing calcification and skeleton strength","Increasing reef biodiversity"],a:1},
 {k:'m',v:3,q:'The biological importance of forecasting increased UV radiation is in:',o:['Agriculture only','Public health, protecting people from skin cancer','Communications','Air navigation'],a:1},
-{k:'m',v:2,q:'One way to reduce global warming:',o:['Using private cars more','Using public transport, LED lamps and renewable energy','Cutting down trees','Burning coal'],a:1},
+{k:'m',v:2,q:'One way to reduce global warming:',o:["Using private cars more often","Using public transport","Removing trees from cities","Burning coal to generate electricity"],a:1},
 {k:'e',v:2,q:'Explain: More greenhouse gases in the atmosphere cause global warming.',kw:['short','long|infrared|thermal|heat','prevent|trap|traps|stop','escap|space'],m:'Short-wave solar radiation passes to Earth; the surface absorbs it and re-emits it as long-wave thermal radiation; greenhouse gases prevent it escaping to space, so surface temperature rises gradually.'},
 {k:'e',v:2,q:'Global warming has negative effects that cause natural disasters. Explain.',kw:['melt|melting|ice','flood|coast|coasts','extinct|biodiversity','hurricane|drought'],m:'It melts polar ice, threatening coasts with flooding; causes extinction of polar organisms, reducing biodiversity; and causes severe climate changes such as hurricanes, floods and droughts.'},
 {k:'e',v:2,q:'Write the two equations for the formation of sulphuric acid in the atmosphere.',kw:['2SO2|SO2|SO₂','SO3|SO₃','H2SO4|H₂SO₄|sulphuric|sulfuric','sunlight|catalyst'],m:'2SO₂ + O₂ → 2SO₃ (sunlight as a catalyst), then SO₃ + H₂O → H₂SO₄.'},
@@ -569,46 +564,6 @@ function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor
 function toast(msg){let t=$('#toast');if(!t){t=h('div',{id:'toast',class:'toast',role:'status'});document.body.appendChild(t);}t.textContent=msg;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),2200);}
 function norm(s){return (s||'').toString().toLowerCase().replace(/[\u064B-\u065F\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/ؤ/g,'و').replace(/ئ/g,'ي').replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[₀-₉]/g,d=>d.charCodeAt(0)-8320).replace(/[^\p{L}\p{N}]+/gu,' ').trim();}
 function parseNum(s){s=(s||'').toString().trim().replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/٫/g,'.').replace(/,/g,'.').replace(/[×x]\s*10\^?\s*(-?\d+)/i,'e$1').replace(/\s/g,'');const v=parseFloat(s);return isNaN(v)?null:v;}
-const manualEssay=q=>q.k==='e'&&/^1-/.test(q.l||'');
-const ES= document.documentElement.dir==='rtl'?{
- pending:'بانتظار تقييمك',label:'قيّم إجابتك بعد مقارنة الأفكار بالنموذج',choose:'اختر الدرجة',confirm:'احفظ التقييم',hint:'راجع الأفكار المطلوبة. وجود كلمة وحدها لا يعني أن الإجابة صحيحة.',count:'عدد الإجابات المقالية التي تحتاج تقييمًا:',provisional:'النتيجة مؤقتة، والأسئلة المقالية غير المقيّمة لا تدخل في الحساب.',open:'افتح نموذج الإجابة وقيّم الأسئلة المقالية',empty:'—'
-}:{pending:'Awaiting your mark',label:'Compare your reasoning with the model, then mark your answer',choose:'Choose a mark',confirm:'Save mark',hint:'Use these ideas to check your answer. Mentioning a word does not make the answer correct.',count:'Written answers still to self-mark:',provisional:'Provisional result: unmarked written answers are not included.',open:'Open the mark scheme and mark written answers',empty:'—'};
-function parseUnitNumber(s){
- s=String(s??'').trim().replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/[−–]/g,'-').replace(/٫/g,'.').replace(/٬/g,',');
- const sup={'⁻':'-','⁺':'+','⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9'};
- s=s.replace(/(?:×|x)\s*10\s*(?:\^\s*([+-]?\d+)|([⁻⁺⁰¹²³⁴⁵⁶⁷⁸⁹]+)|\s+([+-]?\d+)|([+-]\d+))/i,(_,a,b,c,d)=>'e'+(a||c||d||[...b].map(x=>sup[x]).join('')));
- s=s.replace(/\s*([eE])\s*([+-]?)\s*(?=\d)/,'$1$2');
- const p=s.match(/^([+-]?)([^eE]+)((?:[eE][+-]?\d+)?)$/);if(!p)return null;
- let d=p[2];
- if(/^\d{1,3}(,\d{3})+(\.\d+)?$/.test(d))d=d.replace(/,/g,'');
- else if(/^\d{1,3}(?:[ \u00a0\u202f]\d{3})+(?:[.,]\d+)?$/.test(d))d=d.replace(/[ \u00a0\u202f]/g,'').replace(',','.');
- else if(/^\d+,\d+$/.test(d))d=d.replace(',','.');
- if(!/^(?:\d+(?:\.\d*)?|\.\d+)$/.test(d))return null;
- const value=Number(p[1]+d+p[3]);return Number.isFinite(value)?value:null;
-}
-function manualMark(q,ans){
- const text=typeof ans==='object'?String(ans?.text||''):String(ans||'');
- if(!text.trim())return {s:0,ok:false,empty:true};
- const valid=ans!==null&&typeof ans==='object'&&[0,.5,1].includes(ans.selfScore);
- return valid?{s:ans.selfScore,ok:ans.selfScore===1}:{s:0,ok:false,pending:true};
-}
-function essayRubric(q,ans,onMark){
- const txt=typeof ans==='object'?String(ans?.text||''):String(ans||'');
- const area=h('div',{class:'essay-rubric'});
- const msg=h('p',{class:'muted'});msg.textContent=ES.hint;area.appendChild(msg);
- const ul=h('ul',{class:'kp'});q.kw.forEach(g=>{const li=h('li',{});li.textContent=g.split('|')[0];ul.appendChild(li);});area.appendChild(ul);
- area.appendChild(h('div',{},`<b>${T.model}:</b> ${q.m}`));
- if(!onMark||!txt.trim())return area;
- const label=h('label',{style:'display:block;margin-top:12px;font-weight:700'});label.textContent=ES.label;
- const pick=h('select',{class:'essay-score','aria-label':ES.label,style:'margin-inline:8px;max-width:100%'});
- for(const [value,text] of [['',ES.choose],['0','0 / 1'],['0.5','0.5 / 1'],['1','1 / 1']]){const op=h('option',{value});op.textContent=text;pick.appendChild(op);}
- if(ans!==null&&typeof ans==='object'&&[0,.5,1].includes(ans.selfScore))pick.value=String(ans.selfScore);
- label.appendChild(pick);area.appendChild(label);
- const button=h('button',{class:'btn teal essay-confirm',type:'button',style:'margin-top:10px'});button.textContent=ES.confirm;button.disabled=pick.value==='';pick.onchange=()=>{button.disabled=pick.value==='';};
- button.onclick=()=>{if(!['0','0.5','1'].includes(pick.value))return;onMark({text:txt,selfScore:Number(pick.value)});};area.appendChild(button);
- return area;
-}
-
 const LET=T.letters;
 /* prepare a question copy with shuffled options */
 function prep(q,doShuffle=true){const c=Object.assign({},q);if(q.k==='m'&&doShuffle&&!q.fx){const idx=shuffle(q.o.map((_,i)=>i));c.o=idx.map(i=>q.o[i]);c.a=idx.indexOf(q.a);}return c;}
@@ -616,8 +571,7 @@ function prep(q,doShuffle=true){const c=Object.assign({},q);if(q.k==='m'&&doShuf
 function grade(q,ans){
  if(ans===undefined||ans===null||ans===''){return {s:0,ok:false,empty:true};}
  if(q.k==='m')return {s:ans===q.a?1:0,ok:ans===q.a};
- if(q.k==='n'){const v=/^1-/.test(q.l||'')?parseUnitNumber(ans):parseNum(ans);if(v===null)return {s:0,ok:false};const tol=q.tol!==undefined?q.tol:Math.max(Math.abs(q.n)*0.01,0.01);const ok=Math.abs(v-q.n)<=tol;return {s:ok?1:0,ok};}
- if(manualEssay(q))return manualMark(q,ans);
+ if(q.k==='n'){const v=parseNum(ans);if(v===null)return {s:0,ok:false};const tol=q.tol!==undefined?q.tol:Math.max(Math.abs(q.n)*0.01,0.01);const ok=Math.abs(v-q.n)<=tol;return {s:ok?1:0,ok};}
  if(q.k==='e'){const text=typeof ans==='object'?ans.text:ans;if(!text||!text.trim())return {s:0,ok:false,empty:true,hits:q.kw.map(()=>false)};const hits=(typeof ans==='object'&&ans.self)?ans.self:essayHits(q,text);const r=hits.filter(Boolean).length/q.kw.length;const s=r>=0.67?1:(r>=0.34?0.5:0);return {s,ok:s===1,hits,r};}
  return {s:0,ok:false};}
 function stem(s){return norm(s).split(' ').map(w=>w.replace(/^(و|ف|ب|ل|ك)?ال(?=[\u0621-\u064A]{2})/,'')).join(' ');}
@@ -631,7 +585,7 @@ function renderQ(q,opts={}){
  box.appendChild(h('div',{class:'qt'},q.q));
  const fb=h('div',{class:'fb'});
  const done=(ans)=>{const r=grade(q,ans);if(opts.onAnswer)opts.onAnswer(ans,r);if(opts.instant)showFb(r,ans);return r;};
- const showFb=(r,ans)=>{if(manualEssay(q)){fb.className='fb show '+(r.pending?'part':r.s===1?'ok':r.s>0?'part':'no');fb.replaceChildren();const status=h('b',{});status.textContent=r.pending?ES.pending:`${r.s} / 1`;fb.appendChild(status);fb.appendChild(essayRubric(q,ans,done));return;}fb.className='fb show '+(r.s===1?'ok':r.s>0?'part':'no');let html='';
+ const showFb=(r,ans)=>{fb.className='fb show '+(r.s===1?'ok':r.s>0?'part':'no');let html='';
   if(q.k==='m'){html=`<b>${r.ok?T.right:T.wrong}</b>${r.ok?'':` ${T.correctIs}: <b>${LET[q.a]}) ${q.o[q.a]}</b>`}`;}
   else if(q.k==='n'){html=`<b>${r.ok?T.right:T.wrong}</b> ${T.correctIs}: <b class="ltr">${fmt(q.n)} ${q.u||''}</b>`;}
   else {html=`<b>${r.s===1?T.essayFull:r.s>0?T.essayPart:T.essayNone}</b><div class="muted">${T.keyPoints}:</div><ul class="kp">${q.kw.map((g,i)=>`<li>${r.hits[i]?'✅':'⬜'} ${kwLabel(g)}</li>`).join('')}</ul><div><b>${T.model}:</b> ${q.m}</div>`;}
@@ -648,11 +602,10 @@ function fmt(n){if(Math.abs(n)>=1e5||(Math.abs(n)<0.001&&n!==0))return n.toExpon
 /* Mark-scheme item for review (after exam) with self-assessment for essays */
 function reviewItem(q,ans,n,onChange,lessonTag){
  const r=grade(q,ans);const box=h('div',{class:'q'});
- box.appendChild(h('div',{class:'qh'},`<span class="pill">${T.q} ${n}</span><span class="tag v${q.v||1}">${T.levels[q.v||1]}</span>${lessonTag?`<span class="tag">${lessonTag}</span>`:''}<span class="tag">${T.kinds[q.k]}</span><span class="tag" style="background:${r.pending?'var(--warn)':r.s===1?'var(--ok)':r.s>0?'var(--warn)':'var(--bad)'};color:#fff">${r.pending?ES.pending:r.empty?T.blank:(r.s===1?'✔ 1/1':r.s>0?'◐ 0.5/1':'✘ 0/1')}</span>`));
+ box.appendChild(h('div',{class:'qh'},`<span class="pill">${T.q} ${n}</span><span class="tag v${q.v||1}">${T.levels[q.v||1]}</span>${lessonTag?`<span class="tag">${lessonTag}</span>`:''}<span class="tag">${T.kinds[q.k]}</span><span class="tag" style="background:${r.s===1?'var(--ok)':r.s>0?'var(--warn)':'var(--bad)'};color:#fff">${r.empty?T.blank:(r.s===1?'✔ 1/1':r.s>0?'◐ 0.5/1':'✘ 0/1')}</span>`));
  box.appendChild(h('div',{class:'qt'},q.q));
  if(q.k==='m'){box.appendChild(h('div',{class:'opts'},q.o.map((o,i)=>`<div class="opt ${i===q.a?'right':(i===ans?'wrong':'')}"><span class="L">${LET[i]}</span><span>${o}</span></div>`).join('')));}
- else if(q.k==='n'){const row=h('div',{});row.append(document.createTextNode(T.yourAns+': '));const given=h('b',{class:'ltr'});given.textContent=ans||'—';row.append(given,document.createTextNode(' | '+T.correctIs+': '));const expected=h('b',{class:'ltr'});expected.textContent=fmt(q.n)+' '+(q.u||'');row.append(expected);box.append(row);}
- else if(manualEssay(q)){const txt=typeof ans==='object'?String(ans?.text||''):String(ans||'');const shown=h('div',{class:'mini'});shown.textContent=T.yourAns+': '+(txt||'—');box.append(shown,essayRubric(q,ans,onChange));}
+ else if(q.k==='n'){box.appendChild(h('div',{},`${T.yourAns}: <b class="ltr">${ans||'—'}</b> &nbsp;|&nbsp; ${T.correctIs}: <b class="ltr">${fmt(q.n)} ${q.u||''}</b>`));}
  else {const hits=ans&&ans.self?ans.self:essayHits(q,ans&&ans.text!==undefined?ans.text:ans);const txt=ans&&ans.text!==undefined?ans.text:(ans||'');
   box.appendChild(h('div',{class:'mini'},`<b>${T.yourAns}:</b> ${txt?txt.replace(/</g,'&lt;'):'—'}`));
   const ul=h('ul',{class:'kp'});q.kw.forEach((g,i)=>{const li=h('li');const lab=h('label');const cb=h('input',{type:'checkbox'});cb.checked=!!hits[i];cb.onchange=()=>{const self=$$('input',ul).map(x=>x.checked);onChange&&onChange({text:txt,self});};lab.appendChild(cb);lab.appendChild(h('span',{},kwLabel(g)));li.appendChild(lab);ul.appendChild(li);});
@@ -663,8 +616,6 @@ function gradeLabel(p){for(const g of T.grades)if(p>=g[0])return g;return T.grad
 function barRow(label,pct,sub){const c=pct>=85?'var(--ok)':pct>=65?'var(--teal)':pct>=50?'var(--warn)':'var(--bad)';return `<div class="hb"><span>${label}</span><span class="tr"><i style="width:${pct}%;background:${c}"></i></span><b>${Math.round(pct)}%${sub?` <small class="muted">${sub}</small>`:''}</b></div>`;}
 /* Build an analysis report. items: [{q,ans}] ; lessonName(id) */
 function buildReport(items,lessonName,extra={}){
- const pending=items.filter(({q,ans})=>grade(q,ans).pending).length;
- items=items.filter(({q,ans})=>!grade(q,ans).pending);
  let tot=0,got=0;const by={l:{},v:{},k:{}};
  items.forEach(({q,ans})=>{const r=grade(q,ans);tot++;got+=r.s;[['l',q.l],['v',q.v||1],['k',q.k]].forEach(([d,key])=>{by[d][key]=by[d][key]||{t:0,g:0};by[d][key].t++;by[d][key].g+=r.s;});});
  const pct=tot?got/tot*100:0;const g=gradeLabel(pct);
@@ -672,16 +623,14 @@ function buildReport(items,lessonName,extra={}){
  const lessonRows=Object.entries(by.l).sort((a,b)=>a[1].g/a[1].t-b[1].g/b[1].t);
  const weak=lessonRows.filter(([,o])=>o.g/o.t<0.65).map(([l])=>lessonName(l));
  const strong=lessonRows.filter(([,o])=>o.g/o.t>=0.85).map(([l])=>lessonName(l));
- const status=pending?`<p class="mini" role="status"><b>${ES.provisional}</b><br>${ES.count} ${pending}</p>`:'';
- if(pending&&!tot)return {html:status,pct,got,tot,pending};
- let html=status+`<div class="score"><div class="big">${(+got.toFixed(1))}/${tot}</div><div><b style="font-size:20px">${g[1]} ${g[2]}</b><div class="muted">${Math.round(pct)}% ${extra.time?'• '+T.timeUsed+': '+extra.time:''}</div></div></div>
+ let html=`<div class="score"><div class="big">${(+got.toFixed(1))}/${tot}</div><div><b style="font-size:20px">${g[1]} ${g[2]}</b><div class="muted">${Math.round(pct)}% ${extra.time?'• '+T.timeUsed+': '+extra.time:''}</div></div></div>
  <div class="stats"><div class="stat"><b>${items.length-wrong}</b><small>${T.fullMarks}</small></div><div class="stat"><b>${wrong-blank}</b><small>${T.wrongOrPart}</small></div><div class="stat"><b>${blank}</b><small>${T.blankN}</small></div>${extra.avg?`<div class="stat"><b>${extra.avg}</b><small>${T.avgTime}</small></div>`:''}</div>
  <h3>📚 ${T.byLesson}</h3>${lessonRows.map(([l,o])=>barRow(lessonName(l),o.g/o.t*100,`(${+o.g.toFixed(1)}/${o.t})`)).join('')}
  <h3>🧠 ${T.byLevel}</h3>${Object.entries(by.v).map(([v,o])=>barRow(T.levels[v],o.g/o.t*100,`(${+o.g.toFixed(1)}/${o.t})`)).join('')}
  <h3>🧩 ${T.byType}</h3>${Object.entries(by.k).map(([k,o])=>barRow(T.kinds[k],o.g/o.t*100,`(${+o.g.toFixed(1)}/${o.t})`)).join('')}
  <h3>🎯 ${T.advice}</h3><ul class="keys">${strong.length?`<li>💪 ${T.strongIn}: <b>${strong.join('، ')}</b></li>`:''}${weak.length?`<li>🔁 ${T.weakIn}: <b>${weak.join('، ')}</b></li>`:`<li>🔥 ${T.noWeak}</li>`}
  ${by.v[3]&&by.v[3].g/by.v[3].t<0.6?`<li>${T.adviceHigh}</li>`:''}${by.k.n&&by.k.n.g/by.k.n.t<0.6?`<li>${T.adviceNum}</li>`:''}${by.k.e&&by.k.e.g/by.k.e.t<0.6?`<li>${T.adviceEssay}</li>`:''}${blank?`<li>${T.adviceBlank}</li>`:''}</ul>`;
- return {html,pct,got,tot,pending};}
+ return {html,pct,got,tot};}
 /* RTL helper: keep numbers with their Latin units (240 nm, −8 °C, 1.013 × 10⁵ N/m²) in reading order inside Arabic text */
 const BIDI_RX=/(?<![\u2066\d.,A-Za-z])([−\-]?\d[\d.,]*(?:\s?[×x]\s?10[⁰-⁹⁻]+)?(?:\/\d+)?(?:\s?[–\-]\s?[−\-]?\d[\d.,]*)?\s?(?:°C|°F|km\/s|km|cm|mm|nm|kg\/m³|g\/cm³|m³|m²|J\/kg\.K|kg|mmHg|cmHg|mbar|atm|N\/m²|Pa|K|m|g|J|N|%|°))(?![A-Za-z²³])/g;
 function bidiFix(root){if(document.documentElement.dir!=='rtl'||!root)return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>(/\d/.test(n.data)&&n.parentElement&&!n.parentElement.closest('script,style,textarea,.eq,.ltr'))?1:3});const ns=[];while(w.nextNode())ns.push(w.currentNode);ns.forEach(n=>{const d=n.data.replace(BIDI_RX,m=>'\u2066'+m.replace(/ /g,'\u00A0')+'\u2069');if(d!==n.data)n.data=d;});}
@@ -694,22 +643,7 @@ const lname=id=>{const l=LESSONS.find(x=>x.id===id);return l?`${id} ${l.t}`:id;}
 const lshort=id=>{const l=LESSONS.find(x=>x.id===id);return l?`${T.lessonWord} ${id}`:id;};
 let EX=null;let timerInt=null;
 function themeBtn(){const b=h('button',{type:'button','aria-label':T.theme,title:T.theme},'🌓');b.onclick=()=>{const r=document.documentElement;const cur=r.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');r.dataset.theme=cur==='dark'?'light':'dark';LS.set(KEY+'theme',r.dataset.theme);};return b;}
-const COMPANION='lessons-en.html',NAV_LABEL='Interactive Explainer';
-
-/* Companion navigation and QR scopes. Only known lesson and unit IDs are accepted. */
-function scienceScope(){
- const part=location.hash.match(/^#\/(l|u)\/([0-9]+(?:-[0-9]+)?)$/);
- if(!part)return null;
- if(part[1]==='l')return LESSONS.some(l=>l.id===part[2])?{kind:'l',id:part[2]}:null;
- return UNITS.some(u=>String(u.id)===part[2])?{kind:'u',id:part[2]}:null;
-}
-function scienceNav(scope){
- const nav=h('nav',{class:'science-nav','aria-label':NAV_LABEL});
- const w=h('div',{class:'wrap'});
- w.appendChild(h('a',{href:COMPANION+(scope?'#/'+scope.kind+'/'+scope.id:'')},NAV_LABEL));
- nav.appendChild(w);return nav;
-}
-function topBar(title,backFn){const t=h('header',{class:'top'});const w=h('div',{class:'wrap'});if(backFn){const b=h('button',{class:'back',type:'button'},T.back);b.onclick=backFn;w.appendChild(b);}w.appendChild(h('div',{class:'brand'},title));const tm=h('span',{class:'pill hide',id:'timer'});w.appendChild(tm);w.appendChild(themeBtn());t.appendChild(w);t.appendChild(scienceNav(scienceScope()));t.appendChild(h('div',{class:'bar'},'<i id="exBar"></i>'));return t;}
+function topBar(title,backFn){const t=h('header',{class:'top'});const w=h('div',{class:'wrap'});if(backFn){const b=h('button',{class:'back',type:'button'},T.back);b.onclick=backFn;w.appendChild(b);}w.appendChild(h('div',{class:'brand'},title));const tm=h('span',{class:'pill hide',id:'timer'});w.appendChild(tm);w.appendChild(themeBtn());t.appendChild(w);t.appendChild(h('div',{class:'bar'},'<i id="exBar"></i>'));return t;}
 function stopTimer(){clearInterval(timerInt);timerInt=null;}
 const mmss=s=>`${String(Math.floor(s/60)).padStart(2,'0')}:${String(Math.floor(s%60)).padStart(2,'0')}`;
 /* ---------- picking ---------- */
@@ -718,27 +652,22 @@ function pick(pool,n,dist){pool=shuffle(pool);if(!dist)return pool.slice(0,n);co
  [1,2,3].forEach(v=>{out.push(...by[v].splice(0,want[v]));});const rest=shuffle([].concat(by[1],by[2],by[3]));while(out.length<n&&rest.length)out.push(rest.shift());return out;}
 function buildExam(lessons,nM,nW,dist){const pool=BANK.filter(q=>lessons.includes(q.l));const M=pick(pool.filter(q=>q.k==='m'),nM,dist);const Wr=pick(pool.filter(q=>q.k!=='m'),nW,dist);return M.concat(Wr);}
 /* ---------- home ---------- */
-function home(){stopTimer();EX=null;const app=$('#app');app.innerHTML='';app.appendChild(topBar(T.appName,scienceScope()?()=>{location.hash='#/';}:undefined));
- const scope=scienceScope();
- const selected=scope?(scope.kind==='l'?LESSONS.filter(l=>l.id===scope.id):LESSONS.filter(l=>String(l.u)===scope.id)):null;
- const selectedIds=selected?new Set(selected.map(l=>l.id)):null;
+function home(){stopTimer();EX=null;const app=$('#app');app.innerHTML='';app.appendChild(topBar(T.appName));
  const hist=LS.get(KEY+'hist',[]),mist=LS.get(KEY+'mist',[]);
- app.appendChild(h('section',{class:'hero'},`<div class="wrap heroGrid"><div><span class="kicker">${T.kicker}</span><h1>${scope?(scope.kind==='l'?lname(scope.id):UNITS.find(u=>String(u.id)===scope.id).name):T.heroTitle}</h1><p>${scope?'Practice this topic with instant feedback, or choose your question count and types below.':T.heroText}</p>${scope&&scope.kind==='l'?'<button id="science-quick" class="btn sun" type="button">Start lesson practice</button>':''}</div><div class="ring" style="--p:${hist.length?hist[0].pct:0}"><b>${hist.length?hist[0].pct+'%':'—'}<small>${T.lastExam}</small></b></div></div>`));
- const quick=$('#science-quick');if(quick)quick.onclick=()=>startExam(BANK.filter(q=>q.l===scope.id),{title:lname(scope.id),mode:'p'});
+ app.appendChild(h('section',{class:'hero'},`<div class="wrap heroGrid"><div><span class="kicker">${T.kicker}</span><h1>${T.heroTitle}</h1><p>${T.heroText}</p></div><div class="ring" style="--p:${hist.length?hist[0].pct:0}"><b>${hist.length?hist[0].pct+'%':'—'}<small>${T.lastExam}</small></b></div></div>`));
  const main=h('main',{class:'wrap'});
  /* Mock cards */
- if(!scope){
  main.appendChild(h('h2',{},T.mockH));
  const g=h('div',{class:'grid2'});
  T.mocks.forEach((m,i)=>{const c=h('div',{class:'card',style:'margin:0'},`<h3 style="margin-top:0">${m.ico} ${m.t}</h3><p class="muted" style="margin:0 0 10px">${m.d}</p>`);
   const sc=h('select',{'aria-label':T.scope,style:'border:2px solid var(--line);border-radius:10px;padding:6px 10px;background:var(--card);margin-bottom:10px;width:100%'},T.scopes.map((s,j)=>`<option value="${j}">${s}</option>`).join(''));c.appendChild(sc);
   const b=h('button',{class:'btn '+(i===0?'sun':i===1?'hot':'teal'),type:'button'},T.startBtn);b.onclick=()=>{const sv=+sc.value;const ls=LESSONS.filter(l=>sv===0||l.u===sv).map(l=>l.id);const qs=buildExam(ls,m.nM,m.nW,m.dist);startExam(qs,{title:m.t+' • '+T.scopes[sv],mode:m.mode,time:m.min*60});};c.appendChild(b);g.appendChild(c);});
- main.appendChild(g);}
+ main.appendChild(g);
  /* Custom */
  main.appendChild(h('h2',{},T.customH));
  const cc=h('div',{class:'card'});
- UNITS.filter(u=>!selected||selected.some(l=>l.u===u.id)).forEach(u=>{const all=h('label',{style:'display:flex;gap:8px;align-items:center;font-weight:800;margin-top:10px'},`<input type="checkbox" class="uall" checked data-u="${u.id}" style="width:20px;height:20px"> ${u.ico} ${u.name} — ${T.selectAll}`);cc.appendChild(all);
-  const grid=h('div',{class:'grid2',style:'margin-top:6px'});LESSONS.filter(l=>l.u===u.id&&(!selectedIds||selectedIds.has(l.id))).forEach(l=>{const cnt=BANK.filter(q=>q.l===l.id).length;grid.appendChild(h('label',{class:'mini',style:'display:flex;gap:8px;align-items:flex-start;cursor:pointer'},`<input type="checkbox" class="lsel" checked data-u="${u.id}" value="${l.id}" style="width:20px;height:20px;margin-top:4px"><span><b>${l.id} ${l.t}</b><small class="muted">${cnt} ${T.qWord}</small></span>`));});cc.appendChild(grid);});
+ UNITS.forEach(u=>{const all=h('label',{style:'display:flex;gap:8px;align-items:center;font-weight:800;margin-top:10px'},`<input type="checkbox" class="uall" checked data-u="${u.id}" style="width:20px;height:20px"> ${u.ico} ${u.name} — ${T.selectAll}`);cc.appendChild(all);
+  const grid=h('div',{class:'grid2',style:'margin-top:6px'});LESSONS.filter(l=>l.u===u.id).forEach(l=>{const cnt=BANK.filter(q=>q.l===l.id).length;grid.appendChild(h('label',{class:'mini',style:'display:flex;gap:8px;align-items:flex-start;cursor:pointer'},`<input type="checkbox" class="lsel" checked data-u="${u.id}" value="${l.id}" style="width:20px;height:20px;margin-top:4px"><span><b>${l.id} ${l.t}</b><small class="muted">${cnt} ${T.qWord}</small></span>`));});cc.appendChild(grid);});
  cc.appendChild(h('div',{class:'grid2',style:'margin-top:16px'},`<label class="mini"><b>${T.countLbl}: <span id="cnt">15</span></b><input id="cntR" type="range" min="5" max="60" value="15" style="width:100%;accent-color:var(--teal)"></label>
  <div class="mini"><b>${T.typesLbl}</b><label><input type="checkbox" class="ksel" value="m" checked> ${T.kinds.m}</label><br><label><input type="checkbox" class="ksel" value="n" checked> ${T.kinds.n}</label><br><label><input type="checkbox" class="ksel" value="e" checked> ${T.kinds.e}</label></div>
  <div class="mini"><b>${T.levelsLbl}</b><label><input type="checkbox" class="vsel" value="1" checked> ${T.levels[1]}</label><br><label><input type="checkbox" class="vsel" value="2" checked> ${T.levels[2]}</label><br><label><input type="checkbox" class="vsel" value="3" checked> ${T.levels[3]}</label></div>
@@ -772,7 +701,7 @@ function render(){const app=$('#app');const keepTimer=$('#timer')&&!$('#timer').
  main.appendChild(h('p',{class:'muted'},`${EX.cfg.mode==='p'?T.modeP:T.modeX} • ${T.q} ${EX.i+1} ${T.of} ${n}`));
  const saved=EX.ans[q.id];
  const el=renderQ(q,{n:EX.i+1,lessonTag:lshort(q.l),instant:EX.cfg.mode==='p'&&!EX.locked[q.id],saved:q.k==='e'?(saved&&saved.text!==undefined?saved.text:saved):saved,onAnswer:(ans)=>{EX.ans[q.id]=ans;if(EX.cfg.mode==='p')EX.locked[q.id]=1;$('#exBar').style.width=(Object.keys(EX.ans).length/n*100)+'%';const a=$$('.toc a',main)[EX.i];if(a){a.style.background='var(--teal)';a.style.color='#fff';}}});
- if(EX.cfg.mode==='p'&&EX.locked[q.id]){main.appendChild(reviewItem(q,saved,EX.i+1,manualEssay(q)?v=>{EX.ans[q.id]=v;render();}:null,lshort(q.l)));}else main.appendChild(el);
+ if(EX.cfg.mode==='p'&&EX.locked[q.id]){main.appendChild(reviewItem(q,saved,EX.i+1,null,lshort(q.l)));}else main.appendChild(el);
  const nav=h('div',{class:'nextPrev',style:'margin:14px 0'});
  const pv=h('button',{class:'btn ghost',type:'button'},T.prevQ);pv.disabled=EX.i===0;pv.onclick=()=>{EX.i--;render();};
  const fl=h('button',{class:'btn ghost',type:'button'},EX.flag[q.id]?T.unflag:T.flag);fl.onclick=()=>{EX.flag[q.id]=!EX.flag[q.id];render();};
@@ -783,31 +712,29 @@ function render(){const app=$('#app');const keepTimer=$('#timer')&&!$('#timer').
  app.appendChild(main);scrollTo(0,0);}
 let leaveT=0;function confirmLeave(){if(!EX||Object.keys(EX.ans).length===0)return true;if(Date.now()-leaveT<3000)return true;leaveT=Date.now();toast(T.leaveAgain);return false;}
 function askSubmit(main){const n=EX.qs.length,a=EX.qs.filter(q=>EX.ans[q.id]!==undefined&&EX.ans[q.id]!=='').length;const box=$('#confirmBox');box.innerHTML='';const c=h('div',{class:'card',style:'border:2px solid var(--hot)'},`<b>${T.sureSubmit}</b><p class="muted">${T.answered}: ${a}/${n}${a<n?' — '+T.someBlank:''}</p>`);const y=h('button',{class:'btn hot',type:'button'},T.yesSubmit);y.onclick=submit;const no=h('button',{class:'btn ghost',type:'button',style:'margin-inline-start:8px'},T.cancel);no.onclick=()=>box.innerHTML='';c.appendChild(y);c.appendChild(no);box.appendChild(c);c.scrollIntoView({behavior:'smooth'});}
-function submit(){stopTimer();EX.secs=(Date.now()-EX.t0)/1000;EX.reviewId=EX.reviewId||Date.now().toString(36)+'-'+Math.random().toString(36).slice(2);result();}
+function submit(){stopTimer();const secs=(Date.now()-EX.t0)/1000;EX.secs=secs;
+ const mist=new Set(LS.get(KEY+'mist',[]));EX.qs.forEach(q=>{const r=grade(q,EX.ans[q.id]);if(r.s<1)mist.add(q.id);else mist.delete(q.id);});LS.set(KEY+'mist',[...mist]);
+ const R=buildReport(EX.qs.map(q=>({q,ans:EX.ans[q.id]})),lname);
+ const hist=LS.get(KEY+'hist',[]);const d=new Date();hist.unshift({d:`${d.getDate()}/${d.getMonth()+1}`,title:EX.cfg.title,pct:Math.round(R.pct),got:R.got,tot:R.tot});LS.set(KEY+'hist',hist.slice(0,20));EX.histIdx=0;
+ result();}
 function result(){const app=$('#app');app.innerHTML='';app.appendChild(topBar(T.resultT,home));
  const main=h('main',{class:'wrap',style:'padding-top:16px'});const n=EX.qs.length;
  const R=buildReport(EX.qs.map(q=>({q,ans:EX.ans[q.id]})),lname,{time:mmss(EX.secs),avg:Math.round(EX.secs/n)+' '+T.secWord});
- const hist=LS.get(KEY+'hist',[]);const found=hist.findIndex(x=>x.attemptId===EX.reviewId);
- if(!R.pending){
-  const d=new Date();const item={attemptId:EX.reviewId,d:`${d.getDate()}/${d.getMonth()+1}`,title:EX.cfg.title,pct:Math.round(R.pct),got:R.got,tot:R.tot};
-  if(found===-1)hist.unshift(item);else hist[found]=item;
-  LS.set(KEY+'hist',hist.slice(0,20));
-  const mist=new Set(LS.get(KEY+'mist',[]));EX.qs.forEach(q=>{if(grade(q,EX.ans[q.id]).s<1)mist.add(q.id);else mist.delete(q.id);});LS.set(KEY+'mist',[...mist]);
- }
- const prev=hist.find(x=>x.attemptId!==EX.reviewId);
+ const hist=LS.get(KEY+'hist',[]);if(hist[0]){hist[0].pct=Math.round(R.pct);hist[0].got=R.got;LS.set(KEY+'hist',hist);}
+ const prev=hist[1];
  main.appendChild(h('h1',{style:'font-size:30px;margin-top:8px'},`📊 ${T.reportT}`));
- main.appendChild(h('div',{class:'card'},R.html+(!R.pending&&prev?`<p class="muted">${T.vsPrev}: ${prev.pct}% → <b>${Math.round(R.pct)}%</b> ${R.pct>=prev.pct?'📈':'➖'}</p>`:'')));
+ main.appendChild(h('div',{class:'card'},R.html+(prev?`<p class="muted">${T.vsPrev}: ${prev.pct}% → <b>${Math.round(R.pct)}%</b> ${R.pct>prev.pct?'📈':R.pct<prev.pct?'📉':'➖'}</p>`:'')));
  const row=h('div',{class:'stepNav'});
- const wrong=EX.qs.filter(q=>{const r=grade(q,EX.ans[q.id]);return !r.pending&&r.s<1;});
- const b1=h('button',{class:'btn sun',type:'button'},`📝 ${R.pending?ES.open:T.showScheme}`);b1.onclick=()=>{$('#scheme').classList.toggle('hide');$('#scheme').scrollIntoView({behavior:'smooth'});};row.appendChild(b1);
+ const wrong=EX.qs.filter(q=>grade(q,EX.ans[q.id]).s<1);
+ const b1=h('button',{class:'btn sun',type:'button'},`📝 ${T.showScheme}`);b1.onclick=()=>{$('#scheme').classList.toggle('hide');$('#scheme').scrollIntoView({behavior:'smooth'});};row.appendChild(b1);
  if(wrong.length){const b2=h('button',{class:'btn hot',type:'button'},`🔁 ${T.retryWrong} (${wrong.length})`);b2.onclick=()=>startExam(wrong.map(q=>BANK.find(x=>x.id===q.id)),{title:T.retryTitle,mode:'p'});row.appendChild(b2);}
  const b3=h('button',{class:'btn teal',type:'button'},`🏠 ${T.newExam}`);b3.onclick=home;row.appendChild(b3);
  const b4=h('button',{class:'btn ghost',type:'button'},`🖨️ ${T.print}`);b4.onclick=()=>{$('#scheme').classList.remove('hide');print();};row.appendChild(b4);
  main.appendChild(row);
- const sc=h('section',{id:'scheme',class:R.pending?'':'hide'});sc.appendChild(h('h2',{},`📝 ${T.schemeT}`));sc.appendChild(h('p',{class:'muted'},T.schemeHint));
+ const sc=h('section',{id:'scheme',class:'hide'});sc.appendChild(h('h2',{},`📝 ${T.schemeT}`));sc.appendChild(h('p',{class:'muted'},T.schemeHint));
  EX.qs.forEach((q,i)=>sc.appendChild(reviewItem(q,EX.ans[q.id],i+1,(v)=>{EX.ans[q.id]=v;const keep=!$('#scheme').classList.contains('hide');const y=scrollY;result();if(keep){$('#scheme').classList.remove('hide');scrollTo(0,y);}},lshort(q.l))));
- main.appendChild(sc);app.appendChild(main);scrollTo(0,0);if(!R.pending)toast(R.pct>=85?T.cheer3:R.pct>=65?T.cheer2:T.cheer1);}
-addEventListener('hashchange',home);home();
+ main.appendChild(sc);app.appendChild(main);scrollTo(0,0);toast(R.pct>=85?T.cheer3:R.pct>=65?T.cheer2:T.cheer1);}
+home();
 
 </script><!-- page counter: felgeeb -->
 <script>
@@ -846,4 +773,5 @@ addEventListener('hashchange',home);home();
 })();
 </script>
 <script data-goatcounter="https://felgeeb.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+
 </body></html>
